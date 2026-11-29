@@ -1,0 +1,101 @@
+{
+ "descricao": "Textos de palavra-chave (chamada no canto superior esquerdo) e perguntas-gancho da abertura, medidos nos 4 vídeos de referência em quadros a cada 10 s.",
+ "chamada": {
+  "posicao": "canto superior esquerdo (~3,4 % da largura, ~3,2 % da altura)",
+  "tipografia": "Barlow Condensed ExtraBold, caixa alta, branco com a palavra principal em dourado, contorno escuro fino",
+  "fio": "traço dourado curto (~5,5 % da largura) entre título e subtítulo",
+  "subtitulo": "Barlow Condensed SemiBold pequeno, caixa alta",
+  "duracao_s": "5–7",
+  "frequencia_por_minuto_depois_da_abertura": {
+   "ce": 0.69,
+   "fo": 0.6,
+   "sp": 0.37,
+   "gp": 0.1,
+   "media": 0.42
+  },
+  "fracao_de_quadros_com_texto": {
+   "ce": 0.19,
+   "fo": 0.18,
+   "sp": 0.07,
+   "gp": 0.04
+  },
+  "quando": "na virada de tema: apelido, número marcante, conceito novo",
+  "campo_no_motor": "chamada:{titulo:'LINHA|LINHA <b>OURO</b>', sub, de, ate}"
+ },
+ "pergunta_gancho": {
+  "posicao": "centro superior",
+  "tipografia": "Barlow Condensed ExtraBold, caixa alta, palavras-chave em dourado",
+  "entrada": "palavra por palavra (~0,28 s por palavra)",
+  "quantidade": "2–4 no primeiro minuto",
+  "exemplo_de_forma": "UMA MENINA NUM CAIXÃO DE <b>SETECENTOS QUILOS</b>?",
+  "campo_no_motor": "pergunta:{texto, de, ritmo}"
+ },
+ "segundos_com_texto_detectado": {
+  "ce": [
+   20,
+   40,
+   50,
+   170,
+   190,
+   250,
+   410,
+   460,
+   650,
+   680,
+   760,
+   1060,
+   1130,
+   1150,
+   1240,
+   1270,
+   1390,
+   1430,
+   1450,
+   1480,
+   1600
+  ],
+  "fo": [
+   50,
+   130,
+   140,
+   160,
+   190,
+   410,
+   560,
+   580,
+   620,
+   670,
+   1060,
+   1070,
+   1100,
+   1130,
+   1190,
+   1250,
+   1420,
+   1430,
+   1580,
+   1670
+  ],
+  "gp": [
+   40,
+   50,
+   260,
+   1000,
+   2000
+  ],
+  "sp": [
+   30,
+   60,
+   320,
+   340,
+   520,
+   640,
+   1070,
+   1210,
+   1440,
+   1490,
+   1530
+  ]
+ },
+ "limites": "Detecção visual em quadros a cada 10 s; textos curtos entre quadros podem ter passado. Proporções são aproximadas."
+}

@@ -164,7 +164,7 @@ FUNDOS.tribunal=o=>{let s=ITENS.fundo({nome:'interior',parede:'#C9A982',lambri:'
 FUNDOS.salaAula=o=>ITENS.fundo({nome:'interior',parede:'#E4DCC4',lambri:'#7A8F84',piso:'#8A6A4A'})+OB.lousa({x:700,y:180,w:560,texto:o.texto});
 FUNDOS.cozinha=o=>{let s=ITENS.fundo({nome:'interior',parede:'#E9E4D8',lambri:'#E9E4D8',piso:'#B05A3A',lambriY:420,lambriH:440});for(let x=-400;x<2400;x+=46)s+=R(x,420,2,440,'#C9C3B6');for(let y=420;y<860;y+=46)s+=R(-400,y,2800,2,'#C9C3B6');
   return s+R(-400,560,2800,20,'#8FB0C8')+OB.geladeira({x:300,y:860})+OB.fogao({x:520,y:860})+R(720,720,500,140,'#D9D4C8')};
-FUNDOS.noite=o=>{let s=ITENS.fundo(Object.assign({ceu:'noite',sol:false,corNuvem:'#3A4050',morro1:'#2E3A40',morro2:'#2A3438',coresMata:['#24302C','#2A3630'],acesos:true,lampioes:[300,960,1620]},o,{nome:o.base||'cidade'}));return s+NT.estrelas({h:400})+NT.lua({x:o.lua?o.lua[0]:400,y:o.lua?o.lua[1]:160,r:34})+R(-400,-300,2720,1700,'#101318','opacity=".45"')};
+FUNDOS.noite=o=>{const nb=o.tipo||(typeof o.base==='string'?o.base:'cidade');o=Object.assign({},o);if(typeof o.base==='string')delete o.base;let s=ITENS.fundo(Object.assign({ceu:'noite',sol:false,corNuvem:'#3A4050',morro1:'#2E3A40',morro2:'#2A3438',coresMata:['#24302C','#2A3630'],acesos:true,lampioes:[300,960,1620]},o,{nome:nb}));return s+NT.estrelas({h:400})+NT.lua({x:o.lua?o.lua[0]:400,y:o.lua?o.lua[1]:160,r:34})+R(-400,-300,2720,1700,'#101318','opacity="'+(o.escuro??.22)+'"')};
 
 Object.assign(ITENS,V,B,NT,OB,{grade:IG.grade,degraus:IG.degraus,rota:IG.rota,marcador:IG.marcador,terra:IG.terra});
 BIB.CATALOGO={veiculos:Object.keys(V),construcoes:Object.keys(B),natureza:Object.keys(NT),objetos:Object.keys(OB),infograficos:['grade','degraus','rota','marcador','terra'],fundos:Object.keys(FUNDOS)};

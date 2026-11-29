@@ -13,7 +13,7 @@ M.init=function(roteiro){
   M.rot=roteiro;M.planos=roteiro.planos;let t=0;
   M.planos.forEach((p,i)=>{p.i=i;p.t0=t;p.dur=p.dur||5;t+=p.dur});
   M.total=t;M.cam=$('cam');
-  ['fade','dim','card','cn','ct','plate','pn','pr','papel','ps','pt'].forEach(k=>M.ov[k]=$(k));
+  ['fade','dim','card','cn','ct','plate','pn','pr','papel','ps','pt','chamada','kt','ks','pergunta'].forEach(k=>M.ov[k]=$(k));
   // capítulos = planos com cartão
   M.capitulos=M.planos.filter(p=>p.cartao).map(p=>({t:p.t0,num:p.cartao.num,titulo:p.cartao.titulo}));
   return M;
@@ -26,10 +26,11 @@ function construir(p){
   M.cam.appendChild(g);M.g=g;M.atual=p.i;
   M.movs=[...g.querySelectorAll('[data-mv]')].map(el=>{const [dx,dy]=el.dataset.mv.split(',').map(Number);return{el,dx,dy,b:el.dataset.b||el.getAttribute('transform')||''}});
   M.vels=[...g.querySelectorAll('[data-vel]')].map(el=>({el,v:+el.dataset.vel,b:el.dataset.b||el.getAttribute('transform')||''}));
+  M.profs=[...g.querySelectorAll('[data-prof]')].map(el=>({el,p:+el.dataset.prof}));
   M.anims=[...g.querySelectorAll('[data-a]')].map(el=>({el,a:el.dataset.a,ph:+el.dataset.ph||0,esc:+el.dataset.esc||1}));
 }
 const TAU=Math.PI*2,S=Math.sin;
-function animar(t){
+function animar(t,lt=t){
   for(const q of M.anims){const {el,a,ph}=q;let tr='';
     switch(a){
       /* ciclos medidos na referência: passo 0,63 s (ciclo 1,26 s), pernas ±19° (abertura medida 0,25–0,37 da altura, descontado o pé), cabeça sobe/desce ~1,2 % da altura */
@@ -66,6 +67,17 @@ function animar(t){
       case 'lanceta':{const k=(1-Math.cos(t*TAU/2.4+ph))/2;tr=`translate(${(-30*k).toFixed(1)} ${(40*k).toFixed(1)})`;break}
       case 'arremessar':{const k=((t/1.6+ph/TAU)%1+1)%1,a=k<.6?-30-120*(k/.6):-150+150*((k-.6)/.4);tr=`rotate(${a.toFixed(1)})`;break}
       case 'discursar':{const k=S(t*TAU/2.2+ph)*.6+S(t*TAU/1.1+ph)*.4;tr=`rotate(${(-120+25*k).toFixed(1)})`;break}
+      /* desenho progressivo de linhas (rotas de mapa): usa o tempo local do plano */
+      case 'desenhar':{if(!q.len){try{q.len=el.getTotalLength()}catch(e){q.len=2000}}const d=el.dataset,k=U.ease(U.clamp((lt-(+d.de||0))/((+d.ate||3)-(+d.de||0))));
+        if(el.getAttribute('stroke-dasharray')&&el.getAttribute('stroke-dasharray')!=='none'&&!q.tr){el.setAttribute('opacity',k.toFixed(3));continue}
+        q.tr=1;el.setAttribute('stroke-dasharray',q.len.toFixed(1));el.setAttribute('stroke-dashoffset',(q.len*(1-k)).toFixed(1));continue}
+      case 'surgir':el.setAttribute('opacity',U.clamp((lt-(+el.dataset.de||0))/.3).toFixed(3));continue;
+      case 'crescer':{const d=el.dataset,k=U.ease(U.clamp((lt-(+d.de||0))/((+d.ate||1)-(+d.de||0)))),b=+d.base;el.setAttribute('opacity',k>0?1:0);tr=`translate(0 ${(b*(1-k)).toFixed(1)}) scale(1 ${Math.max(k,.001).toFixed(3)})`;break}
+      /* atuação: virar a cabeça (olhar), concordar (aceno de cabeça), joelho que dobra no passo */
+      case 'olhar':{const k=U.clamp(((lt+ph)%6)/6);tr=`scale(${k>.45&&k<.8?-1:1} 1)`;break}
+      case 'concordar':tr=`rotate(${(5*Math.max(0,S(t*TAU/.8+ph))).toFixed(2)} ${el.dataset.ox||0} ${el.dataset.oy||0})`;break
+      case 'canela':tr=`rotate(${(14*Math.max(0,S(t*TAU/1.26+ph-.8))).toFixed(2)})`;break;
+      case 'canelaC':tr=`rotate(${(38*Math.max(0,S(t*TAU/.62+ph-.8))).toFixed(2)})`;break;
       case 'piscar':el.setAttribute('opacity',(.82+.18*S(t*TAU/3+ph)).toFixed(3));continue;
     }
     el.setAttribute('transform',tr);
@@ -79,11 +91,12 @@ M.renderAt=function(t){
   const lt=t-p.t0,pr=U.clamp(lt/p.dur),e=U.ease(pr);
   // câmera: z = zoom, c = centro (coordenadas do quadro 1920x1080)
   const c=p.cam||{},z=U.lerp((c.z||[1,1.04])[0],(c.z||[1,1.04])[1],e),cc=c.c||[[960,540],[960,540]];
-  const cx=U.clamp(U.lerp(cc[0][0],cc[1][0],e),960/z,1920-960/z),cy=U.clamp(U.lerp(cc[0][1],cc[1][1],e),540/z,1080-540/z);
+  const cx=U.clamp(c.seguir?cc[0][0]+c.seguir*lt:U.lerp(cc[0][0],cc[1][0],e),960/z,1920-960/z),cy=U.clamp(U.lerp(cc[0][1],cc[1][1],e),540/z,1080-540/z);
   M.cam.setAttribute('transform',`translate(960 540) scale(${z.toFixed(4)}) translate(${(-cx).toFixed(1)} ${(-cy).toFixed(1)})`);
   for(const m of M.movs)m.el.setAttribute('transform',`translate(${(m.dx*pr).toFixed(1)} ${(m.dy*pr).toFixed(1)}) ${m.b}`);
   for(const m of (M.vels||[]))m.el.setAttribute('transform',`translate(${(m.v*lt).toFixed(1)} 0) ${m.b}`);
-  animar(t);
+  for(const L of (M.profs||[]))L.el.setAttribute('transform',`translate(${((cx-960)*(1-L.p)).toFixed(1)} ${((cy-540)*(1-L.p)).toFixed(1)})`);
+  animar(t,lt);
   // transições: corte (nada), mergulho (preto curto), abertura/fecho de capítulo (preto 0,6 s)
   const tr=p.transicao||'corte',nx=M.planos[i+1];
   let preto=0;
@@ -108,6 +121,15 @@ M.renderAt=function(t){
   const Q=p.papel;
   if(Q&&lt>=(Q.de??.6)&&lt<(Q.ate??p.dur-.4)){if(M.ov.pt.textContent!==Q.titulo){M.ov.ps.textContent=Q.sup||'';M.ov.pt.textContent=Q.titulo}
     const a=U.clamp((lt-(Q.de??.6))/.35)*U.clamp(((Q.ate??p.dur-.4)-lt)/.35);op('papel',a.toFixed(3));M.ov.papel.style.transform=`translate(-50%,0) scale(${(.96+.04*U.clamp((lt-(Q.de??.6))/.35)).toFixed(3)})`}else op('papel',0);
+  // chamada (palavra-chave no canto superior esquerdo): {titulo:'LINHA|LINHA <b>OURO</b>', sub, de, ate}
+  const K=p.chamada;
+  if(K&&lt>=(K.de??.5)&&lt<(K.ate??Math.min(p.dur-.3,(K.de??.5)+6))){const h=K.titulo.split('|').join('<br>');if(M.ov.kt.dataset.h!==h){M.ov.kt.innerHTML=h;M.ov.kt.dataset.h=h;M.ov.ks.textContent=K.sub||''}
+    const de=K.de??.5,ate=K.ate??Math.min(p.dur-.3,de+6),a=U.clamp((lt-de)/.3)*U.clamp((ate-lt)/.3);op('chamada',a.toFixed(3));M.ov.chamada.style.transform=`translateX(${(-1.2*(1-U.ease(U.clamp((lt-de)/.45)))).toFixed(3)}cqw)`}else op('chamada',0);
+  // pergunta-gancho da abertura (centro superior, palavra por palavra; <b> = dourado)
+  const Qg=p.pergunta;
+  if(Qg&&lt>=(Qg.de??.3)&&lt<(Qg.ate??p.dur-.3)){const el=M.ov.pergunta;if(el.dataset.t!==Qg.texto){el.dataset.t=Qg.texto;let ouro=false;
+      el.innerHTML=Qg.texto.split(/\s+/).map(w=>{const ab=/<b>/.test(w),fe=/<\/b>/.test(w);if(ab)ouro=true;const lim=w.replace(/<\/?b>/g,'');const o=ouro;if(fe)ouro=false;return `<span class="${o?'o':''}">${lim}</span>`}).join(' ')}
+    const de=Qg.de??.3,rit=Qg.ritmo??.28,ate=Qg.ate??p.dur-.3;[...el.children].forEach((sp,k)=>{sp.style.opacity=U.clamp((lt-de-k*rit)/.15).toFixed(3)});op('pergunta',U.clamp((ate-lt)/.35).toFixed(3))}else op('pergunta',0);
   return {plano:i,lt};
 };
 M._animar=(lista,t)=>{const bk=M.anims;M.anims=lista;animar(t);M.anims=bk};

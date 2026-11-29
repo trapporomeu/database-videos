@@ -57,7 +57,10 @@ function pessoa(o){
   /* pernas e sapatos */
   const perna=(k)=>{const px=k?3.9:-3.9,c=k?calca:U.shade(calca,-.12);
     const sap=`<path d="M${f(-4.1)},${f(40.6)} h${f(7.2)} q${f(5.2)},0 ${f(5.2)},${f(2.3)} q0,${f(1.3)} ${f(-1.4)},${f(1.3)} h${f(-10.4)} q${f(-.9)},0 ${f(-.9)},${f(-1)}Z" fill="${sapato}"/>`;
-    const p=vestido?sap:R(-3.6*u,-1*u,7.2*u,42.4*u,c,`rx="${f(.6)}"`)+(sujo?R(-3.95*u,24*u,7.9*u,17*u,'#6B4A2E',`opacity="${(.4*sujo).toFixed(2)}"`):'')+sap;
+    const suj=sujo?R(-3.95*u,24*u,7.9*u,17*u,'#6B4A2E',`opacity="${(.4*sujo).toFixed(2)}"`):'';
+    /* com passo: coxa + canela articulada no joelho (dobra na fase de balanço, medida na referência) */
+    const p=vestido?sap:(anda?R(-3.6*u,-1*u,7.2*u,23*u,c,`rx="${f(.6)}"`)+`<g transform="translate(0 ${f(21.2)})"><g data-a="${corre?'canelaC':'canela'}" data-ph="${(fase+(k?0:Math.PI)).toFixed(2)}">${R(-3.6*u,-1*u,7.2*u,22.2*u,c,`rx="${f(.6)}"`)}<g transform="translate(0 ${f(-21.2)})">${suj}${sap}</g></g></g>`
+      :R(-3.6*u,-1*u,7.2*u,42.4*u,c,`rx="${f(.6)}"`)+suj+sap);
     if(sentado)return `<g transform="translate(${f(px*.4)} ${f(-24)})">${R(-1*u,-4*u,22*u,7.9*u,c,`rx="${f(.6)}"`)}<g transform="translate(${f(18)} 0)">${R(-3.95*u,0,7.9*u,21*u,c,`rx="${f(.6)}"`)}<g transform="translate(0 ${f(-20)})">${sap}</g></g></g>`;
     return `<g transform="translate(${f(px)} ${f(-44)})"><g${anda?` data-a="${corre?'pernaC':'perna'}" data-ph="${(fase+(k?0:Math.PI)).toFixed(2)}"`:''}>${p}</g></g>`};
   s+=perna(0)+perna(1);

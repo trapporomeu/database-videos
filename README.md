@@ -1,4 +1,8 @@
-# Banco de dados de estilo — Cartógrafo (@cartografohistoria)
+# Banco de dados de estilo + motor SVG — canal Curva de Nível
+
+> **Comece por [`PROMPT-MESTRE.md`](PROMPT-MESTRE.md)**: o passo a passo do tema ao vídeo pronto, ligando este banco, o site SVG (`motor-svg/`), os prompts e as ferramentas.
+
+Referência de estilo medida: Cartógrafo (@cartografohistoria).
 
 Catálogo para recriar o estilo visual dos vídeos ilustrados em 2D. Cada item tem uma descrição e um trecho de prompt (`prompt`) para colar no gerador.
 
@@ -45,3 +49,12 @@ Medidas de andar, correr e câmera tiradas dos vídeos de referência (ver arqui
 ## Fluxo completo (tema → vídeo)
 `motor-svg/PROMPT-NARRACAO.md` → `blocos-<tema>.json` → `python montar.py` → `python render.py --audio narracao.wav`.
 Exemplo pronto: `motor-svg/blocos-revolta.json` (A Revolta da Vacina, ~10 min).
+
+## palavras-chave-medidas.json (v7)
+Como e quanto aparecem as **chamadas** (palavra-chave no canto superior esquerdo: 0,4–0,7 por minuto, média 0,42) e as
+**perguntas-gancho** da abertura (2–4 no primeiro minuto, palavra por palavra). Campos `chamada` e `pergunta` do motor.
+
+## motor-svg v7
+Vídeo de 26 min (A Revolta da Vacina) gerado por `motor-svg/gerar_revolta_longa.py`; mapas com geografia real (`geo-dados.js`,
+Natural Earth, domínio público); atuação (joelho, conversa), profundidade (primeiro plano, paralaxe, câmera que acompanha),
+noites mais claras, peças sob medida por vídeo (`pecas-<tema>.js`) e verificador de mistura de cenas (`analise/mistura.py`).

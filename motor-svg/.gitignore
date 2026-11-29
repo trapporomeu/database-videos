@@ -1,0 +1,8 @@
+_tts/
+_trechos/
+_v10/
+vozes/
+narracao/
+narracao.wav
+*.mp4
+__pycache__/

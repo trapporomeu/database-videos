@@ -1,4 +1,4 @@
-# Motor SVG v6 — documentário ilustrado 2D (1920×1080)
+# Motor SVG v7 — documentário ilustrado 2D (1920×1080)
 
 - `index.html` — player (`?render` para gravar; `&r=roteiro-demo` para trocar de roteiro)
 - `catalogo.html` — **catálogo animado de todas as peças e movimentos** (abra no navegador)
@@ -26,3 +26,15 @@ Quem anda ou se move agora sempre olha para onde vai (pessoas, veículos, cavalo
 
 ## Voz provisória
 Baixe `voice-pt-br-edresson-low.tar.gz` em https://github.com/rhasspy/piper/releases/tag/v0.0.2 e extraia em `vozes/` (pip install piper-tts soundfile).
+
+## v7 — vídeo longo, mapas reais, atuação, profundidade, chamadas
+- **Comece por `PROMPT-MESTRE.md`**: liga banco de estilo (JSONs do repositório), site SVG, prompts e ferramentas, com as perguntas iniciais.
+- `gerar_revolta_longa.py` → `blocos-revolta-longa.json` → **A Revolta da Vacina, 26 min** (113 blocos, 231 planos, 9 capítulos). `roteiro.json` agora é esta versão; a de 10 min está em `blocos-revolta.json`/`_v10/`.
+- `geo-dados.js` + `extensoes4.js`: **`mapaReal`** (contornos reais Natural Earth, domínio público: 242 países, 27 UFs, 462 rios; rotas que se desenham, marcadores, estilos escuro/claro/papel).
+- **Chamadas** (`chamada`, canto superior esquerdo, 0,4–0,7/min) e **perguntas-gancho** (`pergunta`, palavra por palavra, 2–4 no 1º minuto) — proporção medida, ver `palavras-chave-medidas.json` no banco.
+- **Atuação**: joelho que dobra no passo e na corrida; `conversa` (duas pessoas à mesa), `banco`, `mesaBar`; animações `olhar`, `concordar`.
+- **Profundidade**: `frente` (primeiro plano escuro: arbustos, folhas, poste, multidão), `camada` com paralaxe (`prof`), câmera que acompanha (`cam.seguir`).
+- **Noites** mais claras (fundo `noite` 22 % + tom ≤ 0,35).
+- **Peças sob medida** por vídeo: `pecas-revolta.js` (Palácio do Catete, Escola Militar da Praia Vermelha, Avenida Central, Largo de São Francisco). Genéricas novas: `predioEcletico`, `igrejaBarroca`, `quiosque`, `bondeBurro`, `tilburi`, `barras` (gráfico que cresce).
+- `analise/mistura.py`: confere a mistura de cenas (27 % do tempo em exteriores de dia, medido) e conta chamadas/perguntas.
+- `montar.py`: cache da voz pelo texto do bloco; trilha e ducking rápidos para 30 min (antes travava).

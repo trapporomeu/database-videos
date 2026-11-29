@@ -39,6 +39,13 @@ header span{font-size:15px;opacity:.65;letter-spacing:.5px;text-transform:upperc
 #papel{position:absolute;left:50%;top:9cqw;width:56cqw;transform:translate(-50%,0);background:#EFE4CB;box-shadow:0 .3cqw 1.2cqw #0005;padding:1.4cqw 2cqw 1.6cqw;text-align:center;opacity:0;pointer-events:none;border-radius:.15cqw}
 #papel .s{font:600 1.45cqw/1 'Barlow Condensed',sans-serif;letter-spacing:.18cqw;color:#5E5348;text-transform:uppercase;margin-bottom:.9cqw}
 #papel .s:empty{display:none}
+#chamada{position:absolute;left:3.4cqw;top:3.2cqw;opacity:0;pointer-events:none;text-align:left}
+#chamada .k{font:800 3.9cqw/1.0 'Barlow Condensed',sans-serif;color:#FBF7EE;text-transform:uppercase;letter-spacing:.03cqw;-webkit-text-stroke:.34cqw #2B2018;paint-order:stroke fill;text-shadow:0 .15cqw .4cqw #0006}
+#chamada .k b,#pergunta .o{color:var(--gold)}
+#chamada .l{width:5.5cqw;height:.32cqw;background:var(--gold);margin:.7cqw 0 .55cqw}
+#chamada .s{font:600 1.6cqw/1.25 'Barlow Condensed',sans-serif;color:#FBF7EE;letter-spacing:.1cqw;text-transform:uppercase;-webkit-text-stroke:.22cqw #2B2018;paint-order:stroke fill;max-width:34cqw}
+#chamada .s:empty{display:none}
+#pergunta{position:absolute;left:8%;right:8%;top:4.2cqw;text-align:center;opacity:0;pointer-events:none;font:800 4.3cqw/1.08 'Barlow Condensed',sans-serif;color:#FBF7EE;text-transform:uppercase;letter-spacing:.03cqw;-webkit-text-stroke:.36cqw #2B2018;paint-order:stroke fill;text-shadow:0 .15cqw .45cqw #0007}
 #papel .t{font:700 3.1cqw/1.12 'Fraunces',serif;color:#2B2420;text-transform:uppercase}
 .ctrl{width:min(1280px,100%);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 button{font:800 16px 'Barlow Condensed',sans-serif;letter-spacing:.8px;text-transform:uppercase;background:#2a241c;color:var(--cream);border:1px solid #4a3f30;border-radius:4px;padding:8px 14px;cursor:pointer}
@@ -57,7 +64,7 @@ body.render .stage{width:1920px;height:1080px;border-radius:0;box-shadow:none}
 </style>
 </head>
 <body>
-<header><h1 id="titulo">Motor SVG</h1><span id="sub"><a href="catalogo.html" style="color:#E8B347">Catálogo de peças e movimentos →</a> · <a href="index.html?r=roteiro-demo" style="color:#E8B347">Demo de movimentos</a> · <a href="index.html" style="color:#E8B347">Revolta da Vacina</a></span></header>
+<header><h1 id="titulo">Motor SVG</h1><span id="sub"><a href="catalogo.html" style="color:#E8B347">Catálogo de peças e movimentos →</a> · <a href="index.html?r=roteiro-demo" style="color:#E8B347">Demo de movimentos</a> · <a href="index.html" style="color:#E8B347">Revolta da Vacina (26 min)</a></span></header>
 <div class="stage" id="stage">
   <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Animação ilustrada">
     <defs>
@@ -71,6 +78,8 @@ body.render .stage{width:1920px;height:1080px;border-radius:0;box-shadow:none}
   <div class="ov" id="dim"></div>
   <div class="ov" id="card"><div class="n" id="cn"></div><div class="l"></div><div class="t" id="ct"></div></div>
   <div id="plate" class="esq"><div class="tx"><div class="nm" id="pn"></div><div class="rl" id="pr"></div></div><div class="bar"></div></div>
+  <div id="chamada"><div class="k" id="kt"></div><div class="l"></div><div class="s" id="ks"></div></div>
+  <div id="pergunta"></div>
   <div id="papel"><div class="s" id="ps"></div><div class="t" id="pt"></div></div>
   <div class="ov" id="fade"></div>
 </div>
@@ -84,7 +93,7 @@ body.render .stage{width:1920px;height:1080px;border-radius:0;box-shadow:none}
 <footer>Cada plano do vídeo é uma linha do <b>roteiro.json</b>: fundo, pessoas, objetos, câmera, transição, legenda de lugar/nome e cartão de papel. A biblioteca desenha as peças e o motor anima por tempo, por isso o mesmo arquivo serve para assistir aqui e para gravar o MP4 (render.py). Espaço = pausa · ← → = capítulo anterior/seguinte.</footer>
 <script src="biblioteca.js"></script>
 <script src="extensoes.js"></script>
-<script src="extensoes2.js"></script><script src="extensoes3.js"></script>
+<script src="extensoes2.js"></script><script src="extensoes3.js"></script><script src="geo-dados.js"></script><script src="extensoes4.js"></script><script src="pecas-revolta.js"></script>
 <script src="motor.js"></script>
 <script src="roteiro.js"></script>
 <script src="roteiro-demo.js"></script>

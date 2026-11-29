@@ -18,14 +18,18 @@ def piper(texto,saida):
     voz=os.path.join(AQUI,'vozes','pt-br-edresson-low.onnx')
     subprocess.run([sys.executable,'-m','piper','-m',voz,'-f',saida,'--length-scale','1.12','--sentence-silence','0.35','--noise-scale','0.55'],input=texto.encode(),check=True,capture_output=True)
 def musica(T,seed=1):
-    t=np.arange(int(T*SR))/SR; out=np.zeros_like(t,dtype=np.float32)
+    # pad Dm–Bb–F–C; cada acorde é sintetizado só no seu trecho (rápido mesmo para 30 min)
+    n=int(T*SR); out=np.zeros(n,dtype=np.float32)
     acordes=[[146.8,220,293.7,349.2],[116.5,174.6,233.1,293.7],[174.6,220,261.6,349.2],[130.8,196,261.6,329.6]]   # Dm Bb F C
     seg=8.0
     for i in range(int(T/seg)+1):
-        a=acordes[i%4];t0=i*seg;m=(t>=t0-1)&(t<t0+seg+1.5);tt=t[m]-t0
+        a=acordes[i%4];t0=i*seg;i0=max(0,int((t0-1)*SR));i1=min(n,int((t0+seg+1.5)*SR))
+        if i1<=i0:continue
+        tt=(np.arange(i0,i1)/SR-t0).astype(np.float32)
         env=np.clip(np.minimum((tt+1)/2.5,(seg+1.5-tt)/2.5),0,1)
-        for f in a: out[m]+=(np.sin(2*np.pi*f*tt)+.3*np.sin(2*np.pi*2*f*tt+.5))*env*.06
-    k=int(SR*0.004);out=np.convolve(out,np.ones(k)/k,'same')
+        for f in a: out[i0:i1]+=(np.sin(2*np.pi*f*tt)+.3*np.sin(2*np.pi*2*f*tt+.5))*env*.06
+    k=int(SR*0.004);c=np.cumsum(np.concatenate([[0],out]));out=((c[k:]-c[:-k])/k).astype(np.float32);out=np.pad(out,(k//2,n-len(out)-k//2))
+    t=np.arange(n,dtype=np.float32)/SR
     return out*(1+.15*np.sin(2*np.pi*t/9))
 def main(arq):
     D=json.load(open(arq,encoding='utf-8'));blocos=D['blocos']
@@ -44,13 +48,14 @@ def main(arq):
               dict(t='svg',d=f'<text x="960" y="520" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="120" fill="#F4EBD3" letter-spacing="6">{D.get("canal","").upper()}</text><rect x="760" y="570" width="400" height="4" fill="#E8B347"/><text x="960" y="650" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="44" letter-spacing="10" fill="#E8B347">{D["titulo"].upper()}</text>')]))
             add_audio(silencio(TITULO))
         pronto=[os.path.join('narracao',nome+x) for x in ('.mp3','.wav','.m4a') if os.path.exists(os.path.join('narracao',nome+x))]
-        wav=os.path.join('_tts',nome+'.wav')
+        import hashlib;h=hashlib.md5(b['texto'].encode()).hexdigest()[:12]
+        wav=os.path.join('_tts',(nome if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
         if pronto: to_wav(pronto[0],wav,grave=False)
         elif not os.path.exists(wav):
-            raw=os.path.join('_tts',nome+'_raw.wav');piper(b['texto'],raw);to_wav(raw,wav)
+            raw=os.path.join('_tts','t'+h+'_raw.wav');piper(b['texto'],raw);to_wav(raw,wav)
         a=ler(wav); d=len(a)/SR
         if b.get('cartao'):
-            p0=json.loads(json.dumps(b['planos'][0]));p0.pop('p',None);[p0.pop(k,None) for k in ('local','placa','papel')]
+            p0=json.loads(json.dumps(b['planos'][0]));p0.pop('p',None);[p0.pop(k,None) for k in ('local','placa','papel','chamada','pergunta')]
             p0.update(dur=CARD,cartao=dict(b['cartao'],ate=3.9),transicao='corte');planos.append(p0);add_audio(silencio(CARD))
         tot=d+GAP; ps=b['planos']; soma=sum(p.get('p',1) for p in ps)
         ini=t
@@ -66,7 +71,7 @@ def main(arq):
             dd=d*len(f)/tc;srt.append((x,x+dd,f));x+=dd
     voz=np.concatenate(faixa).astype(np.float32);T=len(voz)/SR
     mus=musica(T+1)[:len(voz)];mus=np.pad(mus,(0,len(voz)-len(mus)));
-    env=np.convolve(np.abs(voz),np.ones(int(SR*.3))/(SR*.3),'same');duck=1-.55*np.clip(env/ (env.max()*.25+1e-9),0,1)
+    k=int(SR*.3);c=np.cumsum(np.concatenate([[0],np.abs(voz).astype(np.float64)]));env=np.pad((c[k:]-c[:-k])/k,(k//2,len(voz)-(len(c)-k)-k//2));duck=1-.55*np.clip(env/ (env.max()*.25+1e-9),0,1)
     mix=voz/ (np.abs(voz).max()+1e-9)*.9+mus*duck*.9
     import soundfile as sf;sf.write('_tts/mix.wav',mix,SR)
     subprocess.run(['ffmpeg','-v','error','-y','-i','_tts/mix.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=7','-ar','48000','-c:a','pcm_s16le','narracao.wav'],check=True)

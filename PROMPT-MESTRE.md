@@ -1,0 +1,60 @@
+# PROMPT-MESTRE — do tema ao vídeo pronto (canal Curva de Nível)
+
+Cole este arquivo no Claude (de preferência no **Claude Code**, aberto na pasta do repositório `database-videos`) e escreva só o tema.
+Ele liga as quatro partes do sistema:
+
+| Parte | Onde está | Para que serve |
+|---|---|---|
+| **Banco de estilo** | raiz do repo: `*.json` | medidas do estilo de referência: cores, luz, proporções, câmera, cortes, movimentos, textos, chamadas |
+| **Site SVG (motor)** | `motor-svg/` (`index.html`, `motor.js`, `biblioteca.js`, `extensoes*.js`, `geo-dados.js`, `pecas-<tema>.js`, `catalogo.html`) | desenha e anima cada plano por tempo; o mesmo arquivo serve para assistir e para gravar |
+| **Prompts** | `motor-svg/PROMPT-NARRACAO.md`, `motor-svg/PROMPT-ROTEIRO.md` | pesquisa → narração → blocos/planos |
+| **Ferramentas** | `motor-svg/montar.py`, `render.py`, `analise/*.py` | voz e tempos, gravação do MP4, verificações |
+
+---
+
+## Passo 0 — perguntas antes de começar (sempre)
+Antes de produzir qualquer coisa, pergunte e espere a resposta:
+1. **Tema** e recorte (período, lugar, ponto de vista).
+2. **Duração** (10 min ≈ 1.100 palavras · 25 min ≈ 3.000 · 30 min ≈ 3.500).
+3. **Voz**: provisória (Piper, grátis) ou definitiva (ElevenLabs — quantos créditos há? uso comercial exige plano pago) ou gravação própria.
+4. **Trilha**: pad sintético provisório, faixa própria (arquivo) ou sem trilha. **Efeitos sonoros**: sim/não.
+5. **Legendas**: só `.srt` separado (padrão — a referência não usa legenda corrida na tela) ou queimadas no vídeo.
+6. Se já existem **peças sob medida** (prédios, veículos, uniformes) ou fotos de referência para elas.
+
+## Passo 1 — pesquisa e narração
+Siga `motor-svg/PROMPT-NARRACAO.md`. Entregue: narração em blocos, fontes de cada fato, lista de 2–4 perguntas-gancho, ~15 chamadas
+(palavras-chave), lista de capítulos e lista de peças sob medida.
+
+## Passo 2 — peças sob medida
+Crie `motor-svg/pecas-<tema>.js` (seção 7 do `PROMPT-ROTEIRO.md`), inclua em `index.html` e confira em `catalogo.html`.
+
+## Passo 3 — planos
+Siga `motor-svg/PROMPT-ROTEIRO.md` e escreva `motor-svg/gerar_<tema>.py` no modelo de `gerar_revolta_longa.py`:
+- ~7 s por plano; mistura de cenas (27 % do tempo em exteriores de dia); mapas reais (`mapaReal`) sempre que a história mudar de lugar;
+- `chamada` 0,4–0,7/min; `pergunta` 2–4 só no 1º minuto; `cartao` por capítulo; `placa` na 1ª aparição de cada pessoa;
+- atuação (conversas, reações, joelho no passo), profundidade (`frente`, `camada`, `cam.seguir`), noites claras o bastante (tom ≤ 0,35).
+Use as medidas do banco: `especificacoes-medidas.json` (proporções, horizonte, cores), `movimentos-medidos.json` (andar, correr, câmera),
+`estatisticas-cortes-e-audio.json` (ritmo, −14 LUFS), `palavras-chave-medidas.json` (chamadas e perguntas), `biblioteca-svg.json` (peças).
+
+## Passo 4 — montar, verificar e gravar
+```bash
+cd motor-svg
+python gerar_<tema>.py
+python montar.py blocos-<tema>.json            # voz, tempos, roteiro.json/.js, narracao.wav, legendas.srt, narracao.txt
+python -m http.server 8765 &                   # para os verificadores e para assistir em http://127.0.0.1:8765
+python analise/verifica_direcao.py roteiro     # 0 problemas = ninguém anda de costas
+python analise/mistura.py roteiro.json         # mistura de cenas e chamadas
+python render.py --workers 4 --jpg --audio narracao.wav --saida <tema>.mp4
+```
+Antes de entregar, abra 10–15 quadros espalhados (`render.py --de X --ate Y`) e confira textos, noites, mapas e direção.
+Voz definitiva: arquivos em `narracao/b001.mp3…` e rode `montar.py` de novo (os tempos se reajustam).
+
+## Passo 5 — entregar e guardar
+- Vídeo final em `videos/` (fora do git se passar de 100 MB) e `.srt` ao lado.
+- Commit no repositório: `pecas-<tema>.js`, `gerar_<tema>.py`, `blocos-<tema>.json`, peças genéricas novas e atualização de `biblioteca-svg.json`.
+
+## Limites honestos
+- O objetivo é **fidelidade de estilo** (proporções, cores, ritmo, movimentos medidos), não copiar desenhos específicos de outro canal.
+  O vídeo é do Curva de Nível e não deve ser apresentado como de outro criador.
+- Quadros de referência foram vistos a cada 10 s; movimentos finos foram medidos em trechos, não no vídeo inteiro.
+- A voz provisória é robótica; para publicar, use voz definitiva.
