@@ -1,0 +1,12 @@
+{
+  "_nota": "Movimento dos personagens medido por código em trechos de 30 fps dos vídeos de referência (template matching + abertura das pernas por máscara de cor). Valores relativos à altura da figura (h).",
+  "animacao": {"quadros_por_segundo": 30, "observacao": "a figura muda em todos os quadros (não é animação 'em dois'); movimento é contínuo e suave"},
+  "andar": {"duracao_do_passo_s": 0.63, "ciclo_completo_s": 1.26, "angulo_perna_graus": 19, "abertura_max_pes_h": 0.37, "abertura_min_pes_h": 0.17,
+            "balanco_vertical_cabeca_h": 0.012, "balanco_por_passo": 1, "bracos": "quase parados, oscilam ~±9°; muitos carregam objetos (saco no ombro, mochila, ferramenta)",
+            "velocidade_h_por_s": 0.30, "joelho": "perna de trás dobra levemente no fim do passo (não implementado)"},
+  "correr": {"ciclo_s": 0.62, "angulo_perna_graus": 40, "bracos": "dobrados ~95°, oscilam ±38°", "pulo_vertical_h": 0.03, "velocidade_h_por_s": 0.85, "uso": "crianças, fuga, perseguição"},
+  "camera": {"zoom_mediano_por_s": 0.011, "pan_mediano_px_s_1080p": 14, "pan_p90_px_s": 190, "planos_parados_pct": 22,
+             "acompanhamento": "em cenas de rua a câmera faz pan contínuo acompanhando veículos/pessoas (~150 px/s)"},
+  "gestos_observados": ["aperto de mão", "falar com leve movimento de cabeça", "apontar", "braços cruzados", "mão na cabeça/rosto", "carregar saco no ombro", "cavar com pá e picareta", "subir escada", "pedalar", "remar", "cavalgar", "marchar sincronizado", "protesto com braço erguido"],
+  "implementacao": "motor-svg/motor.js (função animar) e biblioteca.js (pessoa: anda, anda:'correr', braco, fala, saco, mochila, sentado, crianca)"
+}

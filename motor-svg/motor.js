@@ -25,14 +25,30 @@ function construir(p){
     (p.tom?`<rect x="-400" y="-300" width="2720" height="1700" fill="${p.tom[0]}" opacity="${p.tom[1]}"/>`:'');
   M.cam.appendChild(g);M.g=g;M.atual=p.i;
   M.movs=[...g.querySelectorAll('[data-mv]')].map(el=>{const [dx,dy]=el.dataset.mv.split(',').map(Number);return{el,dx,dy,b:el.dataset.b||el.getAttribute('transform')||''}});
+  M.vels=[...g.querySelectorAll('[data-vel]')].map(el=>({el,v:+el.dataset.vel,b:el.dataset.b||el.getAttribute('transform')||''}));
   M.anims=[...g.querySelectorAll('[data-a]')].map(el=>({el,a:el.dataset.a,ph:+el.dataset.ph||0,esc:+el.dataset.esc||1}));
 }
 const TAU=Math.PI*2,S=Math.sin;
 function animar(t){
   for(const q of M.anims){const {el,a,ph}=q;let tr='';
     switch(a){
-      case 'perna':tr=`rotate(${(22*S(t*TAU/1.5+ph)).toFixed(2)})`;break;
-      case 'braco':tr=`rotate(${(-18*S(t*TAU/1.5+ph)).toFixed(2)})`;break;
+      /* ciclos medidos na referência: passo 0,63 s (ciclo 1,26 s), pernas ±19° (abertura medida 0,25–0,37 da altura, descontado o pé), cabeça sobe/desce ~1,2 % da altura */
+      case 'perna':tr=`rotate(${(19*S(t*TAU/1.26+ph)).toFixed(2)})`;break;
+      case 'braco':tr=`rotate(${(-9*S(t*TAU/1.26+ph)).toFixed(2)})`;break;
+      case 'passo':{const h=+el.dataset.h||100;tr=`translate(0 ${(-.012*h*(1-Math.abs(S(t*TAU/1.26+ph)))).toFixed(2)})`;break}
+      case 'pernaC':tr=`rotate(${(40*S(t*TAU/.62+ph)).toFixed(2)})`;break;
+      case 'bracoC':tr=`rotate(${(-38*S(t*TAU/.62+ph)).toFixed(2)})`;break;
+      case 'pulo':{const h=+el.dataset.h||100;tr=`translate(0 ${(-.03*h*Math.abs(S(t*TAU/.62+ph))).toFixed(2)})`;break}
+      case 'cavar':{const k=(1-Math.cos(t*TAU/1.6+ph))/2;tr=`rotate(${(-40*k).toFixed(2)})`;break}
+      case 'aperto':tr=`rotate(${(6*S(t*TAU/.5+ph)).toFixed(2)})`;break;
+      case 'gesto':{const k=S(t*TAU/1.7+ph)*.6+S(t*TAU/.9+ph*2)*.4;tr=`rotate(${(14*k).toFixed(2)})`;break}
+      case 'falar':{const k=S(t*TAU/1.3+ph)*.7+S(t*TAU/.55+ph)*.3;tr=`rotate(${(2.5*k).toFixed(2)} ${el.dataset.ox} ${el.dataset.oy})`;break}
+      case 'cavalo':tr=`rotate(${(24*S(t*TAU/.9+ph)).toFixed(2)})`;break;
+      case 'remo':tr=`rotate(${(30*S(t*TAU/2+ph)).toFixed(2)})`;break;
+      case 'balancoAgua':tr=`translate(0 ${(3*S(t*TAU/3+ph)).toFixed(2)}) rotate(${(.6*S(t*TAU/4+ph)).toFixed(2)})`;break;
+      case 'bandeira':tr=`skewY(${(4*S(t*TAU/1.4+ph)).toFixed(2)})`;break;
+      case 'passaro':tr=`scale(1 ${(1-.8*Math.abs(S(t*TAU/.5+ph))).toFixed(2)})`;break;
+      case 'giro':tr=`rotate(${((t*90+ph*57)%360).toFixed(1)})`;break;
       case 'picar':{const k=(1-Math.cos(t*TAU/1.8+ph))/2;tr=`rotate(${(-25-140*Math.pow(k,1.6)).toFixed(2)})`;break}
       case 'acenar':tr=`rotate(${(-12+16*S(t*TAU/1+ph)).toFixed(2)})`;break;
       case 'pular':tr=`translate(0 ${(-14*Math.abs(S(t*TAU/1.1+ph))).toFixed(2)})`;break;
@@ -43,6 +59,7 @@ function animar(t){
       case 'poeira':{const k=((t/3.6+ph)%1+1)%1;tr=`translate(${(-30*k).toFixed(1)} ${(-160*k).toFixed(1)}) scale(${(.4+1.4*k).toFixed(3)})`;
         el.setAttribute('opacity',(k<.2?k/.2*.55:.55*(1-(k-.2)/.8)).toFixed(3));break}
       case 'chuva':tr=`translate(${(-8*((t*3)%1)).toFixed(1)} ${(60*((t*3)%1)).toFixed(1)})`;break;
+      case 'tracejado':el.setAttribute('stroke-dashoffset',(-t*40).toFixed(1));continue;
       case 'piscar':el.setAttribute('opacity',(.82+.18*S(t*TAU/3+ph)).toFixed(3));continue;
     }
     el.setAttribute('transform',tr);
@@ -59,6 +76,7 @@ M.renderAt=function(t){
   const cx=U.clamp(U.lerp(cc[0][0],cc[1][0],e),960/z,1920-960/z),cy=U.clamp(U.lerp(cc[0][1],cc[1][1],e),540/z,1080-540/z);
   M.cam.setAttribute('transform',`translate(960 540) scale(${z.toFixed(4)}) translate(${(-cx).toFixed(1)} ${(-cy).toFixed(1)})`);
   for(const m of M.movs)m.el.setAttribute('transform',`translate(${(m.dx*pr).toFixed(1)} ${(m.dy*pr).toFixed(1)}) ${m.b}`);
+  for(const m of (M.vels||[]))m.el.setAttribute('transform',`translate(${(m.v*lt).toFixed(1)} 0) ${m.b}`);
   animar(t);
   // transições: corte (nada), mergulho (preto curto), abertura/fecho de capítulo (preto 0,6 s)
   const tr=p.transicao||'corte',nx=M.planos[i+1];
@@ -86,5 +104,7 @@ M.renderAt=function(t){
     const a=U.clamp((lt-(Q.de??.6))/.35)*U.clamp(((Q.ate??p.dur-.4)-lt)/.35);op('papel',a.toFixed(3));M.ov.papel.style.transform=`translate(-50%,0) scale(${(.96+.04*U.clamp((lt-(Q.de??.6))/.35)).toFixed(3)})`}else op('papel',0);
   return {plano:i,lt};
 };
+M._animar=(lista,t)=>{const bk=M.anims;M.anims=lista;animar(t);M.anims=bk};
+M._coletar=root=>[...root.querySelectorAll('[data-a]')].map(el=>({el,a:el.dataset.a,ph:+el.dataset.ph||0,esc:+el.dataset.esc||1}));
 global.MOTOR=M;
 })(window);

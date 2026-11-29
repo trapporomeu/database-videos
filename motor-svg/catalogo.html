@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo da biblioteca SVG</title>
+<style>
+@font-face{font-family:'Barlow Condensed';font-weight:500;src:url(fontes/barlow-condensed-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-weight:800;src:url(fontes/barlow-condensed-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-weight:700;src:url(fontes/fraunces-latin-700-normal.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0}body{background:#15130f;color:#F4EBD3;font-family:'Barlow Condensed',sans-serif;padding:20px 16px 40px}
+h1{font:700 30px 'Fraunces',serif;margin-bottom:4px}p.d{opacity:.65;font-size:16px;margin-bottom:22px;max-width:900px}
+h2{font:800 20px 'Barlow Condensed';letter-spacing:2px;text-transform:uppercase;color:#E8B347;margin:26px 0 10px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}.g.f{grid-template-columns:repeat(auto-fill,minmax(360px,1fr))}
+.c{background:#C9B48E;border-radius:6px;overflow:hidden}.c svg{display:block;width:100%;aspect-ratio:4/3}.g.f .c svg{aspect-ratio:16/9}
+.c b{display:block;background:#221d17;padding:6px 9px;font:500 15px 'Barlow Condensed';letter-spacing:.5px}
+.c b code{color:#E8B347;font-family:inherit}
+</style></head><body>
+<h1>Catálogo da biblioteca SVG</h1>
+<p class="d">Todas as peças e movimentos disponíveis para o roteiro.json. O nome em dourado é o valor de <code>"t"</code> (peças) ou a opção da pessoa (movimentos). Movimentos calibrados por medição: passo 0,63 s (ciclo 1,26 s), pernas ±19°, cabeça sobe e desce 1,2 % da altura, velocidade ≈ 0,3 × altura por segundo.</p>
+<div id="root"></div>
+<svg width="0" height="0" style="position:absolute"><defs>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".8"/><stop offset="1" stop-color="#FFE7A8" stop-opacity="0"/></radialGradient>
+<radialGradient id="fireglow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FF9A3C" stop-opacity=".75"/><stop offset="1" stop-color="#FF9A3C" stop-opacity="0"/></radialGradient></defs></svg>
+<script src="biblioteca.js"></script><script src="extensoes.js"></script><script src="motor.js"></script>
+<script>
+const {ITENS,FUNDOS,CATALOGO}=BIB,NS='http://www.w3.org/2000/svg',root=document.getElementById('root');
+const pp=(o)=>Object.assign({t:'pessoa',x:0,y:0,h:300,dir:1,vel:0,pele:'#C68A62',camisa:'#E4D9C2',calca:'#4A4540',cabelo:'#2A1E18'},o);
+const SECOES=[
+ ['Movimentos e poses de pessoas',[
+  ['andar · anda:true',pp({anda:true})],['correr · anda:"correr"',pp({anda:'correr',chapeu:'palha'})],['marchar · uniforme + anda',pp({anda:true,paleto:'#2F3D55',camisa:'#2F3D55',calca:'#E9E4D8',chapeu:'kepi',fuzil:true})],
+  ['picareta · braco:"picareta"',pp({braco:'picareta',chapeu:'palha',semcamisa:true,sujo:.6,calca:'#3F5B7B'})],['pá · braco:"pa"',pp({braco:'pa',chapeu:'bone',corChapeu:'#B33A3A',sujo:.4})],
+  ['aperto de mão · braco:"aperto"',pp({braco:'aperto',paleto:'#57524C',bigode:true})],['falar · fala:true + braco:"gesto"',pp({fala:true,braco:'gesto',camisa:'#C7D1D9'})],
+  ['acenar · braco:"erguido"',pp({braco:'erguido',cls:'pular'})],['braços cruzados',pp({braco:'cruzado'})],['apontar',pp({braco:'apontar',paleto:'#3F3B38',chapeu:'coco'})],
+  ['mão na cabeça · braco:"cabeca"',pp({braco:'cabeca',pele:'#8A5438'})],['mãos para trás · braco:"costas"',pp({braco:'costas',paleto:'#6E655C',chapeu:'cartola',barba:true,cabelo:'#B7AFA6'})],
+  ['segurar objeto',pp({braco:'segurar',vestido:'#F4F1EA',chapeu:'touca',coque:true,pele:'#E1B38A'})],['saco no ombro · saco:true',pp({anda:true,saco:true,braco:'ombro',semcamisa:true})],
+  ['mochila · mochila:true',pp({anda:true,mochila:true,chapeu:'palha'})],['sentado · sentado:true',pp({sentado:true,braco:'segurar',paleto:'#2F2A27'})],
+  ['criança · crianca:true',pp({crianca:true,h:180,anda:'correr',camisa:'#E8C04A'})],['idoso · bengala:true',pp({bengala:true,cabelo:'#B7AFA6',careca:true,bigode:true,paleto:'#57524C'})],
+  ['mulher · vestido + chapéu',pp({vestido:'#6E5A86',chapeu:'feminino',coque:true,anda:true,pele:'#A76F4B'})],['respirar · cls:"balanco"',pp({cls:'balanco',suspensorio:true})],
+  ['cavalo com cavaleiro',{t:'cavalo',x:0,y:0,anda:true,cavaleiro:{paleto:'#2F3D55',camisa:'#2F3D55',calca:'#E9E4D8',chapeu:'kepi',barba:true,pele:'#E1B38A'}}],
+  ['canoa remando',{t:'canoa',x:0,y:0,n:2}]]],
+ ['Veículos',CATALOGO.veiculos.map(k=>[k,{t:k,x:0,y:0,mv:k==='carro'?[1,0]:null,vagoes:k==='locomotiva'?1:undefined,gente:k==='caminhao'||k==='barco'}])],
+ ['Construções',CATALOGO.construcoes.map(k=>[k,{t:k,x:0,y:0,faixa:k==='palanque'?'VOTE':undefined,texto:k==='loja'?'ARMAZÉM':undefined,palafita:k==='casaMadeira'?40:undefined}]).concat([['sobrado',{t:'sobrado',x:0,y:0,w:300,h:260,cor:'#BE9D92'}],['igreja',{t:'igreja',x:0,y:0}],['bonde',{t:'bonde',x:0,y:0}],['carroca',{t:'carroca',x:0,y:0,carga:true}],['navio',{t:'navio',x:0,y:0}],['bandeira',{t:'bandeira',x:0,y:0}]])],
+ ['Natureza e efeitos',CATALOGO.natureza.filter(k=>!['estrelas','lua','rioFaixa'].includes(k)).map(k=>[k,{t:k,x:0,y:0}]).concat([['arvore',{t:'arvore',x:0,y:0,r:60}],['palmeira',{t:'palmeira',x:0,y:0,h:260}],['fogo',{t:'fogo',x:0,y:0}],['fumaca',{t:'fumaca',x:0,y:0,n:6}],['poeira',{t:'poeira',x:0,y:0,n:3}],['entulho',{t:'entulho',x:0,y:0,w:300}],['nuvem',{t:'nuvem',x:0,y:0}]])],
+ ['Interiores e objetos',CATALOGO.objetos.map(k=>[k,{t:k,x:0,y:0,manchete:'REVOLTA NO RIO',titulo:'249',sup:'TOTAL',sub:'PESSOAS',radio:k==='barril'}]).concat([['mesa',{t:'mesa',x:0,y:0}],['quadro',{t:'quadro',x:0,y:0}],['relogio',{t:'relogio',x:0,y:0}],['janela',{t:'janela',x:0,y:0}],['cartaz',{t:'cartaz',x:0,y:0}],['letreiro',{t:'letreiro',x:0,y:0,w:300,texto:'ARMAZÉM'}],['corda',{t:'corda',xs:[0,160,320],y:0,h:110}],['trouxa',{t:'trouxa',x:0,y:0}],['rato',{t:'rato',x:0,y:0}]])],
+ ['Infográficos e mapa',[['grade (bonecos)',{t:'grade',x:0,y:0,cols:10,rows:5,destaques:[13,27,41]}],['degraus',{t:'degraus',x:0,y:0}],['marcador + rota',{t:'svg',d:ITENS.rota({pontos:[[0,0],[300,-120],[520,40]]})+ITENS.marcador({x:0,y:0,texto:'ASSUNÇÃO'})+ITENS.marcador({x:520,y:40,texto:'RIO'})}],['terra (massa de terra)',{t:'terra',semente:4,cx:0,cy:0,r:200}]]]
+];
+const FUND=[['cidade',{}],['cidade · noite',{nome:'noite'}],['porto',{}],['campo',{}],['floresta + rio',{nome:'floresta',rio:150}],['vila',{}],['acampamento',{}],['cava',{}],['interior',{}],['tribunal',{}],['salaAula',{texto:'1904'}],['cozinha',{}],['mapa',{}]];
+const todas=[];
+function celula(sec,label,html,fundo){
+  const c=document.createElement('div');c.className='c';const sv=document.createElementNS(NS,'svg');const g=document.createElementNS(NS,'g');
+  g.innerHTML=html;sv.appendChild(g);c.appendChild(sv);const b=document.createElement('b');b.innerHTML=label.replace(/^([^·]+)/,m=>'<code>'+m.trim()+'</code> ');c.appendChild(b);sec.appendChild(c);
+  if(fundo){sv.setAttribute('viewBox','0 0 1920 1080');sv.setAttribute('preserveAspectRatio','xMidYMid slice')}
+  else{const bb=g.getBBox(),p=Math.max(bb.width,bb.height)*.18+10;let w=bb.width+2*p,h=bb.height+2*p;if(w/h>4/3)h=w*.75;else w=h*4/3;
+    sv.setAttribute('viewBox',`${bb.x+bb.width/2-w/2} ${bb.y+bb.height/2-h/2} ${w} ${h}`);}
+  todas.push(...MOTOR._coletar(sv));
+}
+for(const [tit,itens] of SECOES){const h=document.createElement('h2');h.textContent=tit+' ('+itens.length+')';root.appendChild(h);const d=document.createElement('div');d.className='g';root.appendChild(d);
+  for(const [lab,e] of itens){let html='';try{html=ITENS[e.t](e)}catch(err){html=`<text>${err}</text>`}celula(d,lab,html)}}
+{const h=document.createElement('h2');h.textContent='Fundos prontos ('+FUND.length+')';root.appendChild(h);const d=document.createElement('div');d.className='g f';root.appendChild(d);
+  for(const [lab,o] of FUND)celula(d,lab,FUNDOS[o.nome||lab.split(' ')[0]](o),true)}
+const t0=performance.now();(function loop(){MOTOR._animar(todas,(performance.now()-t0)/1000);requestAnimationFrame(loop)})();
+</script></body></html>

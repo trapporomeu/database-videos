@@ -39,20 +39,25 @@ const PAL={
 function pessoa(o){
   const {x=0,y=0,h=120,dir=1,pele='#E1B38A',camisa='#F0ECE4',paleto=null,calca='#3A3632',cabelo='#402D21',chapeu=null,braco='baixo',anda=false,
     vestido=null,mv=null,bigode=false,barba=false,careca=false,cls=null,item='',fuzil=false,sapato='#3B2A22',fase=0,coque=false,suspensorio=false,
-    semcamisa=false,sujo=0,sombra=.22,faixa=null}=o;
+    semcamisa=false,sujo=0,sombra=.22,faixa=null,crianca=false,sentado=false,fala=false,mochila=false,saco=false,bengala=false,vel=null}=o;
   const u=h/100,f=n=>(n*u).toFixed(2);
   const base=`translate(${x} ${y}) scale(${dir} 1)`;
   const roupa=semcamisa?pele:(paleto||camisa), roupaS=U.shade(roupa,-.16), traco=U.shade(roupa,-.26);
   const peleS=U.shade(pele,-.14);
-  let s=`<g transform="${base}" data-b="${base}"${mv?` data-mv="${mv[0]},${mv[1]}"`:''}>`;
-  if(cls)s+=`<g data-a="${cls}" data-ph="${fase}">`;
+  const corre=anda==='correr', V=vel??(anda&&!mv?(corre?.85:.3)*h*dir:null);   // velocidade medida: andar ≈ 0,3 × altura / s
+  let s=`<g transform="${base}" data-b="${base}"${mv?` data-mv="${mv[0]},${mv[1]}"`:''}${V?` data-vel="${V.toFixed(1)}"`:''}>`;
   s+=`<ellipse cx="${f(1.5)}" cy="${f(.6)}" rx="${f(14)}" ry="${f(2)}" fill="#2B1D12" opacity="${sombra}"/>`;
+  if(cls)s+=`<g data-a="${cls}" data-ph="${fase}">`;
+  if(anda)s+=`<g data-a="${corre?'pulo':'passo'}" data-ph="${fase.toFixed(2)}" data-h="${h}">`;
   /* pernas e sapatos */
   const perna=(k)=>{const px=k?3.9:-3.9,c=k?calca:U.shade(calca,-.12);
     const sap=`<path d="M${f(-4.1)},${f(40.6)} h${f(7.2)} q${f(5.2)},0 ${f(5.2)},${f(2.3)} q0,${f(1.3)} ${f(-1.4)},${f(1.3)} h${f(-10.4)} q${f(-.9)},0 ${f(-.9)},${f(-1)}Z" fill="${sapato}"/>`;
-    const p=vestido?sap:R(-3.95*u,-1*u,7.9*u,42.4*u,c,`rx="${f(.6)}"`)+(sujo?R(-3.95*u,24*u,7.9*u,17*u,'#6B4A2E',`opacity="${(.4*sujo).toFixed(2)}"`):'')+sap;
-    return `<g transform="translate(${f(px)} ${f(-44)})"><g${anda?` data-a="perna" data-ph="${(fase+(k?0:Math.PI)).toFixed(2)}"`:''}>${p}</g></g>`};
+    const p=vestido?sap:R(-3.6*u,-1*u,7.2*u,42.4*u,c,`rx="${f(.6)}"`)+(sujo?R(-3.95*u,24*u,7.9*u,17*u,'#6B4A2E',`opacity="${(.4*sujo).toFixed(2)}"`):'')+sap;
+    if(sentado)return `<g transform="translate(${f(px*.4)} ${f(-24)})">${R(-1*u,-4*u,22*u,7.9*u,c,`rx="${f(.6)}"`)}<g transform="translate(${f(18)} 0)">${R(-3.95*u,0,7.9*u,21*u,c,`rx="${f(.6)}"`)}<g transform="translate(0 ${f(-20)})">${sap}</g></g></g>`;
+    return `<g transform="translate(${f(px)} ${f(-44)})"><g${anda?` data-a="${corre?'pernaC':'perna'}" data-ph="${(fase+(k?0:Math.PI)).toFixed(2)}"`:''}>${p}</g></g>`};
   s+=perna(0)+perna(1);
+  if(sentado)s+=`<g transform="translate(0 ${f(20)})">`;
+  if(mochila)s+=R(-15*u,-76*u,8*u,24*u,typeof mochila==='string'?mochila:'#4F6E9A',`rx="${f(2.4)}"`);
   if(fuzil)s+=`<g transform="translate(${f(-6)} ${f(-82)}) rotate(-8)">${R(-.8*u,-8*u,1.6*u,52*u,'#2E2620')}${R(-1.3*u,30*u,2.6*u,14*u,'#5A3F2A')}</g>`;
   /* tronco */
   const tY=-77,tH=33;
@@ -72,6 +77,7 @@ function pessoa(o){
     s+=R(-9.6*u,-46.6*u,19.2*u,2.8*u,'#382C22')+R(1.2*u,-46.6*u,2.6*u,2.8*u,'#B79E6E');
   }
   /* pescoço e cabeça */
+  s+=`<g${crianca?` transform="translate(0 ${f(-80)}) scale(1.32) translate(0 ${f(80)})"`:''}><g${fala?` data-a="falar" data-ph="${fase.toFixed(2)}" data-ox="0" data-oy="${f(-82)}"`:''}>`;
   const hx=.6,hy=-91.2;
   s+=R(-2.6*u,-84*u,5.2*u,8.2*u,pele)+R(-2.6*u,-84*u,5.2*u,2*u,peleS,'opacity=".55"');
   if(coque)s+=`<circle cx="${f(-8.6)}" cy="${f(-96)}" r="${f(3.8)}" fill="${cabelo}"/>`;
@@ -99,6 +105,8 @@ function pessoa(o){
   else if(chapeu==='feminino')s+=`<circle cx="${f(-8.6)}" cy="${f(-94)}" r="${f(3.6)}" fill="${cabelo}"/>`+cab+`<ellipse cx="${f(.4)}" cy="${Y(-99.4)}" rx="${f(12.4)}" ry="${f(2)}" fill="${o.corChapeu||'#4A3A34'}"/><path d="M${f(-6)},${Y(-99.4)} Q${f(-5.4)},${Y(-106)} ${f(1)},${Y(-106)} Q${f(7)},${Y(-106)} ${f(7.2)},${Y(-99.4)}Z" fill="${o.corChapeu||'#4A3A34'}"/><circle cx="${f(-2)}" cy="${Y(-103.6)}" r="${f(2.4)}" fill="${o.flor||'#D98A8A'}"/><circle cx="${f(1.4)}" cy="${Y(-104.6)}" r="${f(1.6)}" fill="#E9E2D2"/>`;
   else if(chapeu==='touca')s+=cab+`<path d="M${f(-7.8)},${Y(-96)} Q${f(-7.6)},${Y(-104)} ${f(.8)},${Y(-104)} Q${f(8.6)},${Y(-104)} ${f(8.8)},${Y(-96.4)} L${f(5)},${Y(-96.6)} L${f(-4)},${Y(-95.6)}Z" fill="#F4F1EA"/>`;
   else if(chapeu==='bone')s+=`<path d="M${f(-7.8)},${Y(-94.4)} Q${f(-7.6)},${Y(-102.6)} ${f(.8)},${Y(-102.6)} Q${f(8.6)},${Y(-102.6)} ${f(8.6)},${Y(-95)}Z" fill="${o.corChapeu||'#6B5E52'}"/><path d="M${f(6)},${Y(-95.6)} L${f(13.4)},${Y(-94.6)} L${f(6)},${Y(-94)}Z" fill="${U.shade(o.corChapeu||'#6B5E52',-.2)}"/>`;
+  s+='</g></g>';
+  if(saco)s+=`<ellipse cx="${f(-6)}" cy="${f(-80)}" rx="${f(10)}" ry="${f(7)}" fill="${typeof saco==='string'?saco:'#C9B79A'}" transform="rotate(-20 ${f(-6)} ${f(-80)})"/>`;
   /* braços: cápsulas com traço fino */
   const sw=(.55*u).toFixed(2),wA=6.8,wF=6.2;
   const caps=(len,w,c)=>`<rect x="${f(-w/2)}" y="${f(-w/2)}" width="${f(w)}" height="${f(len+w)}" rx="${f(w/2)}" fill="${c}" stroke="${traco}" stroke-width="${sw}"/>`;
@@ -108,7 +116,12 @@ function pessoa(o){
   // a1: ângulo do braço (graus, + = para frente), a2: ângulo do antebraço relativo
   const dois=(a1,a2,an,extra='')=>`<g transform="${ombro} rotate(${-a1})"><g${an?` data-a="${an}" data-ph="${fase.toFixed(2)}"`:''}>${caps(15,wA,cor)}<g transform="translate(0 ${f(15)}) rotate(${-a2})">${caps(14,wF,cor)}${mao(15.4)}${item}${extra}</g></g></g>`;
   const um=(a,an,extra='')=>`<g transform="${ombro} rotate(${-a})"><g${an?` data-a="${an}" data-ph="${fase.toFixed(2)}"`:''}>${caps(29.5,wA,cor)}${mao(31.4)}${item}${extra}</g></g>`;
-  if(braco==='baixo')s+=um(4,anda?'braco':null);
+  if(corre)s+=dois(10,95,'bracoC');
+  else if(braco==='baixo')s+=um(4,anda?'braco':null);
+  else if(braco==='ombro')s+=dois(150,-150,null);
+  else if(braco==='aperto')s+=dois(20,60,'aperto');
+  else if(braco==='gesto')s+=dois(10,70,'gesto');
+  else if(braco==='pa')s+=um(30,'cavar',`<g transform="translate(0 ${f(31)}) rotate(-30)">${R(-.9*u,-24*u,1.8*u,40*u,'#7A5A3C')}<path d="M${f(-4.5)},${f(16)} h${f(9)} v${f(8)} q${f(-4.5)},${f(4)} ${f(-9)},0Z" fill="#6E6E6E"/></g>`);
   else if(braco==='cruzado')s+=dois(-6,-104,null);
   else if(braco==='segurar')s+=dois(4,88,null);
   else if(braco==='apontar')s+=um(78,null);
@@ -117,6 +130,9 @@ function pessoa(o){
   else if(braco==='costas')s+=dois(-14,-60,null);
   else if(braco==='picareta')s+=um(10,'picar',`<g transform="translate(0 ${f(31)})">${R(-1*u,-2*u,2*u,30*u,'#7A5A3C')}<path d="M${f(-9)},${f(27)} Q${f(0)},${f(23)} ${f(9)},${f(27)} L${f(9)},${f(29.4)} Q${f(0)},${f(25.6)} ${f(-9)},${f(29.4)}Z" fill="#4A4A4A"/></g>`);
   else if(typeof braco==='number')s+=um(braco,null);
+  if(bengala)s+=R(10*u,-44*u,1.4*u,44*u,'#5A3F2A');
+  if(sentado)s+='</g>';
+  if(anda)s+='</g>';
   if(cls)s+='</g>';
   return s+'</g>';
 }
@@ -262,7 +278,8 @@ const FUNDOS={
 function multidao(o){const r=U.rng(o.semente||1),items=[],n=o.n||8,F=o.fileiras||1;
   for(let i=0;i<n*F;i++){const fi=i%F,ii=Math.floor(i/F),hh=o.h*(.92+r()*.14)*(1-fi*.03),yy=o.y-fi*o.h*.09+(r()-.5)*(o.yv??10),xx=U.lerp(o.x0,o.x1,n>1?ii/(n-1):.5)+(fi%2?o.h*.07:0)+(r()-.5)*(o.jx??20);
     const mulher=r()<(o.mulheres??.3),elite=r()<(o.elite??.2);
-    const p={x:xx,y:yy,h:hh,dir:o.dir??(r()<.5?1:-1),pele:U.pick(r,PAL.pele),cabelo:U.pick(r,PAL.cabelo),anda:!!o.anda,mv:o.mv,cls:o.cls||null,fase:r()*6.28,sujo:o.sujo||0,fuzil:o.fuzil};
+    const p={x:xx,y:yy,h:hh,dir:o.dir??(r()<.5?1:-1),pele:U.pick(r,PAL.pele),cabelo:U.pick(r,PAL.cabelo),anda:o.anda||false,mv:o.mv,cls:o.cls||null,fase:o.sinc?0:r()*6.28,sujo:o.sujo||0,fuzil:o.fuzil,mochila:o.mochilas&&r()<o.mochilas?U.pick(r,['#4F6E9A','#8A6E58','#5E7E4F']):false,saco:o.sacos&&r()<o.sacos,crianca:o.criancas&&r()<o.criancas,fala:o.fala&&r()<o.fala};
+    if(p.crianca)p.h*=.62;
     if(o.uniforme){Object.assign(p,{paleto:o.uniforme[0],camisa:o.uniforme[0],calca:o.uniforme[1],chapeu:o.uniforme[2]||'kepi',braco:o.braco||'baixo',bigode:r()<.3})}
     else if(mulher){Object.assign(p,{vestido:U.pick(r,PAL.vestido),chapeu:r()<.5?'feminino':null,coque:true,corChapeu:U.pick(r,PAL.chapeuF),flor:U.pick(r,PAL.flor),braco:o.braco==='mix'?(r()<.5?'cruzado':'baixo'):(o.braco||'baixo')})}
     else{const pal=elite||r()<.45;Object.assign(p,{camisa:U.pick(r,PAL.camisa),paleto:pal?U.pick(r,PAL.paleto):null,calca:U.pick(r,PAL.calca),

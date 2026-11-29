@@ -36,3 +36,14 @@ Formato de um plano:
        {"t":"multidao","n":9,"x0":60,"x1":1860,"y":930,"h":130,"semente":5,"anda":true,"mv":[90,0],"dir":1}]}
 ```
 Responda só com a lista JSON dos planos do capítulo.
+
+## Biblioteca ampliada (abra `catalogo.html` para ver tudo animado)
+- **Movimentos da pessoa**: `anda:true` (andar medido: passo 0,63 s, anda sozinho a 0,3×altura/s — use `vel:0` para andar no lugar),
+  `anda:"correr"`, `fala:true` (cabeça mexe), `braco`: picareta | pa | aperto | gesto | ombro (+`saco:true`) | erguido | cruzado | segurar | apontar | cabeca | costas,
+  `sentado:true`, `crianca:true`, `mochila:true`, `bengala:true`. Multidão: `sinc:true` (marcha sincronizada), `criancas`, `mochilas`, `sacos`, `fala` (proporções 0–1).
+- **Veículos**: carro, jipe, caminhao(`gente:true`), bicicleta, onibus, locomotiva(`vagoes`), barco, vapor (roda lateral girando), canoa (remando), cavalo(`cavaleiro:{...}`), aviao, bonde, carroca, navio. Use `vel` (px/s) para se moverem sozinhos.
+- **Construções**: casaMadeira(`palafita`), casaVaranda, cabana, barraca, tenda, galpao, fabrica, caixaDagua, palanque(`faixa`), ponte, forte, cerca, porteira, mastro (bandeira tremulando), cruzes, mina, predio, loja(`texto`), ruinaPredio, sobrado, igreja, fachada.
+- **Natureza/efeitos**: arvore, arvoreSeca, arbusto, seringueira(`corte`), palmeira, matas, pedras, grama, juncos, passaros, fogueira(`panela`), fogo, fumaca, poeira, chuva, lua, estrelas, rioFaixa, nuvem.
+- **Objetos**: cama, rede, cadeira, sofa, escrivaninha, lousa, retrato, estante, tv, radio, geladeira, fogao, vaso, ventilador, jornal(`manchete`), livro, pergaminho(`sup,titulo,sub`), cavalete, balanca, ouro, dinheiro, barril(`radio`), pneus, saco, escada, lupa, telefone, guardaSol, detector, capsula, mesa, quadro, relogio, janela, cartaz, letreiro, corda, trouxa, rato.
+- **Infográficos/mapa**: fundo `mapa` + `terra` (massa de terra por semente ou `pts`), `rota` (tracejado animado), `marcador`; `grade` (bonecos com `destaques`); `degraus`.
+- **Fundos**: cidade, noite, porto, campo, floresta(`rio`), vila (casas de madeira + asfalto), acampamento, cava, interior, tribunal, salaAula, cozinha, mapa, liso.
