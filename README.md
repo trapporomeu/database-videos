@@ -31,3 +31,6 @@ Catálogo para recriar o estilo visual dos vídeos ilustrados em 2D. Cada item t
 - Capítulos ainda não localizados estão listados em `transicoes-capitulos.json`.
 - Fontes identificadas por comparação visual, não por arquivo.
 - Nomes de personagens reais (Curió, Ford, etc.) vêm das placas dos próprios vídeos; os desenhos são estilizados.
+
+## especificacoes-medidas.json (novo)
+Medidas numéricas (% do quadro 1920x1080) de proporção de figura, linha de horizonte, faixa de chão, sombras, cores por elemento e legendas. Use junto com paleta-e-luz.json ao montar o estilo.js do site SVG: quanto mais o SVG seguir esses números, mais próximo do estilo (não é cópia pixel a pixel).

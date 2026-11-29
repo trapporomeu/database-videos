@@ -1,0 +1,53 @@
+{
+  "_nota": "Medidas tiradas de frames 1080p dos 4 videos de referencia. Valores em % da altura (H=1080) ou largura (W=1920) do quadro. Cores amostradas por pixel (podem variar +-8 por compressao). Serve para o site SVG chegar o mais perto possivel do ESTILO; nao e copia de artes especificas.",
+  "canvas": {"w": 1920, "h": 1080, "fps": 30},
+  "figura_humana_plano_medio": {
+    "altura_total_pct_H": 30,
+    "exemplo": "andante em primeiro plano: cabeca ~y600, pes ~y925 de 1080",
+    "multidao_ao_fundo_pct_H": [17, 20],
+    "proporcoes_em_cabecas": {"corpo_total": 6.5, "cabeca_altura_pct_corpo": 15, "torso_pct_corpo": 38, "pernas_pct_corpo": 47},
+    "cabeca_formato": "elipse levemente achatada, nariz triangular saliente de ~25% da largura da cabeca, orelha pequena circulo, sem olhos nos planos abertos (so ponto escuro)",
+    "torso": "retangulo vertical estreito, ombro ~1.2x largura da cabeca; braco como capsula fina colada ao corpo",
+    "pes": "elipse escura achatada; calcado marrom-escuro #3A2619",
+    "sombra_no_chao": {"forma": "elipse", "largura_x_corpo": 1.6, "altura_pct_largura": 14, "cor_sobre_terra": "#8D6241", "opacidade": 0.55}
+  },
+  "figura_humana_close_medio": {
+    "altura_total_pct_H": 55,
+    "cabeca_altura_pct_corpo": 18,
+    "bochecha": "circulo rosado ~12% da cabeca, opacidade 0.6",
+    "braco_detalhe": "capsula com contorno claro fino (halo) so em cenas com luz especial"
+  },
+  "composicao": {
+    "linha_horizonte_pct_H": {"campo_aberto": 17, "vila_por_do_sol": 40, "interior": null},
+    "faixa_chao_pct_H": {"campo_aberto": [19, 100], "interior_piso": [71, 100]},
+    "pes_da_fila_pct_H": [70, 72],
+    "regra_fila": "figuras em fila horizontal com espacamento 6-8% da largura, mesma linha de base, pequenas variacoes de altura (+-3%)",
+    "espaco_negativo": "campo aberto deixa ~50% do quadro como terra lisa; sem textura alem de vinheta suave",
+    "vinheta": "radial, bordas -8% luminosidade"
+  },
+  "cores_por_elemento": {
+    "ceu_dia": {"topo": "#ADC9D0", "horizonte": "#BDD7DF", "tipo": "gradiente vertical suave"},
+    "ceu_por_do_sol": {"topo": "#A67357", "meio": "#BD7E5B"},
+    "terra_campo": {"base": "#B98255", "sombra_chao": "#8D6241"},
+    "pele": {"clara": "#B88260", "escura": "#6A412D", "bochecha": "#C9705F"},
+    "roupa": {"camisa_azul_clara": "#98AAB7", "camisa_branca_suja": "#C1BBA4", "calca_escura": "#2F2B28", "jeans": "#314A72", "bone_vermelho": "#873032", "chapeu_palha": "#C9A96A", "chapeu_escuro": "#593831"},
+    "veiculo_verde_oliva": {"carroceria": "#4F5B3E", "vidro": "#9DB4BE", "pneu": "#241F1C"},
+    "interior_noturno": {"parede_alta": "#ACA086", "rodape_azulado": "#648392", "piso_terracota": "#705B6A", "junta_piso": "#6F4D59", "movel_madeira": "#362317", "cortina_laranja": "#7C4C3A", "moldura_dourada": "#907538", "vestido_azul": "#4A6475"},
+    "vegetacao_vila": {"copa": "#9F9483", "prado": "#C6BC87"}
+  },
+  "luz_e_sombra": {
+    "sombreamento": "1 tom: sombra = cor base escurecida 12-18% + deslocada para azul; luz = +8% quente, sem contorno",
+    "luz_especial": "brilho radial azul-claro #BFE6F5 opacidade 0.6 blur 40px sobre o ponto (lanterna/tela)",
+    "interior_noite": "overlay #2A2F4A opacidade 0.25 em tudo, exceto halos de lampada (#F2E3B0)"
+  },
+  "elementos_de_fundo": {
+    "fileira_de_barracas": {"altura_pct_H": 3.5, "faixa_y_pct_H": [16, 20], "descricao": "silhuetas repetidas de telhado escuro de 1 agua sobre pernas finas; repetir em tira horizontal com variacao de cor #2B2B33 a #5A6A4A"},
+    "casas_vila": "caixas brancas com telhado vermelho/cinza, janelas escuras; escala 4-6% H",
+    "arvores_pirulito": "tronco fino + copa circular unica #6F7A3E, diametro 2x o tronco x 6",
+    "linhas_de_energia": "tracos 2px #2A2929 com catenaria suave"
+  },
+  "legendas_e_placas": {
+    "nome_e_funcao": {"posicao": "canto inferior direito", "nome": "Barlow Condensed ExtraBold, ~6.5% H, caixa alta, branco-creme #F4EBD3, contorno escuro 4px", "funcao": "Barlow Medium ~3.7% H, caixa alta", "barra_dourada": "#E8B347, 3px, altura = nome+funcao, a direita do texto", "margem_direita_pct_W": 6, "margem_inferior_pct_H": 9}
+  },
+  "pendente": "fo_560, ce_100, gp_500 ainda sem medicao detalhada; conferir proporcoes em planos de multidao denso e close-ups."
+}
