@@ -248,10 +248,10 @@
      "t": "pessoa"
     },
     {
-     "x": 900,
+     "x": 1000,
      "y": 1010,
      "h": 340,
-     "dir": -1,
+     "dir": 1,
      "braco": "pa",
      "chapeu": "bone",
      "corChapeu": "#B33A3A",

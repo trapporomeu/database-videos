@@ -41,11 +41,16 @@ function pessoa(o){
     vestido=null,mv=null,bigode=false,barba=false,careca=false,cls=null,item='',fuzil=false,sapato='#3B2A22',fase=0,coque=false,suspensorio=false,
     semcamisa=false,sujo=0,sombra=.22,faixa=null,crianca=false,sentado=false,fala=false,mochila=false,saco=false,bengala=false,vel=null}=o;
   const u=h/100,f=n=>(n*u).toFixed(2);
-  const base=`translate(${x} ${y}) scale(${dir} 1)`;
+  const corre=anda==='correr';
+  // quem anda olha sempre para onde vai: o sentido vem do movimento, e a velocidade é a medida (0,3×altura/s; correr 0,85)
+  let dd=dir,mvx=mv,V=vel;
+  if(anda&&mv&&mv[0]){dd=Math.sign(mv[0]);mvx=null;if(V==null)V=(corre?.85:.3)*h*dd}
+  else if(anda&&V==null)V=(corre?.85:.3)*h*dir;
+  else if(V)dd=Math.sign(V);
+  const base=`translate(${x} ${y}) scale(${dd} 1)`;
   const roupa=semcamisa?pele:(paleto||camisa), roupaS=U.shade(roupa,-.16), traco=U.shade(roupa,-.26);
   const peleS=U.shade(pele,-.14);
-  const corre=anda==='correr', V=vel??(anda&&!mv?(corre?.85:.3)*h*dir:null);   // velocidade medida: andar ≈ 0,3 × altura / s
-  let s=`<g transform="${base}" data-b="${base}"${mv?` data-mv="${mv[0]},${mv[1]}"`:''}${V?` data-vel="${V.toFixed(1)}"`:''}>`;
+  let s=`<g transform="${base}" data-b="${base}"${mvx?` data-mv="${mvx[0]},${mvx[1]}"`:''}${V?` data-vel="${V.toFixed(1)}"`:''}>`;
   s+=`<ellipse cx="${f(1.5)}" cy="${f(.6)}" rx="${f(14)}" ry="${f(2)}" fill="#2B1D12" opacity="${sombra}"/>`;
   if(cls)s+=`<g data-a="${cls}" data-ph="${fase}">`;
   if(anda)s+=`<g data-a="${corre?'pulo':'passo'}" data-ph="${fase.toFixed(2)}" data-h="${h}">`;
@@ -121,7 +126,7 @@ function pessoa(o){
   else if(braco==='ombro')s+=dois(150,-150,null);
   else if(braco==='aperto')s+=dois(20,60,'aperto');
   else if(braco==='gesto')s+=dois(10,70,'gesto');
-  else if(braco==='pa')s+=um(30,'cavar',`<g transform="translate(0 ${f(31)}) rotate(-30)">${R(-.9*u,-24*u,1.8*u,40*u,'#7A5A3C')}<path d="M${f(-4.5)},${f(16)} h${f(9)} v${f(8)} q${f(-4.5)},${f(4)} ${f(-9)},0Z" fill="#6E6E6E"/></g>`);
+  else if(braco==='pa')s+=um(18,'cavar',`<g transform="translate(0 ${f(31)}) rotate(22)">${R(-.9*u,-24*u,1.8*u,40*u,'#7A5A3C')}<path d="M${f(-4.5)},${f(16)} h${f(9)} v${f(8)} q${f(-4.5)},${f(4)} ${f(-9)},0Z" fill="#6E6E6E"/></g>`);
   else if(braco==='cruzado')s+=dois(-6,-104,null);
   else if(braco==='segurar')s+=dois(4,88,null);
   else if(braco==='apontar')s+=um(78,null);
@@ -203,7 +208,7 @@ function lampiao(x,yb,aceso=false,h=230){return R(x-3,yb-h,6,h,'#3A3532')+R(x-8,
 function bonde(x,yb,mv,o={}){const b=`translate(${x} ${yb}) scale(${o.esc||1})${o.rot?` rotate(${o.rot})`:''}`,c=o.cor||'#5F7A5A';
   return `<g transform="${b}" data-b="${b}"${mv?` data-mv="${mv[0]},${mv[1]}"`:''}><ellipse cx="160" cy="4" rx="190" ry="9" fill="#2B1D12" opacity=".2"/>${R(0,-130,320,96,c)}${R(-10,-144,340,16,'#E9DFC9')}${R(-4,-150,328,6,'#3A3532')}${R(0,-52,320,18,U.shade(c,-.18))}`+
   [14,90,166,242].map(q=>R(q,-120,62,48,'#C9D6D6')+R(q,-120,62,10,'#fff','opacity=".25"')).join('')+`<text x="160" y="-38" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="13" fill="#E9DFC9">${o.texto||'LARGO DO PAÇO'}</text><circle cx="56" cy="-16" r="18" fill="#2E2A28"/><circle cx="264" cy="-16" r="18" fill="#2E2A28"/><circle cx="56" cy="-16" r="6" fill="#8A8278"/><circle cx="264" cy="-16" r="6" fill="#8A8278"/>${R(158,-230,3,80,'#3A3532')}</g>`}
-function carroca(x,yb,mv,o={}){const b=`translate(${x} ${yb}) scale(${o.esc||1})`;
+function carroca(x,yb,mv,o={}){const sg=mv&&mv[0]>0?-1:1;const b=`translate(${x} ${yb}) scale(${(o.esc||1)*sg} ${o.esc||1})`;
   return `<g transform="${b}" data-b="${b}"${mv?` data-mv="${mv[0]},${mv[1]}"`:''}>${R(0,-70,160,40,'#7A5A3C')}${R(0,-74,160,6,'#5A4030')}${o.carga?R(14,-110,60,40,'#C9B79A')+R(80,-104,56,34,'#8A6E58')+R(40,-126,40,18,'#6E5A86'):''}<circle cx="44" cy="-22" r="22" fill="#4A3628"/><circle cx="44" cy="-22" r="6" fill="#8A7A68"/><circle cx="124" cy="-22" r="22" fill="#4A3628"/><circle cx="124" cy="-22" r="6" fill="#8A7A68"/>${R(-70,-52,74,5,'#5A4030')}</g>`}
 function entulho(x,yb,w,cor='#BFA98A'){const r=U.rng(Math.floor(x+w));let s=`<path d="M${x},${yb} Q${x+w*.15},${yb-w*.16} ${x+w*.35},${yb-w*.2} Q${x+w*.55},${yb-w*.3} ${x+w*.7},${yb-w*.16} Q${x+w*.88},${yb-w*.1} ${x+w},${yb}Z" fill="${cor}"/>`;
   for(let i=0;i<9;i++){const px=x+w*(.15+r()*.7),py=yb-w*(.03+r()*.14);s+=R(px,py,8+r()*14,6+r()*8,U.pick(r,['#A3603F','#995739','#D9CBB0','#8A7A68']),`transform="rotate(${(r()*60-30).toFixed(0)} ${px} ${py})"`)}

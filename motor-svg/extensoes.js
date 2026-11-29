@@ -16,7 +16,9 @@ const P=(pts,c,o='')=>`<polygon points="${pts}" fill="${c}" ${o}/>`;
 const L=(x1,y1,x2,y2,c,w=2,o='')=>`<line x1="${N(x1)}" y1="${N(y1)}" x2="${N(x2)}" y2="${N(y2)}" stroke="${c}" stroke-width="${w}" ${o}/>`;
 const sombra=(cx,w)=>E(cx,4,w,w*.06,'#2B1D12','opacity=".2"');
 /* envoltório: posição, escala, espelho, movimento (mv) ou velocidade (vel) */
-function G(e,inner){const b=`translate(${e.x||0} ${e.y||0}) scale(${(e.esc||1)*(e.dir||1)} ${e.esc||1})`;
+function G(e,inner){/* veículos/animais desenhados de frente para a direita: o sentido do movimento define o lado */
+  const m=e.vel||(e.mv?e.mv[0]:0),d=m?Math.sign(m)*(e.frente||1):(e.dir||1);
+  const b=`translate(${e.x||0} ${e.y||0}) scale(${(e.esc||1)*d} ${e.esc||1})`;
   return `<g transform="${b}" data-b="${b}"${e.mv?` data-mv="${e.mv[0]},${e.mv[1]}"`:''}${e.vel?` data-vel="${e.vel}"`:''}>${inner}</g>`}
 const roda=(x,y,r,ph=0,an=false)=>`<g transform="translate(${x} ${y})"><g${an?` data-a="giro" data-ph="${ph}"`:''}>${C(0,0,r,'#2E2A28')}${C(0,0,r*.55,'#8A8278')}${L(-r*.5,0,r*.5,0,'#5A554E',r*.12)}${L(0,-r*.5,0,r*.5,'#5A554E',r*.12)}</g></g>`;
 

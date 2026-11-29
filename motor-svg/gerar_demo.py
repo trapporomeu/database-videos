@@ -15,7 +15,7 @@ pl=[
    dict(t='cavalo',x=1300,y=930,esc=.55,anda=True,vel=-40,dir=-1,cavaleiro=dict(paleto='#2F3D55',camisa='#2F3D55',calca='#E9E4D8',chapeu='kepi',barba=True,pele='#E1B38A'))]),
  dict(dur=7,transicao='mergulho',cam=cam(1,1.04,(960,560),(1000,560)),el=[F('cava'),
    P(x=600,y=1000,h=330,dir=1,braco='picareta',chapeu='palha',semcamisa=True,sujo=.7,calca='#3F5B7B',pele='#8A5438'),
-   P(x=900,y=1010,h=340,dir=-1,braco='pa',chapeu='bone',corChapeu='#B33A3A',sujo=.6,pele='#C68A62',fase=1.2),
+   P(x=1000,y=1010,h=340,dir=1,braco='pa',chapeu='bone',corChapeu='#B33A3A',sujo=.6,pele='#C68A62',fase=1.2),
    P(x=1250,y=990,h=320,dir=1,anda=True,saco=True,braco='ombro',semcamisa=True,sujo=.6,pele='#6E4029',chapeu='palha'),
    dict(t='escada',x=1600,y=1000,h=420)]),
  dict(dur=7,cam=cam(1,1.03),el=[F('interior',parede='#E3D6BC'),dict(t='relogio',x=960,y=200,r=56),dict(t='quadro',x=1300,y=180),dict(t='estante',x=150,y=860,w=280,h=480),

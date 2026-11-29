@@ -1,4 +1,4 @@
-# Motor SVG v4 — documentário ilustrado 2D (1920×1080)
+# Motor SVG v5 — documentário ilustrado 2D (1920×1080)
 
 - `index.html` — player (`?render` para gravar; `&r=roteiro-demo` para trocar de roteiro)
 - `catalogo.html` — **catálogo animado de todas as peças e movimentos** (abra no navegador)
@@ -12,3 +12,6 @@
 ## Movimento (v4) — medido nos vídeos de referência
 Passo 0,63 s (ciclo 1,26 s), pernas ±19°, cabeça sobe/desce 1,2 % da altura uma vez por passo, braços quase parados (±9°),
 velocidade 0,3 × altura por segundo; correr: ciclo 0,62 s, pernas ±40°, braços dobrados. Detalhes em `database-videos/movimentos-medidos.json`.
+
+## v5 — correção de direção
+Quem anda ou se move agora sempre olha para onde vai (pessoas, veículos, cavalo, canoa, carroça), e quem anda usa a velocidade medida para os pés não "patinarem". Verificação automática: `python analise/verifica_direcao.py [roteiro]`.
