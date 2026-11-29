@@ -1,0 +1,295 @@
+{
+  "_sobre": "Paleta e atmosfera. Os hexadecimais são aproximações amostradas dos quadros (não valores oficiais do canal).",
+  "terra_e_cava": {
+    "terra_vermelha": "#B8573A",
+    "terra_clara": "#D98A5E",
+    "terra_escura_fundo_cava": "#6E3B27",
+    "areia": "#D9B98A",
+    "poeira_estrada": "#C9A27A"
+  },
+  "vegetacao": {
+    "verde_copa": "#6F9B4A",
+    "verde_escuro_mata": "#3F6B3A",
+    "verde_claro_campo": "#A9C46F",
+    "verde_agua_lago": "#4E8F82",
+    "tronco_palido_nevoa": "#B8C7A3"
+  },
+  "ceu": {
+    "dia_azul_claro": "#BFD8EA",
+    "entardecer_pessego": "#F0B994",
+    "por_do_sol_lilas": "#B89FC1",
+    "rosa_final": "#E3A8A0",
+    "noite_azul_marinho": "#1E2A4A",
+    "nublado_cinza_azul": "#9FB1BF",
+    "mapa_azul_marinho": "#16264A"
+  },
+  "roupas_e_pele": {
+    "branco_sujo": "#EDE7D8",
+    "azul_acinzentado": "#8FA9C4",
+    "azul_bermuda": "#3F6DA8",
+    "laranja_queimado": "#D9825B",
+    "oliva_militar": "#6E7B4C",
+    "cinza_terno": "#8C8C8C",
+    "caqui": "#B8A67A",
+    "vermelho_chapeu": "#C2392B"
+  },
+  "destaques": {
+    "ouro": "#E8B53C",
+    "dourado_texto": "#F2B84B",
+    "pergaminho": "#F1E8CE",
+    "madeira_escritorio": "#C9A77A",
+    "madeira_escura": "#6B4328"
+  },
+  "regras_de_luz": [
+    "Um único sol suave: sombras curtas e levemente alongadas, sem contraste forte. Sombra no chão sempre como elipse escura achatada sob os pés.",
+    "Gradiente suave de céu: do azul-claro no topo ao creme-pêssego no horizonte, com 1 a 3 nuvens de lóbulos arredondados.",
+    "Perspectiva atmosférica: o que está longe fica azul-acinzentado e menos contrastado; o que está perto fica quente e saturado com moderação.",
+    "Cenas de tensão ficam mais escuras e frias (azul-marinho). Cenas de lembrança e fechamento ficam quentes e lilás.",
+    "Interiores têm luz uniforme, sem janelas estourando, com cantos levemente escurecidos (vinheta suave).",
+    "Fumaça e poeira: formas arredondadas cinza-claro, translúcidas, subindo devagar."
+  ],
+  "medida_nos_videos_1080p": {
+    "_sobre": "Paletas calculadas por k-means (8 cores) sobre quadros a cada 10 s; céu = faixa superior, chão = faixa inferior.",
+    "dominantes": {
+      "Césio-137": [
+        {
+          "hex": "#51463E",
+          "pct": 17.9
+        },
+        {
+          "hex": "#68685A",
+          "pct": 14.1
+        },
+        {
+          "hex": "#A8A496",
+          "pct": 13.3
+        },
+        {
+          "hex": "#C7C0AA",
+          "pct": 13.3
+        },
+        {
+          "hex": "#898A7A",
+          "pct": 13.2
+        },
+        {
+          "hex": "#292726",
+          "pct": 12.3
+        },
+        {
+          "hex": "#D4DAD4",
+          "pct": 10.6
+        },
+        {
+          "hex": "#A87A53",
+          "pct": 5.3
+        }
+      ],
+      "Fordlândia": [
+        {
+          "hex": "#2F3337",
+          "pct": 16.1
+        },
+        {
+          "hex": "#574C3A",
+          "pct": 15.4
+        },
+        {
+          "hex": "#BABAAA",
+          "pct": 13.7
+        },
+        {
+          "hex": "#D6DAD1",
+          "pct": 12.6
+        },
+        {
+          "hex": "#929891",
+          "pct": 12.1
+        },
+        {
+          "hex": "#65736C",
+          "pct": 10.7
+        },
+        {
+          "hex": "#9E8961",
+          "pct": 9.9
+        },
+        {
+          "hex": "#806648",
+          "pct": 9.4
+        }
+      ],
+      "Guerra do Paraguai": [
+        {
+          "hex": "#A5926B",
+          "pct": 14.5
+        },
+        {
+          "hex": "#C7D8D8",
+          "pct": 14.4
+        },
+        {
+          "hex": "#545540",
+          "pct": 14.1
+        },
+        {
+          "hex": "#7E7550",
+          "pct": 13.7
+        },
+        {
+          "hex": "#21262A",
+          "pct": 12.6
+        },
+        {
+          "hex": "#A9B2B8",
+          "pct": 11.1
+        },
+        {
+          "hex": "#6A7E7B",
+          "pct": 10.9
+        },
+        {
+          "hex": "#D4BF9B",
+          "pct": 8.6
+        }
+      ],
+      "Serra Pelada": [
+        {
+          "hex": "#A87952",
+          "pct": 18.6
+        },
+        {
+          "hex": "#895A3B",
+          "pct": 17.3
+        },
+        {
+          "hex": "#CDD7CE",
+          "pct": 14.3
+        },
+        {
+          "hex": "#56513C",
+          "pct": 13.0
+        },
+        {
+          "hex": "#2A2929",
+          "pct": 11.2
+        },
+        {
+          "hex": "#778272",
+          "pct": 9.6
+        },
+        {
+          "hex": "#A8B3AC",
+          "pct": 9.2
+        },
+        {
+          "hex": "#BC9C71",
+          "pct": 7.0
+        }
+      ]
+    },
+    "ceu_e_chao_por_video": {
+      "Serra Pelada": {
+        "ceu_topo": [
+          "#81624D",
+          "#98917D",
+          "#A5B7B0",
+          "#3B3E35"
+        ],
+        "chao_base": [
+          "#8A6D4A",
+          "#31342D",
+          "#694A35",
+          "#958B73"
+        ],
+        "frames_noturnos_pct": 8.1,
+        "frames_quentes_pct": 61.2,
+        "tom_noite": [
+          "#3A3631",
+          "#222524"
+        ],
+        "tom_quente": [
+          "#A3967D",
+          "#9C7D60",
+          "#836549"
+        ]
+      },
+      "Guerra do Paraguai": {
+        "ceu_topo": [
+          "#A5B9B7",
+          "#7D695A",
+          "#413C31",
+          "#ACA189"
+        ],
+        "chao_base": [
+          "#898462",
+          "#65613F",
+          "#2F2E2F",
+          "#5A6D6A"
+        ],
+        "frames_noturnos_pct": 7.5,
+        "frames_quentes_pct": 24.6,
+        "tom_noite": [
+          "#1F2126",
+          "#3B3C39"
+        ],
+        "tom_quente": [
+          "#75624E",
+          "#AC9C83",
+          "#978065"
+        ]
+      },
+      "Fordlândia": {
+        "ceu_topo": [
+          "#B4B9AD",
+          "#767161",
+          "#404337",
+          "#9D9A86"
+        ],
+        "chao_base": [
+          "#7B725F",
+          "#A49F8C",
+          "#5F4835",
+          "#2C3033"
+        ],
+        "frames_noturnos_pct": 9.6,
+        "frames_quentes_pct": 44.7,
+        "tom_noite": [
+          "#352F28",
+          "#32394B"
+        ],
+        "tom_quente": [
+          "#806C53",
+          "#AAA18C",
+          "#96886F"
+        ]
+      },
+      "Césio-137": {
+        "ceu_topo": [
+          "#B2B8AB",
+          "#6F6759",
+          "#36312E",
+          "#98927C"
+        ],
+        "chao_base": [
+          "#9E9685",
+          "#7C755E",
+          "#232225",
+          "#594C44"
+        ],
+        "frames_noturnos_pct": 13.4,
+        "frames_quentes_pct": 32.1,
+        "tom_noite": [
+          "#312E2D",
+          "#343C49"
+        ],
+        "tom_quente": [
+          "#9E9178",
+          "#85745F",
+          "#BDB096"
+        ]
+      }
+    },
+    "leitura": "Os quatro vídeos compartilham uma base neutra quente: cinza-esverdeado claro (#C7D8D8–#D6DAD1) para céu/paredes, terra (#A87952, #895A3B, #A5926B) para chão, e quase-preto frio (#21262A–#2A2929) para sombras e noite. Cada vídeo puxa um acento: Serra Pelada terracota/ocre; Paraguai oliva e bege; Fordlândia verde-musgo e madeira; Césio cinza-bege com azul-néon (#3A8BFF aprox., só no brilho do pó) como único tom saturado."
+  }
+}

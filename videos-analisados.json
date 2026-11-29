@@ -1,0 +1,276 @@
+{
+  "_sobre": "Linha do tempo dos vídeos analisados. Quadros vistos por amostragem (SP a cada 20 a 35 s; FO e CE a cada 120 a 135 s).",
+  "videos": [
+    {
+      "id": "SP",
+      "titulo": "SERRA PELADA: a cava que virou um lago",
+      "url": "https://www.youtube.com/watch?v=rLJqeAjxuHg",
+      "duracao": "26:33",
+      "cobertura": "Do início ao fim, quadros a cada 20 s (0:05 a 10:25) e a cada 35 s (10:45 a 26:31).",
+      "linha_do_tempo": [
+        {
+          "t": "0:05",
+          "cena": "Multidão de costas com chapéus coloridos; placa '80 a 100 mil pessoas em volta da cava, em 1983'."
+        },
+        {
+          "t": "0:25",
+          "cena": "Campo com bandeira do Brasil, palanque; chamada 'Por que um major mandava num...'."
+        },
+        {
+          "t": "0:45",
+          "cena": "Paisagem com rio serpenteando; chamada 'Mais ouro que Minas Gerais?'."
+        },
+        {
+          "t": "1:05",
+          "cena": "Fazenda ao entardecer, rodapé 'Grota Rica, 1979'."
+        },
+        {
+          "t": "1:25",
+          "cena": "Margem de rio na floresta, homem caminhando."
+        },
+        {
+          "t": "1:45 a 2:05",
+          "cena": "Casa de fazenda, homens conversando, fila de sete homens."
+        },
+        {
+          "t": "2:25",
+          "cena": "Vila com bar e 'Compro ouro'."
+        },
+        {
+          "t": "2:45",
+          "cena": "Cartão de capítulo II — A CORRIDA."
+        },
+        {
+          "t": "3:05 a 3:45",
+          "cena": "Homens com paus e acampamento ('Sem mulher, sem bebida'); utilitário branco diante da cava."
+        },
+        {
+          "t": "4:05",
+          "cena": "Posto da Receita Federal com fila."
+        },
+        {
+          "t": "4:25",
+          "cena": "Jipe militar e poeira."
+        },
+        {
+          "t": "4:45",
+          "cena": "Acampamento de barracas brancas."
+        },
+        {
+          "t": "5:05",
+          "cena": "Major Curió em primeiro plano, rodapé de identificação."
+        },
+        {
+          "t": "5:25 a 5:45",
+          "cena": "Cava lotada; escritório com cavalete e gráfico."
+        },
+        {
+          "t": "6:05 a 6:45",
+          "cena": "Superintendência e Polícia Federal; palanque com major discursando."
+        },
+        {
+          "t": "7:05",
+          "cena": "Pirâmide de dinheiro 'US$ 55 bilhões — a dívida externa em 1980'."
+        },
+        {
+          "t": "7:25",
+          "cena": "Multidão com homens de terno entre as pessoas."
+        },
+        {
+          "t": "7:45",
+          "cena": "Cartão de capítulo IV — SEIS METROS QUADRADOS."
+        },
+        {
+          "t": "8:05 a 10:25",
+          "cena": "Corte da cava, mineiros em patamares, placa '50% a parte do dono da cata'."
+        },
+        {
+          "t": "10:45",
+          "cena": "Palanque eleitoral 'Curió é eleito deputado federal' (1982)."
+        },
+        {
+          "t": "11:20",
+          "cena": "Homem calvo de óculos com jornal 'O Diário'."
+        },
+        {
+          "t": "11:55",
+          "cena": "Corte de mina com poço e torre; ouro na superfície."
+        },
+        {
+          "t": "12:30 a 13:05",
+          "cena": "Fila de trabalhadores em pomar; livro aberto com barras de ouro."
+        },
+        {
+          "t": "13:40",
+          "cena": "Porto colonial com caravelas."
+        },
+        {
+          "t": "14:15",
+          "cena": "Mapa marinho com rota Salvador — Costa da Mina."
+        },
+        {
+          "t": "14:50",
+          "cena": "Balança com pepita em escritório."
+        },
+        {
+          "t": "15:25",
+          "cena": "Pepita em vitrine de museu."
+        },
+        {
+          "t": "16:00 a 16:35",
+          "cena": "Mineiros em patamares da cava com picaretas e sacos."
+        },
+        {
+          "t": "17:10 a 17:45",
+          "cena": "Escritório com gráfico; hospital em redes (5 mil casos de malária em 1987)."
+        },
+        {
+          "t": "18:20 a 18:55",
+          "cena": "Autoridades com mapa; gabinete."
+        },
+        {
+          "t": "19:30",
+          "cena": "Placa da Lei 7.194, 11/06/1984, 'Reserva de 100 hectares só para garimpo'."
+        },
+        {
+          "t": "20:05 a 20:40",
+          "cena": "Sebastião Salgado na borda; laudo com lupa."
+        },
+        {
+          "t": "21:15 a 21:50",
+          "cena": "Ponte ferroviária Tocantins; noite com silhuetas."
+        },
+        {
+          "t": "22:25",
+          "cena": "Curionópolis; placa da Lei estadual 5.444."
+        },
+        {
+          "t": "23:00 a 24:10",
+          "cena": "Cava com veículos; corte com lago; '1.500 empregados em 2013'; '~7,9 t de ouro estimado'."
+        },
+        {
+          "t": "24:45",
+          "cena": "Tribunal."
+        },
+        {
+          "t": "25:05 a 25:45",
+          "cena": "Mirante turístico; poço com homem descendo; porteira e pasto."
+        },
+        {
+          "t": "26:00 a 26:31",
+          "cena": "Lago da cava; mapa com pergunta final; pôr do sol sobre o lago."
+        }
+      ],
+      "fontes_e_cartoes": "Cartões de capítulo no mesmo padrão dos demais vídeos (ver transicoes-capitulos.json)."
+    },
+    {
+      "id": "FO",
+      "titulo": "FORDLÂNDIA: o plano secreto de Henry Ford no Brasil",
+      "url": "https://www.youtube.com/watch?v=48SCE6uoCJM",
+      "duracao": "28:41",
+      "cobertura": "Completo em quadros a cada 30 s (MP4 1080p). Ver linha-do-tempo-completa.json.",
+      "linha_do_tempo": [
+        {
+          "t": "0:40",
+          "cena": "Quadro de relógio de ponto e crachás; chamada 'Por que o pedreiro devolveu o crachá?'."
+        },
+        {
+          "t": "2:50",
+          "cena": "Harvey Firestone e Ford em mesa de jardim."
+        },
+        {
+          "t": "5:00",
+          "cena": "Barco no Rio Tapajós (Pará), rodapé de local e ano."
+        },
+        {
+          "t": "7:10",
+          "cena": "Plantação de seringueira nova com queimada."
+        },
+        {
+          "t": "9:20",
+          "cena": "Fila de trabalhadores diante do relógio de ponto, chamada 'Quinino — o remédio contra a malária'."
+        },
+        {
+          "t": "11:30 a 13:40",
+          "cena": "Escritórios com gerentes de cáqui."
+        },
+        {
+          "t": "15:50",
+          "cena": "Carta 'I. Demissão de Ostenfeld'."
+        },
+        {
+          "t": "18:00",
+          "cena": "Folhas doentes de seringueira em close."
+        },
+        {
+          "t": "20:10",
+          "cena": "Cartão de capítulo VI — A SEGUNDA CIDADE."
+        },
+        {
+          "t": "22:20",
+          "cena": "Reunião com gráfico em alta."
+        },
+        {
+          "t": "24:30",
+          "cena": "Fábrica com tanques."
+        },
+        {
+          "t": "26:30 a 28:32",
+          "cena": "Homem diante do rio ao pôr do sol; porto e navio; encerramento com lago."
+        }
+      ],
+      "fontes_e_cartoes": "Cartões de capítulo no mesmo padrão dos demais vídeos (ver transicoes-capitulos.json).",
+      "titulo_no_mp4": "HENRY FORD: o homem que levou os Estados Unidos para a Amazônia"
+    },
+    {
+      "id": "CE",
+      "titulo": "CÉSIO-137: o maior acidente radiológico do mundo foi no Brasil",
+      "url": "https://www.youtube.com/watch?v=yfDKfP2mbas",
+      "duracao": "27:55",
+      "cobertura": "Completo em quadros a cada 30 s (MP4 1080p). Ver linha-do-tempo-completa.json.",
+      "linha_do_tempo": [
+        {
+          "t": "0:30",
+          "cena": "Prédio abandonado, chamada 'Quase'."
+        },
+        {
+          "t": "2:30",
+          "cena": "Placa de citação de Devair; pó azul brilhante."
+        },
+        {
+          "t": "4:30",
+          "cena": "Tribunal."
+        },
+        {
+          "t": "6:30",
+          "cena": "Mãos segurando cilindro metálico."
+        },
+        {
+          "t": "8:30",
+          "cena": "Cozinha com mulher de costas."
+        },
+        {
+          "t": "10:30",
+          "cena": "Ferro-velho."
+        },
+        {
+          "t": "12:30",
+          "cena": "Placa de citação 'Walter, ao bombeiro'."
+        },
+        {
+          "t": "14:30",
+          "cena": "Agente com macacão de proteção; chamada 'O apito temido'."
+        }
+      ],
+      "fontes_e_cartoes": "Cartões de capítulo no mesmo padrão dos demais vídeos (ver transicoes-capitulos.json)."
+    },
+    {
+      "id": "GP",
+      "titulo": "GUERRA DO PARAGUAI: a história completa",
+      "url": "https://www.youtube.com/watch?v=1VFUgrHrfGE",
+      "duracao": "33:33",
+      "cobertura": "Completo em quadros a cada 30 s (MP4 1080p, 33:32). Ver linha-do-tempo-completa.json.",
+      "fontes_e_cartoes": "Cartões de capítulo no mesmo padrão dos demais vídeos (ver transicoes-capitulos.json)."
+    }
+  ]
+}

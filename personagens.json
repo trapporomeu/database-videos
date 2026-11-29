@@ -1,0 +1,355 @@
+{
+  "_sobre": "Catálogo de personagens do canal Cartógrafo (@cartografohistoria), observado em quadros de 4 vídeos: Serra Pelada (SP, MP4 1080p), Fordlândia (FO), Césio-137 (CE) e Guerra do Paraguai (GP, parcial). Atualizado após ver o MP4 em 1080p: a cabeça das figuras é pequena (1/6 a 1/7 do corpo), com nariz angular; não há bochecha rosada nas figuras pequenas.",
+  "regras_gerais_do_estilo": {
+    "cabeca": "Em figuras de corpo inteiro a cabeça é PEQUENA: cerca de 1/6 a 1/7 da altura total, redonda ou levemente ovalada, sem pescoço marcado. Nariz grande e angular (perfil quase triangular), orelha pequena visível, olhos minúsculos (ponto ou traço escuro), sobrancelha curta. Boca quase nunca aparece. Em close, a cabeça fica maior no quadro, mas o desenho continua o mesmo.",
+    "corpo": "Tronco longo e estreito (retangular com ombros levemente inclinados), braços finos e retos com punho/manga marcada, mãos pequenas em formato de luva, pernas finas e retas, calçado pequeno (bota, chinelo ou descalço). Altura total de cerca de 6,5 a 7 cabeças, proporção realista alongada. Cinto marcado na cintura com pequena fivela.",
+    "traco": "Sem contorno preto. Cor chapada com sombreamento suave: braços e pernas têm degradê leve (lado de dentro mais escuro) e roupas têm dobras discretas. Sombra no chão em elipse achatada e escura, mais forte quando o sol é baixo.",
+    "paleta_de_pele": [
+      "#F1C7A0 clara",
+      "#D49A6A média",
+      "#A8683F parda",
+      "#6B4328 escura",
+      "#4A2E1E muito escura"
+    ],
+    "paleta_de_roupa": "Cores apagadas e terrosas: branco sujo #EDE7D8, azul-claro #A9C1DB, laranja queimado #D9825B, cinza #8C8C8C, verde-oliva #6E7B4C, verde-garrafa #3C7A4A, roxo-acinzentado #8C6EA3, amarelo-mostarda #E3B72F, vermelho (bonés) #C2392B, azul (bonés) #3F6DA8. Cada fila mistura de 4 a 6 dessas cores.",
+    "multidao": "Em centenas ou milhares: bonequinhos minúsculos sem rosto (quase pontos de 3 a 8 px), camisas e chapéus em cores variadas, dispostos em fileiras irregulares sobre os degraus da cava. Em plano médio, 6 a 12 pessoas em fila ou em volta, cada uma com chapéu, cor de roupa e pose diferentes.",
+    "variedade": "Peles, chapéus e roupas variam dentro de uma mesma fila. Nunca todos iguais. Personagens secundários repetem o mesmo molde de corpo com troca de cor/acessório.",
+    "animacao_inferida": "Os personagens têm animação leve em loop (balançar braços ao andar, levantar a picareta, virar a cabeça). Na maior parte dos planos só 1 a 3 personagens se movem.",
+    "rosto": "Variações por personagem: bigode fino preto, barba curta, cabelo branco e sobrancelha branca em idosos, boné ou chapéu. Bochecha rosada só aparece em alguns closes (ex.: homem calvo de óculos); nas figuras pequenas não há bochecha.",
+    "sujeira_e_lama": "Garimpeiros têm manchas de lama em tom marrom-claro nas camisas, nos braços e nas bermudas (SP 8:05, 10:30). Não é textura: são manchas chapadas irregulares sobre a cor base.",
+    "chapeus": "Palheta (boater de palha com faixa escura), chapéu panamá branco, chapéu de feltro verde-oliva de aba larga (guardas), boné vermelho, boné azul, boné verde, boné branco, capacete amarelo de obra, chapéu azul de aba redonda (idoso). Quase todo homem adulto usa um chapéu.",
+    "poses": "Fila com braços cruzados; braços pendentes; de perfil andando; agachado com bateia; levantando a picareta acima da cabeça; subindo escada com saco nas costas; abaixado cavando com pá; mão no queixo (pensando); apontando."
+  },
+  "personagens": [
+    {
+      "id": "homem_calvo_oculos",
+      "nome": "Editor/leitor de jornal (homem calvo de óculos)",
+      "video": "SP 11:20",
+      "observado": "Calvo com tufos de cabelo grisalho nas laterais, óculos redondos pretos, bigodinho, bochecha rosada, camisa azul-acinzentada, cinto com fivela dourada, calça escura. Segura jornal 'O Diário'. Fundo: estante de livros. Um fio fino pende do pescoço.",
+      "prompt": "homem calvo com tufos grisalhos nas laterais, óculos redondos pretos, bigodinho, bochecha rosada, camisa azul-acinzentada, cinto com fivela dourada, segurando um jornal, estante de livros ao fundo"
+    },
+    {
+      "id": "funcionario_terno_cinza",
+      "nome": "Autoridades de terno cinza",
+      "video": "SP 18:20 e 18:55, FO 2:50, 22:20",
+      "observado": "Homens de terno cinza ou azul-marinho, gravata escura, alguns de óculos, cabelo escuro, dobrados sobre a mesa para olhar mapas. Escritórios com paredes de madeira, relógio na parede, telefone antigo.",
+      "prompt": "três homens de terno cinza e gravata escura inclinados sobre uma mesa com um mapa, escritório de madeira, relógio na parede"
+    },
+    {
+      "id": "enfermeiro_branco",
+      "nome": "Enfermeiro/médico de branco com prancheta",
+      "video": "SP 17:45, FO 22:20, CE (hospital)",
+      "observado": "Jaleco ou uniforme totalmente branco, segura prancheta, cabelo escuro, em pé entre redes ou camas.",
+      "prompt": "enfermeiro de uniforme todo branco com prancheta, em pé entre redes onde pacientes estão deitados"
+    },
+    {
+      "id": "paciente_rede",
+      "nome": "Paciente deitado em rede",
+      "video": "SP 17:45",
+      "observado": "Só cabeça e ombros visíveis, pele escura, faixa/pano branco na cabeça, deitado em redes coloridas (azul, verde, laranja, amarelo) penduradas entre pilares de madeira. Placa: '5 mil casos de malária num só ano (1987)'.",
+      "prompt": "paciente deitado em uma rede colorida, apenas cabeça e ombros visíveis, pano branco na cabeça, galpão de madeira"
+    },
+    {
+      "id": "fotografo_beira_cava",
+      "nome": "Fotógrafo na borda da cava (Sebastião Salgado)",
+      "video": "SP 20:05",
+      "observado": "Pequeno, no alto da borda, com chapéu e roupa verde-escura, ao lado de escada de madeira. Placa lateral com nome e função: 'Sebastião Salgado, fotógrafo'.",
+      "prompt": "fotógrafo pequeno de chapéu na borda de uma grande cava de terra vermelha, escada de madeira ao lado"
+    },
+    {
+      "id": "juiz_e_plateia",
+      "nome": "Juiz em tribunal",
+      "video": "SP 24:45, CE 4:30",
+      "observado": "Juiz sentado atrás de bancada ampla de madeira, toga escura, brasão da balança, bandeira do Brasil à direita; plateia sentada em bancos de madeira, vista de costas e de lado.",
+      "prompt": "juiz de toga atrás de uma grande bancada de madeira, brasão da balança acima, bandeira do Brasil, plateia em bancos"
+    },
+    {
+      "id": "magnata_idoso",
+      "nome": "Magnatas idosos (Henry Ford, Harvey Firestone)",
+      "video": "FO 2:50",
+      "observado": "Dois senhores de cabelo branco, terno claro, sentados e de pé ao redor de uma mesa de jardim com guarda-sol listrado, carrinho com limonada, mansão de tijolos ao fundo. Placa de rodapé: 'Harvey Firestone / fabricante de pneus'.",
+      "prompt": "dois senhores idosos de cabelo branco e terno, em torno de uma mesa de jardim com guarda-sol listrado, mansão de tijolos ao fundo"
+    },
+    {
+      "id": "gerente_caqui",
+      "nome": "Gerente de plantação (uniforme cáqui)",
+      "video": "FO 11:30, 13:40, 22:20",
+      "observado": "Uniforme cáqui e chapéu de aba, sentado atrás de escrivaninha de madeira com lâmpada de mesa; paredes de madeira, janela com chuva.",
+      "prompt": "gerente de uniforme cáqui e chapéu sentado em escrivaninha de madeira com lâmpada verde, janela com chuva ao fundo"
+    },
+    {
+      "id": "operario_fordlandia",
+      "nome": "Operários da plantação",
+      "video": "FO 9:20",
+      "observado": "Fila de trabalhadores de chapéu claro, camisa cinza ou bege, calça escura, esperando diante do relógio de ponto. Alguns de perfil, alguns de costas.",
+      "prompt": "fila de operários de chapéu claro e camisa bege em frente a uma parede de relógios de ponto"
+    },
+    {
+      "id": "homem_porto_casaco",
+      "nome": "Homem de casaco escuro no porto",
+      "video": "FO 28:10",
+      "observado": "Chapéu e casaco longo escuro, em pé no cais, de frente para o navio a vapor, guindaste ao fundo. Papel/cartaz preso a uma estaca ao lado.",
+      "prompt": "homem de casaco escuro e chapéu em pé num cais olhando para um navio a vapor, guindaste ao fundo"
+    },
+    {
+      "id": "mulher_cozinha",
+      "nome": "Mulher na cozinha (de costas)",
+      "video": "CE 8:30",
+      "observado": "Cabelo escuro, blusa clara e saia roxa, de costas diante da pia numa cozinha de azulejos brancos com armário bege.",
+      "prompt": "mulher de costas, cabelo escuro, blusa clara e saia roxa, numa cozinha de azulejos brancos"
+    },
+    {
+      "id": "agente_hazmat",
+      "nome": "Agente de macacão branco de proteção",
+      "video": "CE 14:30",
+      "observado": "Macacão branco completo com capuz, máscara com filtro, luvas, botas pretas, segura um detector longo com cabo; fica diante de homem de camisa laranja de braços abertos.",
+      "prompt": "agente de macacão branco de proteção com capuz e máscara, botas pretas, segurando um detector longo diante de um homem de camisa laranja"
+    },
+    {
+      "id": "guarda_bombeiro",
+      "nome": "Guarda/bombeiro com boné e homem de chapéu vermelho",
+      "video": "CE 12:30",
+      "observado": "Dois homens conversando diante de um muro, um de camisa azul clara e boné escuro, outro de chapéu vermelho e uniforme cáqui. Cadeira de ferro ao lado.",
+      "prompt": "dois homens conversando em frente a um muro, um de camisa azul e boné escuro, outro de chapéu vermelho e uniforme cáqui"
+    },
+    {
+      "id": "garimpeiro_bermuda_azul",
+      "nome": "Garimpeiro de cava (bermuda azul, tronco nu)",
+      "video": "SP 8:05 a 10:25, 16:00",
+      "observado": "Homens de bermuda azul, tronco nu cor de pele parda, manchas de lama, boné vermelho, boné azul, chapéu de palha ou capacete amarelo; descalços ou de chinelo. Cavam com pá dentro das catas, sobem escadas com saco de terra nas costas.",
+      "silhueta": "Tronco curvado ao carregar; saco cinza ou marrom apoiado no ombro.",
+      "prompt": "garimpeiro magro de bermuda azul, tronco nu cor de pele parda manchado de lama, boné vermelho, descalço, curvado carregando um saco de terra no ombro, estilo vetorial chapado com sombreamento suave, cabeça pequena, nariz angular, sem contorno"
+    },
+    {
+      "id": "fila_homens_chegada",
+      "nome": "Homens em fila (chegada à fazenda)",
+      "video": "SP 2:05",
+      "observado": "Sete homens em fila diante da casa, chapéus de palha com faixa escura, camisas branca, azul-clara, laranja, creme e cinza; um negro de barba, um idoso de cabelo branco, um de chapéu azul. O primeiro (fazendeiro) segura o chapéu com a mão, de perfil.",
+      "prompt": "fila de sete homens em pé de perfil diante de uma casa de fazenda, chapéus de palha com faixa escura, camisas em cores terrosas variadas, um idoso de cabelo branco, um de barba, braços ao lado do corpo, estilo vetorial chapado"
+    },
+    {
+      "id": "guarda_armado",
+      "nome": "Guardas armados com rifle",
+      "video": "SP 3:05",
+      "observado": "Quatro guardas de chapéu de aba larga verde-oliva e uniforme marrom-cinza ou verde, com rifle no ombro, andando em direção aos prisioneiros. Barba ou bigode.",
+      "prompt": "guarda de chapéu de feltro verde-oliva de aba larga, uniforme marrom-esverdeado com cinto, rifle no ombro, andando de perfil, estilo vetorial chapado"
+    },
+    {
+      "id": "homens_detidos",
+      "nome": "Homens detidos em fila",
+      "video": "SP 3:05",
+      "observado": "Quatro homens parados lado a lado, cabeça baixa, mãos juntas na frente, boné vermelho, camisa branca, camisa azul-clara, camisa creme com bermuda azul; cada um de um tom de pele.",
+      "prompt": "quatro homens parados lado a lado de cabeça baixa com mãos juntas na frente, bonés e camisas em cores diferentes, estilo vetorial chapado"
+    },
+    {
+      "id": "major_curio",
+      "nome": "Major Curió (Sebastião Rodrigues de Moura)",
+      "video": "SP 5:05, 6:45",
+      "observado": "Boné e camisa verde-oliva com dois bolsos no peito, bigode fino preto, nariz angular, pele clara, braços retos ao lado do corpo. Em close, cortado na cintura, com a cava ao fundo. No palanque, fala ao microfone.",
+      "prompt": "militar de boné verde-oliva, camisa oliva com dois bolsos, bigode fino, nariz angular, braços retos ao lado do corpo, plano médio cortado na cintura, estilo vetorial chapado"
+    },
+    {
+      "id": "dono_da_cata",
+      "nome": "Dono da cata (chapéu panamá branco)",
+      "video": "SP 8:05",
+      "observado": "Homem de chapéu panamá branco, camisa branca de manga comprida, calça escura, bigode, braços cruzados, em pé na borda da cata fiscalizando. Placa: '50% a parte do dono da cata'.",
+      "prompt": "homem de chapéu panamá branco, camisa branca de manga comprida, calça escura, bigode, braços cruzados, em pé na borda de um buraco, estilo vetorial chapado"
+    },
+    {
+      "id": "homem_calvo_oculos",
+      "nome": "Editor/leitor de jornal (homem calvo de óculos)",
+      "video": "SP 11:20",
+      "observado": "Calvo com tufos de cabelo grisalho nas laterais, óculos redondos pretos, bigodinho, bochecha rosada, camisa azul-acinzentada, cinto com fivela dourada, calça escura. Segura jornal 'O Diário'. Fundo: estante de livros.",
+      "prompt": "homem calvo com tufos grisalhos nas laterais, óculos redondos pretos, bigodinho, bochecha rosada, camisa azul-acinzentada, cinto com fivela dourada, segurando um jornal, estante de livros ao fundo"
+    },
+    {
+      "id": "funcionario_terno_cinza",
+      "nome": "Autoridades de terno cinza",
+      "video": "SP 18:20, 18:55; FO 2:50, 22:20",
+      "observado": "Homens de terno cinza ou azul-marinho, gravata escura, alguns de óculos, cabelo escuro, inclinados sobre a mesa para olhar mapas. Escritórios com paredes de madeira, relógio na parede, telefone antigo.",
+      "prompt": "três homens de terno cinza e gravata escura inclinados sobre uma mesa com um mapa, escritório de madeira, relógio na parede"
+    },
+    {
+      "id": "enfermeira_branca",
+      "nome": "Enfermeira de branco com prancheta",
+      "video": "SP 17:45",
+      "observado": "Mulher de cabelo escuro preso em coque, uniforme todo branco (blusa e calça), sapatos pretos, prancheta na mão esquerda, em pé entre redes.",
+      "prompt": "enfermeira de cabelo escuro preso em coque, uniforme todo branco, sapatos pretos, segurando uma prancheta, de perfil, estilo vetorial chapado"
+    },
+    {
+      "id": "paciente_rede",
+      "nome": "Paciente deitado em rede",
+      "video": "SP 17:45",
+      "observado": "Só cabeça e ombros visíveis, pele escura, faixa branca na cabeça, olhos fechados, deitado em redes azul, laranja, verde e amarela entre pilares de madeira.",
+      "prompt": "paciente deitado em uma rede, apenas cabeça e ombros visíveis, pele escura, faixa branca na testa, olhos fechados, galpão de madeira"
+    },
+    {
+      "id": "fotografo_beira_cava",
+      "nome": "Fotógrafo na borda da cava (Sebastião Salgado)",
+      "video": "SP 20:05",
+      "observado": "Pequeno, no alto da borda, com chapéu e roupa verde-escura, ao lado de escada de madeira. Placa: 'Sebastião Salgado, fotógrafo'.",
+      "prompt": "fotógrafo pequeno de chapéu na borda de uma grande cava de terra vermelha, escada de madeira ao lado"
+    },
+    {
+      "id": "juiz_e_plateia",
+      "nome": "Juiz em tribunal",
+      "video": "SP 24:45, CE 4:30",
+      "observado": "Juiz sentado atrás de bancada de madeira, toga escura, brasão da balança, bandeira do Brasil à direita; plateia em bancos de madeira, vista de costas e de lado.",
+      "prompt": "juiz de toga atrás de uma grande bancada de madeira, brasão da balança acima, bandeira do Brasil, plateia em bancos"
+    },
+    {
+      "id": "fila_supermercado",
+      "nome": "Fila de garimpeiros no supermercado",
+      "video": "SP 6:40",
+      "observado": "Quatorze homens em fila diagonal em perspectiva, braços cruzados ou ao lado do corpo; chapéus palheta, boné azul, boné verde, boné branco; camisas laranja, roxa, creme; mulher de blusa roxa e cabelo longo (única mulher na fila). Um homem sai do mercado com saco nas costas.",
+      "prompt": "fila diagonal em perspectiva de quatorze homens e uma mulher de blusa roxa, chapéus palheta e bonés coloridos, camisas em cores terrosas, braços cruzados, em frente a um mercado simples de terra vermelha"
+    },
+    {
+      "id": "magnata_idoso",
+      "nome": "Magnatas idosos (Henry Ford, Harvey Firestone)",
+      "video": "FO 2:50",
+      "observado": "Dois senhores de cabelo branco, terno claro, sentados e de pé ao redor de uma mesa de jardim com guarda-sol listrado, carrinho com limonada, mansão de tijolos ao fundo. Placa: 'Harvey Firestone / fabricante de pneus'.",
+      "prompt": "dois senhores idosos de cabelo branco e terno, em torno de uma mesa de jardim com guarda-sol listrado, mansão de tijolos ao fundo"
+    },
+    {
+      "id": "gerente_caqui",
+      "nome": "Gerente de plantação (uniforme cáqui)",
+      "video": "FO 11:30, 13:40, 22:20",
+      "observado": "Uniforme cáqui e chapéu de aba, sentado atrás de escrivaninha de madeira com lâmpada de mesa; paredes de madeira, janela com chuva.",
+      "prompt": "gerente de uniforme cáqui e chapéu sentado em escrivaninha de madeira com lâmpada verde, janela com chuva ao fundo"
+    },
+    {
+      "id": "operario_fordlandia",
+      "nome": "Operários da plantação",
+      "video": "FO 9:20",
+      "observado": "Fila de trabalhadores de chapéu claro, camisa cinza ou bege, calça escura, esperando diante do relógio de ponto.",
+      "prompt": "fila de operários de chapéu claro e camisa bege em frente a uma parede de relógios de ponto"
+    },
+    {
+      "id": "homem_porto_casaco",
+      "nome": "Homem de casaco escuro no porto",
+      "video": "FO 28:10",
+      "observado": "Chapéu e casaco longo escuro, em pé no cais, de frente para o navio a vapor, guindaste ao fundo.",
+      "prompt": "homem de casaco escuro e chapéu em pé num cais olhando para um navio a vapor, guindaste ao fundo"
+    },
+    {
+      "id": "mulher_cozinha",
+      "nome": "Mulher na cozinha (de costas)",
+      "video": "CE 8:30",
+      "observado": "Cabelo escuro, blusa clara e saia roxa, de costas diante da pia numa cozinha de azulejos brancos.",
+      "prompt": "mulher de costas, cabelo escuro, blusa clara e saia roxa, numa cozinha de azulejos brancos"
+    },
+    {
+      "id": "agente_hazmat",
+      "nome": "Agente de macacão branco de proteção",
+      "video": "CE 14:30",
+      "observado": "Macacão branco com capuz, máscara com filtro, luvas, botas pretas, segura um detector longo; diante de homem de camisa laranja de braços abertos.",
+      "prompt": "agente de macacão branco de proteção com capuz e máscara, botas pretas, segurando um detector longo diante de um homem de camisa laranja"
+    },
+    {
+      "id": "guarda_bombeiro",
+      "nome": "Guarda/bombeiro e homem de chapéu vermelho",
+      "video": "CE 12:30",
+      "observado": "Dois homens conversando diante de um muro, um de camisa azul clara e boné escuro, outro de chapéu vermelho e uniforme cáqui.",
+      "prompt": "dois homens conversando em frente a um muro, um de camisa azul e boné escuro, outro de chapéu vermelho e uniforme cáqui"
+    },
+    {
+      "id": "militar_solano",
+      "nome": "Militar de uniforme escuro (Solano López, visto de costas)",
+      "video": "GP 3:20, 4:20",
+      "observado": "Uniforme azul-marinho com dragonas e quepe, visto de costas e de perfil em sala de cortinas vermelhas; ao lado, mulher de vestido rosa com saia ampla.",
+      "prompt": "militar de uniforme azul-marinho com dragonas e quepe, visto de costas, em sala com cortinas vermelhas e mapa na parede"
+    },
+    {
+      "id": "multidao_cava",
+      "nome": "Multidão em escala de milhares",
+      "video": "SP 0:05, 3:45, 7:25",
+      "observado": "Plano aberto: pontinhos coloridos sem rosto nos degraus. Plano próximo: pessoas de costas com chapéus de palha de várias cores (branco, vermelho, verde, azul, bege), rostos nunca visíveis.",
+      "prompt": "multidão de milhares de pessoas minúsculas, sem rosto, chapéus claros, distribuídas em terraços de terra vermelha formando anfiteatro; no primeiro plano, pessoas de costas com chapéus coloridos"
+    },
+    {
+      "id": "general_brasileiro_cavalo",
+      "nome": "General brasileiro a cavalo",
+      "video": "GP 16:40",
+      "observado": "Idoso de barba branca, uniforme azul-marinho com dragonas e quepe, cavalo marrom de perfil, sombra elíptica no chão.",
+      "prompt": "general idoso de barba branca em uniforme azul-marinho montado em cavalo marrom, acampamento de barracas brancas, bandeira do Brasil, estilo vetorial chapado"
+    },
+    {
+      "id": "soldado_azul_branco",
+      "nome": "Soldados brasileiros (azul e branco)",
+      "video": "GP 16:40",
+      "observado": "Casaca azul-marinho, calça branca, quepe, fuzil no ombro, em grupo marchando.",
+      "prompt": "soldados de casaca azul-marinho e calça branca com fuzil no ombro marchando, estilo vetorial chapado"
+    },
+    {
+      "id": "cavalaria_vermelha",
+      "nome": "Cavalaria de uniforme vermelho",
+      "video": "GP 8:20",
+      "observado": "Fileira de cavaleiros de casaca vermelha em cavalos marrons diante de forte de paliçada com fumaça.",
+      "prompt": "fileira de cavaleiros de casaca vermelha em cavalos marrons diante de um forte de madeira com fumaça de canhão"
+    },
+    {
+      "id": "professora_sala",
+      "nome": "Professora e alunos",
+      "video": "GP 11:00",
+      "observado": "Professora de vestido azul ao lado de lousa verde; alunos de costas em carteiras, cores de pele variadas.",
+      "prompt": "professora de vestido azul ao lado de uma lousa verde, alunos sentados em carteiras de madeira"
+    },
+    {
+      "id": "soldado_paraguaio",
+      "nome": "Soldados paraguaios (casaca vermelha)",
+      "video": "GP 0:00, 8:00, 17:00, 24:10",
+      "observado": "Casaca vermelha, calça branca ou clara, quepe ou chapéu de palha amarelo, fuzil; sempre em linha ou fila.",
+      "prompt": "fileira de soldados de casaca vermelha e calça clara com chapéu de palha e fuzil, estilo vetorial chapado"
+    },
+    {
+      "id": "diplomatas_barbudos",
+      "nome": "Diplomatas de barba e terno escuro",
+      "video": "GP 10:00, 16:00",
+      "observado": "Três ou mais homens de barba cheia, terno preto, segurando papéis; cartola; um faz reverência.",
+      "prompt": "três diplomatas de barba cheia e terno escuro à mesa verde segurando papéis"
+    },
+    {
+      "id": "elisa_lynch",
+      "nome": "Elisa Lynch",
+      "video": "GP 4:00",
+      "observado": "Vestido azul de saia ampla, chapéu claro com flor, ao lado de militar de barba, quepe e dragonas.",
+      "prompt": "mulher de vestido azul de saia ampla de época e chapéu claro com flor, ao lado de militar de uniforme azul"
+    },
+    {
+      "id": "lopez",
+      "nome": "Solano López (militar de barba)",
+      "video": "GP 4:00, 23:30, 30:00",
+      "observado": "Barba escura, quepe alto, uniforme azul com dragonas dourada e botões; pose ereta, mão no queixo à vela, a cavalo no fim.",
+      "prompt": "militar de barba escura com quepe alto e uniforme azul com dragonas, pose ereta"
+    },
+    {
+      "id": "seringueiro",
+      "nome": "Seringueiro sangrando a árvore",
+      "video": "FO 23:00",
+      "observado": "Camisa clara, calça escura, enrolada na barra, faca curva, tigela embaixo do tronco; fundo roxo com névoa.",
+      "prompt": "seringueiro cortando a casca de uma seringueira com faca curva, tigela embaixo, névoa roxa"
+    },
+    {
+      "id": "datilografa",
+      "nome": "Datilógrafa",
+      "video": "FO 11:00",
+      "observado": "Close de perfil, cabelo castanho curto, blusa verde, bochecha rosada, folha na máquina de escrever.",
+      "prompt": "datilógrafa em close de perfil, cabelo castanho curto, blusa verde, máquina de escrever com folha"
+    },
+    {
+      "id": "passageiros_onibus",
+      "nome": "Passageiros de ônibus em close",
+      "video": "CE 0:30",
+      "observado": "Quatro rostos em close nos bancos do ônibus: calvo de bigode, homem de camisa branca, jovem de pele escura com mochila, mulher de coque; bochechas rosadas e rostos grandes (closes usam cabeça maior).",
+      "prompt": "quatro passageiros em close sentados no ônibus, rostos grandes com bochecha rosada, luz entrando pela janela"
+    },
+    {
+      "id": "familia_goiania",
+      "nome": "Família com crianças (Goiânia 1987)",
+      "video": "CE 9:00, 21:00",
+      "observado": "Pai de bigode, mãe de vestido azul, crianças pequenas de camiseta amarela ou vermelha; ficam na cozinha ou na recepção do hotel.",
+      "prompt": "família com pai de bigode, mãe de vestido azul e duas crianças pequenas em cozinha dos anos 80"
+    }
+  ]
+}

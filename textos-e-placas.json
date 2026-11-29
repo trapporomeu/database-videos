@@ -1,0 +1,189 @@
+{
+  "_sobre": "Todo texto que aparece sobre a imagem nos vídeos do Cartógrafo (Serra Pelada, Fordlândia, Césio-137): títulos-palavra-chave, rodapés de identificação, placas de pergaminho, cartões de capítulo, legendas e balão final.",
+  "regras_gerais": "Tipografia mistura serifa clássica (para história e documentos) e sans geométrica forte (para perguntas e chamadas). Cores: branco, dourado-amarelo para a palavra-chave, bege-pergaminho para placas. Texto nunca ocupa mais de 1/4 do quadro. Sempre há contraste claro com o fundo (sombra suave ou placa).",
+  "tipos": [
+    {
+      "id": "titulo_pergunta",
+      "nome": "Chamada com palavra-chave amarela",
+      "video": "SP 0:25, 0:45; FO 0:40, 9:20; CE 0:30, 14:30",
+      "layout": "Texto em maiúsculas, 2 linhas, alinhado ao centro ou ao canto superior; fonte sans pesada (estilo Archivo/Poppins SemiBold). Toda a frase em branco, UMA palavra em dourado (#F2B84B) com sublinhado fino. Pergunta curta que prepara o capítulo.",
+      "exemplos": [
+        "POR QUE UM MAJOR MANDAVA NUM...",
+        "MAIS OURO QUE MINAS GERAIS?",
+        "POR QUE O PEDREIRO DEVOLVEU O CRACHÁ?",
+        "QUININO — O REMÉDIO CONTRA A MALÁRIA",
+        "O APITO TEMIDO",
+        "QUASE..."
+      ],
+      "prompt": "texto em maiúsculas, sans pesada branca, uma palavra em dourado #F2B84B com sublinhado fino, sombra leve, sobre o céu da cena"
+    },
+    {
+      "id": "rodape_identificacao",
+      "nome": "Rodapé de identificação (nome + função)",
+      "video": "SP 5:05, 20:05; FO 2:50",
+      "layout": "Canto inferior esquerdo. Barrinha vertical dourada à esquerda, nome em serifa caixa-alta negrito branca, descrição abaixo em versalete menor ('O MAJOR CURIÓ, AGENTE DO SNI'). Sem caixa de fundo: só sombra para ler sobre a cena.",
+      "exemplos": [
+        "SEBASTIÃO RODRIGUES DE MOURA / O MAJOR CURIÓ, AGENTE DO SNI",
+        "SEBASTIÃO SALGADO / FOTÓGRAFO",
+        "HARVEY FIRESTONE / FABRICANTE DE PNEUS"
+      ],
+      "prompt": "rodapé com barra vertical dourada, nome em serifa caixa-alta negrito branca e descrição em versalete menor"
+    },
+    {
+      "id": "rodape_local_data",
+      "nome": "Rodapé de local e data",
+      "video": "SP 1:05, 21:15; FO 5:00",
+      "layout": "Texto pequeno em serifa caixa-alta, com linha fina dourada acima. Local em destaque, data em linha menor. Pode ficar no centro (SP 1:05 'GROTA RICA, 1979') ou no canto inferior esquerdo ('RIO TAPAJÓS, PARÁ / 1928').",
+      "exemplos": [
+        "GROTA RICA, 1979",
+        "PONTE SOBRE O RIO TOCANTINS / MARABÁ, 28 DE DEZEMBRO DE 1987",
+        "RIO TAPAJÓS, PARÁ / 1928"
+      ],
+      "prompt": "linha fina dourada acima de um texto pequeno de local e data em serifa caixa-alta, branco, sobre a cena"
+    },
+    {
+      "id": "placa_dado",
+      "nome": "Placa de dado (pergaminho)",
+      "video": "SP 0:05, 7:05, 8:05, 17:45, 23:35, 24:10; FO",
+      "layout": "Retângulo de pergaminho bege #F1E8CE com leve sombra, canto reto, ligeiramente inclinado ou reto; número grande em serifa negrito + texto menor em caixa-alta embaixo. Posicionada num canto livre, nunca sobre o personagem.",
+      "exemplos": [
+        "80 A 100 MIL / PESSOAS EM VOLTA DA CAVA, EM 1983",
+        "US$ 55 BILHÕES / A DÍVIDA EXTERNA EM 1980",
+        "50% / A PARTE DO DONO DA CATA",
+        "5 MIL / CASOS DE MALÁRIA NUM SÓ ANO (1987)",
+        "1.500 / EMPREGADOS EM 2013",
+        "~7,9 T / A ESTIMATIVA DE 2013 (O OFICIAL DOS ANOS 80: 42,8 T)"
+      ],
+      "prompt": "placa retangular de pergaminho bege com número grande em serifa negrito e legenda pequena em caixa-alta, discreta sombra"
+    },
+    {
+      "id": "placa_lei",
+      "nome": "Placa de lei / documento histórico",
+      "video": "SP 19:30, 22:25",
+      "layout": "Pergaminho largo no topo do quadro, título em 2 linhas: primeira em versalete pequeno ('LEI 7.194, 11 DE JUNHO DE 1984'), segunda em serifa negrito maior ('RESERVA DE 100 HECTARES SÓ PARA GARIMPO').",
+      "exemplos": [
+        "LEI 7.194, 11 DE JUNHO DE 1984 / RESERVA DE 100 HECTARES SÓ PARA GARIMPO",
+        "LEI ESTADUAL 5.444, 10 DE MAIO DE 1988 / O POVOADO VIRA O MUNICÍPIO DE CURIONÓPOLIS",
+        "ELEIÇÕES DE 1982 / CURIÓ É ELEITO DEPUTADO FEDERAL"
+      ],
+      "prompt": "pergaminho largo no topo do quadro com linha de versalete pequena e título em serifa negrito"
+    },
+    {
+      "id": "placa_citacao",
+      "nome": "Placa de citação com atribuição",
+      "video": "CE 2:30, 12:30",
+      "layout": "Pergaminho largo central; no topo, nome do autor em versalete pequeno ('DEVAIR', 'WALTER, AO BOMBEIRO'); abaixo, a frase entre aspas em serifa itálica ou negrito. Sobreposta à cena que ilustra a fala.",
+      "exemplos": [
+        "DEVAIR / 'VIRAVA UMA CIDADE' E BRILHAVA 'COMO GOIÂNIA E BRASÍLIA À NOITE'",
+        "WALTER, AO BOMBEIRO / 'NÃO FAÇA ISSO, PORQUE EU NÃO SEI QUE MATERIAL É ESSE.'"
+      ],
+      "prompt": "pergaminho central com nome em versalete no topo e frase entre aspas em serifa negrito"
+    },
+    {
+      "id": "cartao_capitulo",
+      "nome": "Cartão de capítulo (numeral romano)",
+      "video": "SP 2:45 (II A CORRIDA), 7:45 (IV SEIS METROS QUADRADOS); FO 20:10 (VI A SEGUNDA CIDADE)",
+      "layout": "A última cena do capítulo anterior fica escurecida (~65% de preto, leve tom marrom). Centro: numeral romano dourado em serifa, linha fina dourada embaixo, título em branco em serifa caixa-alta com espaçamento entre letras. Duração ~3 s.",
+      "exemplos": [
+        "II — A CORRIDA",
+        "IV — SEIS METROS QUADRADOS",
+        "VI — A SEGUNDA CIDADE"
+      ],
+      "prompt": "cena escurecida em 65%, numeral romano dourado em serifa no centro, linha fina dourada, título do capítulo em branco serifa caixa-alta com espaçamento largo"
+    },
+    {
+      "id": "legenda_fala",
+      "nome": "Legenda de narração",
+      "video": "SP 0:10",
+      "layout": "Legenda do YouTube (sans branca, fundo preto translúcido), centralizada embaixo, até 2 linhas. É legenda do player, não parte da arte.",
+      "exemplos": [
+        "Quase tudo ali é feito com pá, picareta e as próprias costas."
+      ]
+    },
+    {
+      "id": "balao_pergunta_final",
+      "nome": "Balão de comentário (pergunta de engajamento)",
+      "video": "SP 26:13",
+      "layout": "Balão escuro pequeno com ícone de comentário no topo do quadro, texto branco sans, sobre mapa bege. Convida à resposta nos comentários.",
+      "exemplos": [
+        "De que cidade saiu quem da sua família foi para Serra Pelada?"
+      ],
+      "prompt": "balão escuro arredondado com ícone de comentário e texto branco, no topo do quadro"
+    },
+    {
+      "id": "rotulo_mapa",
+      "nome": "Rótulo de mapa",
+      "video": "SP 14:15, 26:13",
+      "layout": "Caixa-alta pequena, branca em mapa azul, ou escura em mapa bege; rota em linha tracejada dourada ou vermelha com marcador circular.",
+      "exemplos": [
+        "SALVADOR",
+        "RIO DE JANEIRO",
+        "COSTA DA MINA",
+        "PARÁ",
+        "MARANHÃO",
+        "PIAUÍ"
+      ]
+    },
+    {
+      "id": "carta_manuscrita_numerada",
+      "nome": "Carta com título numerado",
+      "video": "FO 15:50",
+      "layout": "Pergaminho inclinado ao centro com título em serifa negrito e a palavra-chave em marrom ('I. Demissão de OSTENFELD'); abaixo, linhas de escrita cursiva simulada; mãos aparecem na base.",
+      "exemplos": [
+        "I. DEMISSÃO DE OSTENFELD"
+      ],
+      "prompt": "carta de pergaminho inclinada com título numerado e uma palavra-chave em marrom, linhas de escrita cursiva simulada"
+    },
+    {
+      "id": "legenda_local_data",
+      "nome": "Legenda de local e data",
+      "video": "FO 1:23, 11:22, 26:38; CE 3:49; GP 18:00, 27:30",
+      "layout": "Canto inferior esquerdo, barra vertical dourada fina à esquerda; linha 1 em Barlow Condensed ExtraBold maiúsculas brancas (ex.: DEARBORN, MICHIGAN); linha 2 menor em Barlow Semi Condensed caixa alta espaçada (ex.: 20 DE JULHO DE 1928). Com sombra suave.",
+      "exemplos": [
+        "DEARBORN, MICHIGAN / 20 DE JULHO DE 1928",
+        "FORDLÂNDIA / SEGUNDA-FEIRA, 22 DE DEZEMBRO DE 1930",
+        "FORDLÂNDIA / HOJE",
+        "AVENIDA PARANAÍBA / CENTRO DE GOIÂNIA, 1987",
+        "YATAITY CORÁ / SETEMBRO DE 1866",
+        "ACOSTA ÑU / 16 DE AGOSTO DE 1869",
+        "BELTERRA / MAIO DE 1934"
+      ],
+      "prompt": "legenda no canto inferior esquerdo com barra vertical dourada, nome do local em sans condensada branca em caixa alta e a data em linha menor abaixo"
+    },
+    {
+      "id": "legenda_nome_pessoa",
+      "nome": "Legenda de nome de pessoa",
+      "video": "GP 4:00, 6:30, 14:00, 27:00; FO 3:00, 9:00, 21:30; CE 9:00",
+      "layout": "Mesmo desenho da legenda de local: nome em maiúsculas e cargo ou idade abaixo (ex.: ELISA LYNCH / IRLANDESA, COMPANHEIRA DE LÓPEZ; LEIDE DAS NEVES FERREIRA / 6 ANOS, FILHA DE IVO).",
+      "prompt": "legenda de nome com barra vertical dourada, nome em sans condensada em caixa alta e descrição curta abaixo"
+    },
+    {
+      "id": "carimbo_mito",
+      "nome": "Placa com carimbo MITO",
+      "video": "GP 4:30; FO 22:30",
+      "layout": "Placa de pergaminho inclinada com frase entre aspas em serifa e carimbo vermelho girado 'MITO' no canto inferior direito.",
+      "prompt": "placa de pergaminho inclinada com frase entre aspas e carimbo vermelho MITO girado no canto"
+    },
+    {
+      "id": "placa_estatistica",
+      "nome": "Placa de número grande",
+      "video": "GP 5:00, 21:30, 28:00, 31:30; FO 7:00",
+      "layout": "Placa bege com número em serifa grande (Fraunces) e descrição em sans pequena em caixa alta; sombra suave; no canto do mapa ou da cena. Ex.: '+11 milhões', '~150 mil BRASILEIROS MOBILIZADOS'.",
+      "prompt": "placa bege com número grande em serifa e descrição pequena em caixa alta, sombra suave"
+    },
+    {
+      "id": "legenda_palavra_destaque",
+      "nome": "Legenda de pergunta com palavra dourada e sublinhado",
+      "video": "GP 0:30; FO 0:30, 5:30, 16:30; CE 0:30, 4:30, 5:00, 14:30",
+      "layout": "Topo ou canto: duas linhas em Barlow ExtraBold maiúsculas brancas com contorno escuro grosso; uma palavra em dourado #E8B347; filete dourado curto sob o texto quando a legenda fica no canto esquerdo.",
+      "prompt": "legenda em sans extra-bold em caixa alta, branca com contorno escuro grosso, uma palavra em dourado, filete dourado curto abaixo"
+    },
+    {
+      "id": "vinheta_marca",
+      "nome": "Vinheta da marca",
+      "video": "FO 1:00",
+      "layout": "Fundo vermelho #C13B34 com mapa-múndi em tom mais escuro; logo C com globo e linha pontilhada em creme; 'Cartógrafo' em serifa Fraunces creme; tagline 'Toda história tem um mapa.' em serifa menor.",
+      "prompt": "vinheta com fundo vermelho e mapa-múndi em tom mais escuro, logo circular com globo em creme e o nome do canal em serifa, tagline abaixo"
+    }
+  ]
+}

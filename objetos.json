@@ -1,0 +1,370 @@
+{
+  "_sobre": "Catálogo de objetos, veículos e adereços observados nos vídeos Serra Pelada (SP), Fordlândia (FO) e Césio-137 (CE). Tempo = minuto:segundo do quadro onde foi visto.",
+  "regras_gerais": "Objetos são ilustrados com a mesma linguagem dos personagens: formas simples, cor chapada, sombra suave, sem contorno. Detalhe só no que importa para a narrativa (placa, texto legível, logo). Objetos de papel (jornal, laudo, carta) ficam levemente inclinados, em plano frontal, com texto em serifa.",
+  "objetos": [
+    {
+      "id": "bandeira_brasil",
+      "nome": "Bandeira do Brasil em mastro",
+      "video": "SP 0:25, 6:25; CE 4:30",
+      "descricao": "Mastro branco alto com a bandeira verde, losango amarelo e círculo azul; em palanque ou no tribunal.",
+      "prompt": "bandeira do Brasil em mastro branco alto, ilustração vetorial chapada"
+    },
+    {
+      "id": "palanque_madeira",
+      "nome": "Palanque de madeira com microfone",
+      "video": "SP 0:25, 6:45",
+      "descricao": "Plataforma baixa de tábuas marrons, frente retangular; bandeiras pequenas coloridas ao lado.",
+      "prompt": "palanque baixo de tábuas de madeira com microfone, cor marrom terra"
+    },
+    {
+      "id": "faixa_politica",
+      "nome": "Palanque de eleição com placa pergaminho",
+      "video": "SP 10:45",
+      "descricao": "Palanque amarelo com bandeirinhas vermelha, amarela, azul e verde, placa de pergaminho no alto: 'Eleições de 1982: Curió é eleito deputado federal'; machados e ferramentas ao lado.",
+      "prompt": "palanque amarelo com bandeirinhas coloridas e placa bege de pergaminho no alto, multidão pequena ao redor"
+    },
+    {
+      "id": "tenda_branca",
+      "nome": "Barracas brancas de acampamento",
+      "video": "SP 4:45",
+      "descricao": "Tendas em formato de triângulo, lona branca, entrada preta, placas pequenas acima; fila de gente ao lado.",
+      "prompt": "barracas de lona branca triangulares em fileira num descampado de terra vermelha, pessoas minúsculas em fila"
+    },
+    {
+      "id": "rede_dormir",
+      "nome": "Redes coloridas",
+      "video": "SP 3:25, 17:45",
+      "descricao": "Redes penduradas entre pilares de madeira, cores azul, verde, laranja, amarelo.",
+      "prompt": "redes coloridas penduradas entre pilares de madeira, estilo vetorial chapado"
+    },
+    {
+      "id": "panela_fogueira",
+      "nome": "Panela no fogo e varal",
+      "video": "SP 3:25",
+      "descricao": "Panela preta sobre trempe com fumaça fina; varal com roupas azul, vermelha e amarela; rede entre dois postes. Placa: 'Sem mulher, sem bebida'.",
+      "prompt": "panela preta sobre fogueira com fumaça leve, varal com roupas coloridas, rede entre dois postes, chão de terra"
+    },
+    {
+      "id": "suv_branca",
+      "nome": "Utilitário branco (tipo Bandeirante)",
+      "video": "SP 3:45, 23:00",
+      "descricao": "Carroceria branca com faixas, faróis redondos, vista lateral; pequeno diante da cava.",
+      "prompt": "utilitário off-road branco com faixa verde, vista lateral, estilo vetorial chapado"
+    },
+    {
+      "id": "jipe_verde",
+      "nome": "Jipe militar verde",
+      "video": "SP 4:25",
+      "descricao": "Land Rover verde-musgo, capota de lona, fumaça de poeira atrás, soldado ao lado.",
+      "prompt": "jipe militar verde-musgo visto de lado, com poeira vermelha, em estrada de terra"
+    },
+    {
+      "id": "mesa_receita",
+      "nome": "Posto da Receita Federal",
+      "video": "SP 4:05",
+      "descricao": "Toldo verde sobre quatro postes, mesa com papéis, placa azul 'RECEITA FEDERAL', funcionário sentado; fila de homens à esquerda.",
+      "prompt": "posto com toldo verde sobre postes de madeira, mesa com papéis e placa azul 'Receita Federal', fila de homens"
+    },
+    {
+      "id": "casa_fazenda",
+      "nome": "Casa de fazenda",
+      "video": "SP 1:05, 1:45, 2:05",
+      "descricao": "Casa baixa de paredes brancas, telhado de telha vermelha de quatro águas, janelas com venezianas verde-água, varanda com balaústres de madeira. Em volta: galinhas, cerca de madeira, uma árvore redonda.",
+      "prompt": "casa de fazenda branca com telhado de telha vermelha, venezianas verde-água, varanda de madeira, galinhas no terreiro, cerca de madeira"
+    },
+    {
+      "id": "piramide_dinheiro",
+      "nome": "Pirâmide de notas de dinheiro",
+      "video": "SP 7:05",
+      "descricao": "Pilha em forma de pirâmide feita de notas verdes e brancas, céu liso; placa 'US$ 55 bilhões — a dívida externa em 1980'.",
+      "prompt": "pirâmide gigante feita de pilhas de notas verdes, deserto liso, placa bege ao lado com número em destaque"
+    },
+    {
+      "id": "cavalete_grafico",
+      "nome": "Cavalete com gráfico",
+      "video": "SP 5:45, 17:10",
+      "descricao": "Quadro branco com eixos e linha ascendente em escada, sobre cavalete de madeira; homem de terno aponta.",
+      "prompt": "cavalete de madeira com quadro branco e gráfico de linha subindo, homem de terno apontando"
+    },
+    {
+      "id": "jornal_o_diario",
+      "nome": "Jornal 'O Diário'",
+      "video": "SP 11:20",
+      "descricao": "Cabeçalho serifado 'O DIÁRIO', manchete 'O maior garimpo a céu aberto do mundo' e foto da cava em marrom.",
+      "prompt": "página de jornal vintage com cabeçalho serifado, manchete em negrito e foto da cava"
+    },
+    {
+      "id": "barras_ouro",
+      "nome": "Barras de ouro",
+      "video": "SP 11:55, 13:05, 14:50, 20:40",
+      "descricao": "Lingotes trapezoidais amarelo-ouro #E8B53C com brilho claro no topo, empilhados ou espalhados no chão; sem textura.",
+      "prompt": "barras de ouro empilhadas, forma trapezoidal, amarelo #E8B53C com brilho no topo"
+    },
+    {
+      "id": "poco_mina",
+      "nome": "Corte de mina (poço e torre)",
+      "video": "SP 11:55, 25:25",
+      "descricao": "Corte transversal de terra em camadas marrons, poço vertical preto, torre de elevação (cavalete) na superfície; em 25:25 um homem desce por corda.",
+      "prompt": "corte transversal do solo mostrando um poço vertical, torre de elevação na superfície, terra em camadas marrons"
+    },
+    {
+      "id": "livro_aberto",
+      "nome": "Livro aberto gigante",
+      "video": "SP 13:05",
+      "descricao": "Livro aberto de páginas brancas como plataforma ao lado de pilha de ouro; personagens minúsculos andando.",
+      "prompt": "livro aberto gigante como plataforma, barras de ouro empilhadas ao lado, figuras minúsculas"
+    },
+    {
+      "id": "mapa_azul",
+      "nome": "Mapa marinho azul com rota tracejada",
+      "video": "SP 14:15, 26:13",
+      "descricao": "Fundo azul-marinho escuro, terra em tom marrom mais claro, rota dourada tracejada, rótulos brancos em maiúsculas; no final, mapa bege dos estados com rotas vermelhas.",
+      "prompt": "mapa estilizado azul-marinho com rota dourada tracejada e rótulos brancos em maiúsculas"
+    },
+    {
+      "id": "balanca_ouro",
+      "nome": "Balança com pepita",
+      "video": "SP 14:50",
+      "descricao": "Balança de pratos com mostrador redondo, ouro sobre o prato, cofre ao fundo, homem de jaleco branco.",
+      "prompt": "balança com mostrador redondo pesando uma pepita de ouro, cofre ao fundo"
+    },
+    {
+      "id": "vitrine_pepita",
+      "nome": "Vitrine com pepita iluminada",
+      "video": "SP 15:25",
+      "descricao": "Pepita dourada em cúpula de vidro sobre pedestal branco com plaquinha, foco de luz vindo do teto; sala azul-escura; um pai e uma criança olham.",
+      "prompt": "pepita de ouro sob cúpula de vidro em pedestal branco, foco de luz do teto, sala azul escura"
+    },
+    {
+      "id": "mesa_mapa",
+      "nome": "Mesa com mapa da cava",
+      "video": "SP 18:20",
+      "descricao": "Mesa de madeira grande, mapa branco com área verde delimitada e ponto laranja.",
+      "prompt": "mesa de madeira com um mapa e área verde delimitada, homens de terno em volta"
+    },
+    {
+      "id": "telefone_mesa",
+      "nome": "Escrivaninha com telefone e computador antigo",
+      "video": "SP 17:10, 18:55",
+      "descricao": "Escrivaninha de madeira escura, telefone preto, computador de tubo bege, arquivo de aço cinza ao lado.",
+      "prompt": "escrivaninha de madeira com telefone preto e computador bege antigo, arquivo de aço cinza"
+    },
+    {
+      "id": "laudo_lupa",
+      "nome": "Laudo com lupa",
+      "video": "SP 20:40",
+      "descricao": "Folha bege com título 'LAUDO' e linhas de texto, mão de manga branca com caneta, lupa de cabo marrom, barra de ouro.",
+      "prompt": "folha de papel bege com título 'LAUDO', mão de manga branca com caneta, lupa e barra de ouro"
+    },
+    {
+      "id": "ponte_ferrovia",
+      "nome": "Ponte ferroviária sobre rio",
+      "video": "SP 21:15",
+      "descricao": "Viaduto longo de concreto cinza com pilares, trem de carga verde e vermelho em cima, rio verde-acinzentado; placa 'Ponte sobre o rio Tocantins, Marabá, 28 de dezembro de 1987'.",
+      "prompt": "ponte ferroviária longa de concreto sobre rio, trem de carga em cima, céu claro"
+    },
+    {
+      "id": "relogio_ponto",
+      "nome": "Relógio de ponto e quadro de crachás",
+      "video": "FO 0:40, 9:20",
+      "descricao": "Relógios de parede redondos de ponteiros, quadro de cortiça com avisos, painel de madeira com fichas de ponto.",
+      "prompt": "parede de madeira com relógios de ponto, quadro de cortiça com avisos e cartões"
+    },
+    {
+      "id": "mesa_jardim_guardasol",
+      "nome": "Mesa de jardim com guarda-sol",
+      "video": "FO 2:50",
+      "descricao": "Guarda-sol listrado verde e branco, mesa com toalha branca, jarro de limonada, carrinho de chá.",
+      "prompt": "mesa de jardim com toalha branca, guarda-sol verde e branco listrado, jarra de limonada"
+    },
+    {
+      "id": "barco_rio",
+      "nome": "Barco fluvial com trabalhadores",
+      "video": "FO 5:00",
+      "descricao": "Barco branco longo com toldo, trabalhadores em pé; rio largo; barranco vermelho com cabanas de palha.",
+      "prompt": "barco fluvial branco com toldo carregando trabalhadores, rio largo, barranco vermelho com cabana"
+    },
+    {
+      "id": "seringueira_muda",
+      "nome": "Mudas de seringueira e queimada",
+      "video": "FO 7:10",
+      "descricao": "Mudas verdes em terra recém-capinada, tocos escuros, fumaça cinza de queimada, mata densa ao fundo.",
+      "prompt": "mudas de seringueira numa clareira de terra vermelha com tocos escuros e fumaça, mata densa ao fundo"
+    },
+    {
+      "id": "folha_doente",
+      "nome": "Folhas de seringueira doentes (close)",
+      "video": "FO 18:00",
+      "descricao": "Folhas verdes manchadas de marrom-escuro, fundo desfocado com círculos de luz.",
+      "prompt": "folhas de seringueira com manchas marrons, fundo verde desfocado com círculos de luz"
+    },
+    {
+      "id": "carta_pergaminho",
+      "nome": "Carta de pergaminho com título numerado",
+      "video": "FO 15:50",
+      "descricao": "Folha bege envelhecida inclinada, título serifado em negrito com palavra-chave em marrom ('I. Demissão de Ostenfeld'), linhas de texto manuscrito simulado.",
+      "prompt": "carta de pergaminho inclinada com título serifado e linhas de texto manuscrito"
+    },
+    {
+      "id": "tanques_fabrica",
+      "nome": "Fábrica com tanques e viaturas",
+      "video": "FO 24:30",
+      "descricao": "Galpão de teto metálico com vigas, grandes janelas, linha de montagem com tanques verdes e caminhões, relógio redondo pendurado.",
+      "prompt": "galpão industrial com teto metálico, grandes janelas, tanques verdes em linha de montagem"
+    },
+    {
+      "id": "navio_vapor",
+      "nome": "Navio a vapor e guindaste",
+      "video": "FO 28:10",
+      "descricao": "Casco preto, chaminé com fumaça, cais de concreto, guindaste cinza, galpão ao fundo.",
+      "prompt": "navio a vapor de casco preto e chaminé ao lado de um cais de concreto com guindaste"
+    },
+    {
+      "id": "tubo_cesio",
+      "nome": "Cilindro metálico (cápsula)",
+      "video": "CE 6:30",
+      "descricao": "Cilindro prata com tampa redonda, segurado por duas mãos de pele escura em close, papéis brancos soltos pelo chão.",
+      "prompt": "duas mãos segurando um cilindro metálico prateado, papéis soltos no chão"
+    },
+    {
+      "id": "po_azul_brilho",
+      "nome": "Pó azul brilhante",
+      "video": "CE 2:30",
+      "descricao": "Partículas pequenas azul-claro luminosas espalhadas num piso escuro, com brilho suave.",
+      "prompt": "partículas azul-claro brilhando sobre um piso escuro, brilho suave"
+    },
+    {
+      "id": "ferro_velho",
+      "nome": "Ferro-velho",
+      "video": "CE 10:30",
+      "descricao": "Muro de blocos cinza, pilhas de sucata metálica e carcaças de eletrodomésticos, mourões de madeira, chão de terra laranja.",
+      "prompt": "ferro-velho com pilhas de sucata, muro de blocos cinza, mourões de madeira, terra laranja"
+    },
+    {
+      "id": "detector_hazmat",
+      "nome": "Detector de radiação com cabo",
+      "video": "CE 14:30",
+      "descricao": "Haste longa verde-cinza segurada pelo agente em macacão branco.",
+      "prompt": "detector de radiação de haste longa com cabo, mão de luva branca"
+    },
+    {
+      "id": "cozinha_azulejos",
+      "nome": "Cozinha de azulejos",
+      "video": "CE 8:30",
+      "descricao": "Parede de azulejos brancos, armário bege, banco com panela vermelha, piso de tijolo avermelhado.",
+      "prompt": "cozinha dos anos 80 com azulejos brancos, armário bege, piso de tijolo, banco com panela vermelha"
+    },
+    {
+      "id": "vapor_de_roda",
+      "nome": "Vapor de roda lateral",
+      "video": "GP 1:30, 13:00; FO 6:30",
+      "descricao": "Casco preto ou branco, roda de pás lateral, chaminé preta com fumaça cinza, bandeirola do país; nome no casco (MARQUEZ DE OLINDA).",
+      "prompt": "vapor de roda lateral de casco preto com chaminé fumegante e bandeira do Brasil, vista de perfil"
+    },
+    {
+      "id": "balao_observacao",
+      "nome": "Balão de observação preso por cordas",
+      "video": "GP 21:30",
+      "descricao": "Balão bege esférico com cesta, preso por quatro cordas a soldados de azul; placa '+300 m'.",
+      "prompt": "balão de observação bege preso por cordas segurado por soldados, acampamento ao fundo"
+    },
+    {
+      "id": "tendas_acampamento",
+      "nome": "Tendas de acampamento",
+      "video": "GP 15:30, 20:00",
+      "descricao": "Tendas brancas em cone com abertura escura, em fileiras, palmeiras entre elas.",
+      "prompt": "fileiras de tendas brancas cônicas no campo verde com palmeiras"
+    },
+    {
+      "id": "lousa_giz",
+      "nome": "Lousa verde com desenho de giz",
+      "video": "GP 0:30, 11:00",
+      "descricao": "Lousa verde-escura com moldura de madeira marrom; bonecos de palito brancos, símbolo £, setas pontilhadas.",
+      "prompt": "lousa verde com moldura de madeira e desenho de giz de bonecos de palito"
+    },
+    {
+      "id": "retrato_oval",
+      "nome": "Retrato oval de moldura dourada",
+      "video": "GP 3:30, 6:30, 12:00; CE 18:00, 24:30",
+      "descricao": "Medalhão oval com busto estilizado do personagem; em cinza para mortos, sépia ou colorido para vivos.",
+      "prompt": "retrato oval em moldura dourada com busto estilizado"
+    },
+    {
+      "id": "jornal_antigo",
+      "nome": "Jornal antigo com manchete",
+      "video": "GP 10:30",
+      "descricao": "Jornal bege com título THE LONDON HERALD e subtítulo THE SECRET TREATY em serifa, linhas de texto cinza.",
+      "prompt": "jornal antigo bege com manchete em serifa e colunas de linhas cinza"
+    },
+    {
+      "id": "cruzes_madeira",
+      "nome": "Cruzes de madeira em campo",
+      "video": "GP 18:30, 28:00",
+      "descricao": "Cruzes simples marrons em fileiras sobre terreno marrom, céu alaranjado.",
+      "prompt": "campo de cruzes de madeira ao pôr do sol"
+    },
+    {
+      "id": "cracha_dourado",
+      "nome": "Crachá dourado numerado",
+      "video": "FO 13:00",
+      "descricao": "Placa retangular dourada com número 2418, sobre parede bege; mão estende.",
+      "prompt": "crachá dourado retangular com número, sobre parede bege"
+    },
+    {
+      "id": "caixa_dagua",
+      "nome": "Caixa-d'água azul sobre torre",
+      "video": "FO 0:00, 7:30, 8:00; SP 8:05",
+      "descricao": "Reservatório cilíndrico cinza-azulado em torre de aço com escada.",
+      "prompt": "caixa-d'água cilíndrica sobre torre de aço com escada"
+    },
+    {
+      "id": "pilha_pneus",
+      "nome": "Pilha enorme de pneus",
+      "video": "FO 22:30, 22:15",
+      "descricao": "Montanha de pneus pretos com dois homens minúsculos ao lado, para dar escala.",
+      "prompt": "montanha de pneus pretos com duas pessoas minúsculas ao lado"
+    },
+    {
+      "id": "galpao_dente_serra",
+      "nome": "Galpão fabril com telhado dente-de-serra",
+      "video": "FO 2:00, 24:30",
+      "descricao": "Estrutura de ferro vermelho-tijolo, janelas de vidro em grade, relógio redondo no centro; veículos alinhados.",
+      "prompt": "galpão fabril com telhado dente-de-serra, janelas quadriculadas e relógio redondo"
+    },
+    {
+      "id": "tambores_radioativos",
+      "nome": "Tambores amarelos de radioatividade",
+      "video": "CE 20:00, 26:00",
+      "descricao": "Tambores amarelos com símbolo preto de trifólio, alguns abertos; em fileira ou empilhados sob cobertura azul.",
+      "prompt": "tambores amarelos com símbolo preto de radioatividade em fileira"
+    },
+    {
+      "id": "detector_geiger",
+      "nome": "Detector de radiação",
+      "video": "CE 0:00, 14:30",
+      "descricao": "Haste longa cinza com caixa de leitura pendurada ao pescoço do agente.",
+      "prompt": "detector de radiação longo com caixa de leitura pendurada"
+    },
+    {
+      "id": "mapa_aereo_quarteiroes",
+      "nome": "Vista aérea de quarteirões",
+      "video": "CE 18:30, 19:00, 12:30",
+      "descricao": "Casas de telhado laranja e cinza em grade, árvores redondas, ruas cinza; casas contaminadas com X amarelo em moldura amarela.",
+      "prompt": "vista aérea de quarteirões com casas de telhado laranja e árvores redondas, algumas casas marcadas com X amarelo"
+    },
+    {
+      "id": "escada_ines",
+      "nome": "Degraus numerados 1 a 7",
+      "video": "CE 23:00",
+      "descricao": "Sete degraus cinza-azulados em escada, o 5 amarelo e o 7 vermelho com chamas e frasco.",
+      "prompt": "escada de sete degraus numerados com os degraus 5 e 7 coloridos"
+    },
+    {
+      "id": "grade_bonecos",
+      "nome": "Grade de bonecos cinza",
+      "video": "CE 22:30, 25:00",
+      "descricao": "Centenas de silhuetas cinza-azuladas em grade; algumas em dourado para destacar.",
+      "prompt": "grade de centenas de pequenos bonecos cinza com alguns destacados em dourado"
+    }
+  ]
+}

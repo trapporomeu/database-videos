@@ -1,0 +1,75 @@
+{
+  "_sobre": "Fontes e estilo de texto do canal Cartógrafo, identificadas no MP4 de Serra Pelada em 1920x1080. O canal não declara as fontes. A identificação foi feita por comparação visual: renderizei fontes candidatas (Fraunces, Young Serif, Chonburi, Abril Fatface, Playfair, Barlow, Oswald, Roboto Condensed e outras) e conferi letra por letra com os quadros. Grau de confiança indicado em cada item.",
+  "metodo": "Recortes de texto em 1080p comparados com renderizações das candidatas no mesmo tamanho: formato de G, R, S, A, C, Q, terminais, contraste de traço e largura das letras.",
+  "fontes": [
+    {
+      "id": "serifa_display",
+      "uso": "Cartões de capítulo (numeral romano e título), texto principal das placas de citação, números das placas de dado (ex.: '50%', '5 mil'), títulos de placas de lei.",
+      "fonte": "Fraunces",
+      "peso": "Bold (700) para título e citação; numerais 'II', 'IV' em peso 600 a 700, na cor dourada.",
+      "confianca": "média-alta. G com esporão, R de perna reta, S de terminais cortados em diagonal, C de bico vertical e serifas em cunha batem com Fraunces Bold. Alternativa próxima, se Fraunces não servir: Young Serif.",
+      "onde_baixar": "https://fonts.google.com/specimen/Fraunces (variável, eixo de peso 100 a 900)",
+      "css": "font-family: 'Fraunces', serif; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;"
+    },
+    {
+      "id": "sans_titulo_e_rodape",
+      "uso": "Chamadas de palavra-chave (ex.: 'POR QUE UM MAJOR MANDAVA NUM...'), rodapé de identificação (nome em linha grande).",
+      "fonte": "Barlow (títulos) e Barlow Semi Condensed ou Barlow Condensed (nomes longos nos rodapés)",
+      "peso": "Bold (700) a ExtraBold (800)",
+      "confianca": "média-alta. Formato do Q, do R, do J e do 1 batem com a família Barlow; o nome longo do rodapé é mais estreito que o Barlow normal, então é Semi Condensed ou Condensed.",
+      "onde_baixar": "https://fonts.google.com/specimen/Barlow",
+      "css": "font-family: 'Barlow', 'Barlow Semi Condensed', sans-serif; font-weight: 800; text-transform: uppercase;"
+    },
+    {
+      "id": "sans_legenda_pequena",
+      "uso": "Linha pequena de atribuição acima da citação ('OSVALDO À REVISTA TIME, 1980'), legendas de placas de dado ('A PARTE DO DONO DA CATA', 'CASOS DE MALÁRIA NUM SÓ ANO (1987)'), descrição do rodapé ('O MAJOR CURIÓ, AGENTE DO SNI'), letreiros dentro do cenário.",
+      "fonte": "Barlow Semi Condensed",
+      "peso": "SemiBold (600)",
+      "estilo": "Caixa-alta com espaçamento entre letras de cerca de 0,08 a 0,12 em.",
+      "confianca": "média.",
+      "css": "font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;"
+    },
+    {
+      "id": "letreiros_no_cenario",
+      "uso": "Placas dentro da ilustração: 'SUPERMERCADO COBAL', quadro 'PREÇOS', 'GARIMPO DE SERRA PELADA', 'RECEITA FEDERAL', 'COMPRO OURO', 'BAR'.",
+      "fonte": "Barlow Semi Condensed Bold",
+      "observado": "Letras escuras em placa bege ou branca (ex.: texto #2A2420 sobre #EFE6D4); quadro-negro verde-escuro com letras brancas e traços para os preços (Cr$ ———)."
+    },
+    {
+      "id": "legenda_do_player",
+      "uso": "Legenda de fala que aparece em alguns quadros.",
+      "fonte": "Fonte padrão do player do YouTube (Roboto), branca sobre fundo escuro translúcido.",
+      "observado": "Não é parte da arte do vídeo."
+    }
+  ],
+  "estilos_de_texto": {
+    "titulo_palavra_chave": {
+      "cor_texto": "#FCF4E7 (branco quente)",
+      "cor_palavra_destaque": "#E8B347 (dourado)",
+      "contorno": "Traço escuro marrom #2E2418, grosso e arredondado (cerca de 0,10 em), mais sombra suave embaixo.",
+      "posicao": "Canto superior esquerdo ou sobre o terço superior do quadro, em 1 a 2 linhas.",
+      "extra": "Sublinhado dourado fino sob a palavra de destaque em algumas chamadas (ex.: 'MERCÚRIO NO FUNDO', 24:50)."
+    },
+    "rodape_identificacao": {
+      "estrutura": "Barra vertical dourada à esquerda, nome em linha grande (Barlow Condensed/Semi Condensed Bold, branco #FCF4E7, contorno escuro grosso), descrição em linha menor (Barlow Semi Condensed SemiBold, caixa-alta, espaçamento largo, mesmo contorno).",
+      "posicao": "Canto inferior esquerdo, margem de cerca de 5% da largura."
+    },
+    "cartao_capitulo": {
+      "numeral": "Fraunces, dourado #E5A83F, caixa-alta romana, altura de cerca de 60 px em 1080p.",
+      "linha": "Filete horizontal fino dourado #D99C44, ocupando cerca de 38% da largura da tela, a 28 px do numeral.",
+      "titulo": "Fraunces Bold, caixa-alta, branco quente #FEE9DA, cerca de 52 px, espaçamento 0,04 em, centralizado.",
+      "fundo": "Primeira cena do capítulo escurecida (camada preta de cerca de 62% de opacidade com leve tom marrom)."
+    },
+    "placa_pergaminho": {
+      "fundo": "#EDE1C3 a #EBDEBE, canto reto (arredondamento de 2 a 3 px), borda interna mais clara de 1 a 2 px, sombra suave projetada para baixo.",
+      "texto_principal": "Fraunces Bold, cor #292321.",
+      "texto_secundario": "Barlow Semi Condensed SemiBold, cor marrom #5A4A3A, caixa-alta, espaçamento largo.",
+      "alinhamento": "Centralizado."
+    }
+  },
+  "dicas_de_uso": [
+    "Para reproduzir fielmente, baixe Fraunces e Barlow do Google Fonts (ambas licença livre, uso comercial permitido).",
+    "Se a ferramenta de vídeo não aceitar fontes variáveis, use as instâncias estáticas Fraunces Bold e Barlow ExtraBold.",
+    "Evite itálico nos títulos: o canal usa só romano em caixa-alta."
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "_sobre": "Cenários, luz e composição observados em Serra Pelada (SP), Fordlândia (FO) e Césio-137 (CE).",
+  "regras_de_composicao": {
+    "escala": "Personagens pequenos (de 1/6 a 1/12 da altura do quadro) em plano geral; o cenário domina e conta a história. Close só em mão, folha de papel, objeto ou rosto de personagem-chave.",
+    "profundidade": "Três planos: primeiro plano com objetos ou personagens cortados nas bordas, plano médio com a ação, fundo com linha de árvores arredondadas ou colinas em azul-acinzentado desbotado (perspectiva atmosférica).",
+    "textura": "Quase nenhuma. Gradientes suaves de céu e luz, grão sutil só em quadros noturnos. Árvores são massas redondas com 2 tons de verde. Nuvens são capsulas de 2 a 3 lóbulos, bege-claro ou branco.",
+    "luz": "Cada capítulo tem hora do dia e cor de céu próprias. Dia limpo (céu azul-claro) para apresentação; amarelo-laranja de fim de tarde para drama histórico; roxo-rosado para encerramento; azul-escuro noturno para clima de tensão."
+  },
+  "cenarios": [
+    {
+      "id": "campo_rio_serpenteante",
+      "nome": "Paisagem verde com rio serpenteando",
+      "video": "SP 0:45",
+      "descricao": "Colinas azul-acinzentadas ao fundo, campo verde claro com bosques de copa redonda, rio azul que faz curvas largas em S, sol pálido amarelo no canto.",
+      "ceu": "azul-claro #BFD8EA com nuvens leves",
+      "prompt": "paisagem aberta com colinas azuladas, campo verde, rio azul serpenteando em curvas e árvores redondas espalhadas, sol pálido, estilo vetorial chapado"
+    },
+    {
+      "id": "fazenda_entardecer",
+      "nome": "Fazenda ao entardecer",
+      "video": "SP 1:05, 1:45, 2:05",
+      "descricao": "Casa branca com telhado vermelho, varanda de madeira, galinhas, cerca de tábuas; terreiro de terra bege; árvore redonda verde.",
+      "ceu": "do cinza-azulado ao pêssego (entardecer) ou azul claro (dia)",
+      "prompt": "casa de fazenda de telhado vermelho no entardecer, galinhas no terreiro, cerca de madeira, árvore redonda"
+    },
+    {
+      "id": "margem_rio_floresta",
+      "nome": "Margem de rio na floresta",
+      "video": "SP 1:25",
+      "descricao": "Troncos verde-pálidos e esbranquiçados em névoa, cipós finos, rio raso azul, areia marrom, pedras cinzas; personagem de chapéu caminhando.",
+      "ceu": "névoa verde-clara",
+      "prompt": "margem de rio raso em floresta nebulosa, troncos pálidos, cipós, areia marrom, homem de chapéu andando"
+    },
+    {
+      "id": "vila_garimpo",
+      "nome": "Rua da vila do garimpo",
+      "video": "SP 2:25, 22:25 (Curionópolis)",
+      "descricao": "Casas baixas de madeira e alvenaria pintadas de azul, amarelo, verde e vermelho; letreiros: 'BAR', 'COMPRO OURO', 'Bar do Bela'; postes de energia; pessoas pequenas e uma moça de bicicleta.",
+      "ceu": "pêssego e laranja",
+      "prompt": "rua de vila com casas coloridas de madeira, letreiros simples, postes de energia, pessoas pequenas, uma mulher de bicicleta"
+    },
+    {
+      "id": "acampamento_garimpo",
+      "nome": "Acampamento de barracas",
+      "video": "SP 3:05, 3:25, 4:45",
+      "descricao": "Terra vermelha-alaranjada plana, barracos de lona e madeira, varais, panela no fogo, filas. Horizonte baixo com linha de mata verde.",
+      "ceu": "azul-claro com nuvens",
+      "prompt": "acampamento em terra vermelha com barracas de lona, varal, panela no fogo, horizonte baixo de mata verde"
+    },
+    {
+      "id": "cava_anfiteatro",
+      "nome": "A cava como anfiteatro de terraços",
+      "video": "SP 0:05, 3:45, 5:05, 7:25, 19:30",
+      "descricao": "Poço enorme visto de cima: círculos concêntricos de degraus de terra vermelha, milhares de pontinhos coloridos (pessoas) em cada degrau, fundo de terra marrom-escuro no centro.",
+      "ceu": "azul-claro ou pêssego; linha de árvores baixa no horizonte",
+      "prompt": "enorme cava circular de terra vermelha em terraços concêntricos formando um anfiteatro, milhares de pessoas minúsculas nos degraus"
+    },
+    {
+      "id": "corte_cava",
+      "nome": "Corte lateral da cava (degraus e escadas)",
+      "video": "SP 8:05 a 10:25, 16:00, 16:35",
+      "descricao": "Parede de degraus de terra vermelha vista de lado, escadas de madeira inclinadas, homens trabalhando em cada patamar, bolsões marrom-escuros com buraco.",
+      "ceu": "faixa fina de céu e mata no topo",
+      "prompt": "corte lateral de uma grande cava com patamares de terra vermelha, escadas de madeira e mineiros trabalhando em cada patamar"
+    },
+    {
+      "id": "lago_cava",
+      "nome": "Cava inundada (lago)",
+      "video": "SP 26:00, 23:35, 24:10",
+      "descricao": "Água verde-azulada parada no fundo da cava, bordas de terra vermelha em degraus; pássaros pequenos no ar; no corte, pepita de ouro no fundo sob a água.",
+      "ceu": "lilás e rosa",
+      "prompt": "lago verde-azulado dentro de uma cava de terra vermelha em degraus, pássaros pequenos no céu"
+    },
+    {
+      "id": "sala_aula_diretoria",
+      "nome": "Escritório de madeira com janela",
+      "video": "SP 5:45, 17:10, 18:55; FO 11:30, 13:40, 22:20",
+      "descricao": "Parede de madeira clara bege, rodapé marrom-escuro, janela com persiana, quadro na parede, arquivo de aço, estante de livros com lombadas coloridas, relógio de parede.",
+      "ceu": "visto pela janela: azul-claro ou chuva",
+      "prompt": "escritório com parede de madeira bege, rodapé escuro, janela com persiana, estante de livros e relógio de parede"
+    },
+    {
+      "id": "porto_colonial",
+      "nome": "Porto colonial com navios de velas",
+      "video": "SP 13:40",
+      "descricao": "Cidade amontoada em colina, casas brancas com telhados avermelhados, prédio com cúpula azul, caravelas, barcos pequenos, cais de pedra com fardos.",
+      "ceu": "azul-claro com sol alto",
+      "prompt": "porto colonial com cidade branca em colina, navios de velas, cais de pedra, prédio com cúpula azul"
+    },
+    {
+      "id": "pomar_colonial",
+      "nome": "Fila de trabalhadores em plantação",
+      "video": "SP 12:30",
+      "descricao": "Fileiras de árvores redondas verdes, prédio colonial amarelo no canto, trabalhadores de longe em linha reta.",
+      "ceu": "claro com sol",
+      "prompt": "fileiras de árvores redondas e trabalhadores minúsculos em linha, prédio colonial amarelo ao fundo"
+    },
+    {
+      "id": "museu_sala_escura",
+      "nome": "Sala de museu azul-escura",
+      "video": "SP 15:25",
+      "descricao": "Parede azul-marinho com janelas quadradas, foco de luz branco cônico descendo do teto sobre pedestal.",
+      "ceu": "—",
+      "prompt": "sala de museu azul-escura, cone de luz do teto, pedestal branco com vitrine"
+    },
+    {
+      "id": "tribunal",
+      "nome": "Tribunal",
+      "video": "SP 24:45, CE 4:30",
+      "descricao": "Parede de madeira marrom, bancada elevada, brasão redondo dourado, bandeira, bancos baixos para a plateia, piso cinza.",
+      "ceu": "—",
+      "prompt": "sala de tribunal com paredes de madeira, bancada elevada do juiz, brasão e bandeira, bancos"
+    },
+    {
+      "id": "mirante_estrada",
+      "nome": "Mirante turístico na estrada",
+      "video": "SP 25:05",
+      "descricao": "Cabine de madeira com telhado laranja, mirante em palafita, estrada asfaltada que dobra, turistas minúsculos, cava inundada ao fundo.",
+      "ceu": "azul-claro",
+      "prompt": "mirante de madeira em palafita ao lado de uma estrada, cabine de telhado laranja, turistas minúsculos, lago ao fundo"
+    },
+    {
+      "id": "fazenda_porteira",
+      "nome": "Porteira e pasto",
+      "video": "SP 25:45",
+      "descricao": "Pasto verde, cerca de tábuas, porteira de madeira, pessoas andando em pequenos grupos.",
+      "ceu": "azul com nuvens",
+      "prompt": "pasto verde com cerca de madeira e porteira, pessoas pequenas caminhando"
+    },
+    {
+      "id": "por_do_sol_lago",
+      "nome": "Pôr do sol sobre o lago (encerramento)",
+      "video": "SP 26:23, 26:31; FO 27:30, 28:32",
+      "descricao": "Sol baixo amarelo-claro, céu lilás, água lisa com reflexo vertical do sol, linha de árvores escuras no horizonte, pássaros em V; barco pequeno ou canoa com remador.",
+      "ceu": "lilás #B89FC1 a rosa #E3A8A0",
+      "prompt": "pôr do sol sobre um lago liso, sol baixo, reflexo vertical na água, linha de árvores escuras, pássaros distantes, canoa pequena"
+    },
+    {
+      "id": "rio_tapajos",
+      "nome": "Rio Tapajós com barranco",
+      "video": "FO 5:00",
+      "descricao": "Rio largo cinza-azulado, barranco vermelho-laranja à esquerda com cabana de palha, vegetação tropical com palmeiras, céu cinza.",
+      "ceu": "cinza-azulado nublado",
+      "prompt": "rio largo cinza-azulado com barranco vermelho, cabana de palha, palmeiras e barco de passageiros"
+    },
+    {
+      "id": "plantacao_seringueira",
+      "nome": "Clareira com seringueiras",
+      "video": "FO 7:10",
+      "descricao": "Floresta densa verde-escura de um lado, solo vermelho recém-capinado do outro, mudas pequenas em fileiras, fumaça de queimada.",
+      "ceu": "cinza-claro com fumaça",
+      "prompt": "clareira com mudas de seringueira em fileiras no solo vermelho, mata densa verde-escura e fumaça de queimada"
+    },
+    {
+      "id": "segunda_cidade",
+      "nome": "Vila planejada (A Segunda Cidade)",
+      "video": "FO 20:10",
+      "descricao": "Fileiras regulares de casas brancas e alpendres ao fundo com mata baixa, céu entardecendo.",
+      "ceu": "marrom-escuro (tela escurecida pelo cartão de capítulo)",
+      "prompt": "bairro planejado com fileiras de casas brancas idênticas, mata ao fundo, entardecer"
+    },
+    {
+      "id": "noite_ponte",
+      "nome": "Passarela à noite",
+      "video": "SP 21:50",
+      "descricao": "Silhuetas escuras de pessoas apoiadas num parapeito, céu azul-marinho com nuvens pálidas; personagem em primeiro plano, de costas, camisa clara.",
+      "ceu": "azul-marinho #1E2A4A",
+      "prompt": "pessoas em silhueta apoiadas em um parapeito à noite, céu azul-marinho, personagem de costas em primeiro plano"
+    },
+    {
+      "id": "clinica_abandonada",
+      "nome": "Prédio abandonado na avenida",
+      "video": "CE 0:30",
+      "descricao": "Fachada bege desbotada e rebocada, janelas tapadas, calçada cinza, prédios altos ao fundo, avenida com faixa.",
+      "ceu": "azul-claro",
+      "prompt": "prédio bege abandonado com fachada descascada e janelas tapadas numa avenida, edifícios altos ao fundo"
+    },
+    {
+      "id": "ferro_velho_cenario",
+      "nome": "Ferro-velho",
+      "video": "CE 10:30",
+      "descricao": "Muro cinza ao fundo, pilhas de sucata laranja e cinza, mourões e arame, chão de terra.",
+      "ceu": "azul-claro",
+      "prompt": "ferro-velho cercado de arame com pilhas de sucata e muro cinza ao fundo"
+    },
+    {
+      "id": "cozinha",
+      "nome": "Cozinha dos anos 80",
+      "video": "CE 8:30",
+      "descricao": "Azulejos brancos, armário bege, piso de tijolo, panela vermelha no banco.",
+      "ceu": "—",
+      "prompt": "cozinha com azulejos brancos, armário bege e piso de tijolo, personagem de costas"
+    },
+    {
+      "id": "rua_hazmat",
+      "nome": "Rua com equipes de proteção",
+      "video": "CE 14:30",
+      "descricao": "Muro bege liso, calçada cinza, agente de macacão branco em primeiro plano.",
+      "ceu": "bege",
+      "prompt": "rua com muro bege liso, agente de macacão branco de proteção e morador de camisa laranja"
+    },
+    {
+      "id": "rio_com_mata_vapor",
+      "nome": "Rio largo com mata e vapor",
+      "video": "GP 1:30, 13:00, 32:30",
+      "descricao": "Mata verde de copa redonda ao fundo, rio verde-acinzentado liso, palmeiras, vapor de roda; luz muda de azul claro a laranja ao entardecer.",
+      "prompt": "Mata verde de copa redonda ao fundo, rio verde-acinzentado liso, palmeiras, vapor de roda; luz muda de azul claro a laranja ao entardecer."
+    },
+    {
+      "id": "campo_batalha",
+      "nome": "Campo de batalha com fumaça",
+      "video": "GP 0:00, 17:30",
+      "descricao": "Campo verde-oliva, palmeiras finas, bandeiras, fumaça cinza em círculos sobrepostos, soldados em linhas.",
+      "prompt": "Campo verde-oliva, palmeiras finas, bandeiras, fumaça cinza em círculos sobrepostos, soldados em linhas."
+    },
+    {
+      "id": "acampamento_militar",
+      "nome": "Acampamento militar",
+      "video": "GP 15:30, 20:00",
+      "descricao": "Fileiras de tendas brancas, capim alto, pântano ao fundo, céu cinza ou de sol pálido.",
+      "prompt": "Fileiras de tendas brancas, capim alto, pântano ao fundo, céu cinza ou de sol pálido."
+    },
+    {
+      "id": "forte_paliçada",
+      "nome": "Forte de paliçada",
+      "video": "GP 8:00",
+      "descricao": "Paliçada de troncos, torre de vigia de madeira, cavalaria à direita.",
+      "prompt": "Paliçada de troncos, torre de vigia de madeira, cavalaria à direita."
+    },
+    {
+      "id": "mapa_regiao",
+      "nome": "Mapa regional azul-marinho",
+      "video": "GP 5:00, 9:30, 15:00; FO 20:30; CE 15:30",
+      "descricao": "Oceano azul-marinho #1F2D4A, países em bege, laranja, verde, lilás e rosa; rios em azul fino; destino destacado em cor mais saturada; seta tracejada vermelha.",
+      "prompt": "Oceano azul-marinho #1F2D4A, países em bege, laranja, verde, lilás e rosa; rios em azul fino; destino destacado em cor mais saturada; seta tracejada vermelha."
+    },
+    {
+      "id": "tribunal_madeira",
+      "nome": "Tribunal de madeira",
+      "video": "CE 23:30; SP 24:45",
+      "descricao": "Parede de madeira, bancada comprida com pilhas de processos, juiz ao centro, bandeira do Brasil, réus de costas.",
+      "prompt": "Parede de madeira, bancada comprida com pilhas de processos, juiz ao centro, bandeira do Brasil, réus de costas."
+    },
+    {
+      "id": "biblioteca_estantes",
+      "nome": "Biblioteca",
+      "video": "GP 11:30, 12:00",
+      "descricao": "Estantes altas de madeira com livros de lombadas coloridas, retratos e documentos.",
+      "prompt": "Estantes altas de madeira com livros de lombadas coloridas, retratos e documentos."
+    },
+    {
+      "id": "sala_de_aula",
+      "nome": "Sala de aula",
+      "video": "GP 11:00",
+      "descricao": "Lousa verde, piso de madeira, carteiras duplas, alunos de cores de pele variadas.",
+      "prompt": "Lousa verde, piso de madeira, carteiras duplas, alunos de cores de pele variadas."
+    },
+    {
+      "id": "salao_de_baile",
+      "nome": "Salão de baile",
+      "video": "GP 4:00",
+      "descricao": "Janelas altas com cortinas vinho, lustres dourados, convidados em trajes de época.",
+      "prompt": "Janelas altas com cortinas vinho, lustres dourados, convidados em trajes de época."
+    },
+    {
+      "id": "cozinha_anos_80",
+      "nome": "Cozinha dos anos 80",
+      "video": "CE 9:00, 9:30",
+      "descricao": "Azulejos brancos com faixa decorada, mesa de tampo vermelho com cadeiras, filtro de barro, relógio de parede.",
+      "prompt": "Azulejos brancos com faixa decorada, mesa de tampo vermelho com cadeiras, filtro de barro, relógio de parede."
+    },
+    {
+      "id": "rua_ruinas_goiania",
+      "nome": "Rua de prédio em ruínas (Goiânia 1987)",
+      "video": "CE 3:30, 5:00, 6:00",
+      "descricao": "Prédio sem teto com paredes quebradas, lixo no chão, carros anos 80, prédios altos ao fundo.",
+      "prompt": "Prédio sem teto com paredes quebradas, lixo no chão, carros anos 80, prédios altos ao fundo."
+    },
+    {
+      "id": "plantacao_seringueiras",
+      "nome": "Plantação de seringueiras",
+      "video": "FO 19:00, 19:30, 22:00",
+      "descricao": "Fileiras de troncos claros em perspectiva, terra vermelha, copas verdes redondas; abrigo de palha.",
+      "prompt": "Fileiras de troncos claros em perspectiva, terra vermelha, copas verdes redondas; abrigo de palha."
+    },
+    {
+      "id": "vila_americana",
+      "nome": "Vila americana na selva",
+      "video": "FO 0:00, 8:00",
+      "descricao": "Casas brancas de telhado vermelho com cerca branca, caixa-d'água, trilha em zigue-zague, mata ao fundo.",
+      "prompt": "Casas brancas de telhado vermelho com cerca branca, caixa-d'água, trilha em zigue-zague, mata ao fundo."
+    },
+    {
+      "id": "pier_de_madeira",
+      "nome": "Píer de madeira sobre rio",
+      "video": "FO 9:00, 16:00",
+      "descricao": "Estrutura de madeira sobre estacas, rio azul, vapor enfeitado de bandeirolas, canoas.",
+      "prompt": "Estrutura de madeira sobre estacas, rio azul, vapor enfeitado de bandeirolas, canoas."
+    }
+  ]
+}

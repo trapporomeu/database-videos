@@ -1,0 +1,74 @@
+{
+  "_sobre": "Estrutura narrativa, capítulos, transições e câmera. IMPORTANTE: foram analisados quadros estáticos (um a cada 20 a 130 s). O movimento exato entre quadros é INFERIDO; o que está marcado como 'observado' aparece nos quadros. | Corrigido após ver o MP4 em 1080p: ver fontes-e-tipografia.json e transicoes-capitulos.json.",
+  "estrutura_do_video": {
+    "duracao": "26 a 33 minutos",
+    "abertura": "Gancho nos primeiros 40 s com uma imagem forte (ex.: a cava lotada, 'Por que um major mandava num...?') e pergunta com palavra-chave amarela. Depois, contexto geográfico (mapa/paisagem) e data (rodapé local/ano).",
+    "capitulos": "Cartões numerados em romano (I a ~VI/VII) com título curto. Observado: II A CORRIDA (SP 2:45), IV SEIS METROS QUADRADOS (SP 7:45), VI A SEGUNDA CIDADE (FO 20:10).",
+    "fechamento": "Pôr do sol sobre o lugar transformado (lago, rio), narração final, depois mapa com pergunta de comentário (SP 26:13).",
+    "ritmo": "A cada 20 a 60 s muda o plano ou o dado. Quadros longos e quase parados (ex.: SP 8:05 a 10:25, 2 min 20 s de corte de cava) mudam só detalhes: um personagem sobe a escada, uma placa aparece."
+  },
+  "transicoes": [
+    {
+      "id": "corte_seco",
+      "nome": "Corte seco",
+      "uso": "Entre cenas do mesmo capítulo.",
+      "observado": "Todos os quadros mostram corte direto entre cenários distintos, sem efeito."
+    },
+    {
+      "id": "cartao_capitulo",
+      "nome": "Cartão de capítulo",
+      "uso": "Entre capítulos.",
+      "observado": "Fade para preto (~0,6 s); depois a PRIMEIRA cena do novo capítulo aparece já escurecida (~62%, tom marrom) com o cartão por cima: numeral romano dourado, filete dourado horizontal (~38% da largura) e título em serifa (Fraunces Bold) maiúscula branca. Cartão parado ~3 s, novo fade para preto, e a cena abre clara em ~0,5 s. Total ~4,5 s. Detalhes completos em transicoes-capitulos.json.",
+      "inferido": "A cena por trás continua animada. Não é a cena anterior escurecida."
+    },
+    {
+      "id": "zoom_para_detalhe",
+      "nome": "Aproximação lenta no plano",
+      "uso": "Cenas de apresentação de personagem ou objeto.",
+      "inferido": "Câmera avança devagar (zoom de ~5 a 10%) enquanto a narração corre."
+    },
+    {
+      "id": "panoramica_lateral",
+      "nome": "Panorâmica lateral",
+      "uso": "Cenários largos (rua, fila, plantação).",
+      "inferido": "Câmera desliza horizontalmente ao longo do cenário; personagens caminham no mesmo sentido ou em sentido oposto."
+    },
+    {
+      "id": "troca_de_escala",
+      "nome": "Troca de escala (de multidão para personagem)",
+      "uso": "Contraste de tamanho.",
+      "observado": "SP 0:05 mostra multidão de costas em primeiro plano; SP 5:05 mostra o major em primeiro plano contra a cava gigantesca."
+    },
+    {
+      "id": "corte_secao",
+      "nome": "Corte em seção (cross-section)",
+      "uso": "Mostrar o que acontece debaixo da terra.",
+      "observado": "SP 11:55 e 23:35: solo cortado, poço e túneis visíveis."
+    },
+    {
+      "id": "close_de_mao",
+      "nome": "Close de mãos/objeto",
+      "uso": "Momentos dramáticos.",
+      "observado": "SP 20:40 laudo e lupa, CE 6:30 mãos segurando cilindro, FO 15:50 mãos segurando a carta."
+    }
+  ],
+  "camera": {
+    "enquadramentos": [
+      "plano geral (personagens 1/10 da altura)",
+      "plano médio cortado na cintura (Curió em SP 5:05)",
+      "close de objeto/mão",
+      "corte em seção",
+      "plano aberto com céu ocupando 40% do quadro"
+    ],
+    "regras": [
+      "Câmera sempre frontal ou de perfil. Sem câmera inclinada, sem ângulo dramático.",
+      "Pontos de interesse ficam no terço direito ou esquerdo; o texto ocupa o espaço oposto.",
+      "Sem desfoque de profundidade, exceto em fundo de close (FO 18:00 com círculos de luz)."
+    ]
+  },
+  "formato_tecnico": {
+    "resolucao_sugerida": "1920x1080",
+    "fps": 30,
+    "observacao": "O player entrega 854x480 nesta sessão; o canal publica em HD."
+  }
+}

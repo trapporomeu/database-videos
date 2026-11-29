@@ -1,0 +1,57 @@
+{
+  "_sobre": "Estatísticas medidas nos MP4 1080p/30fps. Cortes por detecção automática de mudança de cena (limiar 0.3, cortes a menos de 0,5 s fundidos). Fades e panorâmicas lentas não contam como corte, então 'plano' aqui = trecho contínuo, que pode conter movimento de câmera. Valores são aproximados.",
+  "ritmo_de_cortes": {
+    "Serra Pelada": {
+      "cortes": 127,
+      "cortes_por_minuto": 4.78,
+      "plano_medio_s": 12.5,
+      "plano_mediano_s": 8.4,
+      "plano_min_s": 0.9,
+      "plano_max_s": 100.7,
+      "pct_planos_ate_5s": 32,
+      "pct_planos_5_a_12s": 34,
+      "pct_planos_acima_12s": 34
+    },
+    "Guerra do Paraguai": {
+      "cortes": 80,
+      "cortes_por_minuto": 2.39,
+      "plano_medio_s": 24.8,
+      "plano_mediano_s": 12.8,
+      "plano_min_s": 1.5,
+      "plano_max_s": 118.9,
+      "pct_planos_ate_5s": 15,
+      "pct_planos_5_a_12s": 33,
+      "pct_planos_acima_12s": 52
+    },
+    "Fordlândia": {
+      "cortes": 223,
+      "cortes_por_minuto": 7.78,
+      "plano_medio_s": 7.7,
+      "plano_mediano_s": 5.0,
+      "plano_min_s": 0.8,
+      "plano_max_s": 58.5,
+      "pct_planos_ate_5s": 50,
+      "pct_planos_5_a_12s": 30,
+      "pct_planos_acima_12s": 19
+    },
+    "Césio-137": {
+      "cortes": 144,
+      "cortes_por_minuto": 5.16,
+      "plano_medio_s": 11.5,
+      "plano_mediano_s": 6.8,
+      "plano_min_s": 0.8,
+      "plano_max_s": 87.8,
+      "pct_planos_ate_5s": 34,
+      "pct_planos_5_a_12s": 43,
+      "pct_planos_acima_12s": 22
+    }
+  },
+  "leitura": "Fordlândia é o mais picotado (~7,8 cortes/min, metade dos planos até 5 s); Guerra do Paraguai o mais contemplativo (~2,4/min, planos longos de mapa e panorâmica). Ritmo-alvo para replicar: um corte a cada 5–12 s, com mediana ~7 s, alternando com planos longos de 20–100 s de câmera lenta (zoom/pan) em mapas e paisagens.",
+  "audio": {
+    "loudness_integrada_LUFS": "-14,1 a -14,2 nos quatro vídeos (padrão de streaming; alvo YouTube)",
+    "true_peak_dBFS": "-1,4 a -1,9",
+    "faixa_dinamica_LRA_LU": "3,2 a 3,4 (mix bem comprimido: voz e trilha quase constantes)",
+    "silencios": "Quase nenhum (2 a 8 por vídeo acima de 0,4 s em -45 dB). O mais claro é a vinheta da marca aos ~1:00 (SP 59,1–62,4 s; FO 72,5–75,6 s; CE 76,6–79,5 s): ~1 s de silêncio antes e depois dela. Outros: GP 0:00–0:00,6; ~12:41–12:42; trocas pontuais.",
+    "nota": "Sem transcrição automática disponível, a trilha foi analisada só em volume e silêncio; música e narração não foram separadas."
+  }
+}
