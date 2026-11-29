@@ -126,6 +126,10 @@ function pessoa(o){
   else if(braco==='ombro')s+=dois(150,-150,null);
   else if(braco==='aperto')s+=dois(20,60,'aperto');
   else if(braco==='gesto')s+=dois(10,70,'gesto');
+  else if(braco==='arremessar')s+=um(-30,'arremessar');
+  else if(braco==='discursar')s+=um(120,'discursar');
+  else if(braco==='mirar')s+=dois(70,20,null,`${R(-1*u,-12*u,2*u,48*u,'#2E2620')}${R(-1.7*u,-14*u,3.4*u,15*u,'#5A3F2A')}`);
+  else if(braco==='cartaz'){s+=um(165,null);const hx=9.5,hy=-104;s+=R((hx-.8)*u,(hy-30)*u,1.6*u,34*u,'#7A5A3C')+`<g transform="translate(${f(hx)} ${f(hy-38)}) scale(${dd} 1)">${R(-17*u,-10*u,34*u,20*u,'#F0E8D6')}<text x="0" y="${f(2.2)}" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="${f(6.4)}" fill="#8C2F2F">${o.texto||'ABAIXO A VACINA'}</text></g>`}
   else if(braco==='pa')s+=um(18,'cavar',`<g transform="translate(0 ${f(31)}) rotate(22)">${R(-.9*u,-24*u,1.8*u,40*u,'#7A5A3C')}<path d="M${f(-4.5)},${f(16)} h${f(9)} v${f(8)} q${f(-4.5)},${f(4)} ${f(-9)},0Z" fill="#6E6E6E"/></g>`);
   else if(braco==='cruzado')s+=dois(-6,-104,null);
   else if(braco==='segurar')s+=dois(4,88,null);

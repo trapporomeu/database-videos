@@ -34,3 +34,14 @@ Catálogo para recriar o estilo visual dos vídeos ilustrados em 2D. Cada item t
 
 ## especificacoes-medidas.json (novo)
 Medidas numéricas (% do quadro 1920x1080) de proporção de figura, linha de horizonte, faixa de chão, sombras, cores por elemento e legendas. Use junto com paleta-e-luz.json ao montar o estilo.js do site SVG: quanto mais o SVG seguir esses números, mais próximo do estilo (não é cópia pixel a pixel).
+
+## biblioteca-svg.json (novo)
+Catálogo de todas as peças SVG (133), poses de braço, opções de pessoa e animações do motor (pasta `motor-svg/` no repositório).
+O catálogo visual animado está em `motor-svg/catalogo.html`.
+
+## movimentos-medidos.json
+Medidas de andar, correr e câmera tiradas dos vídeos de referência (ver arquivo).
+
+## Fluxo completo (tema → vídeo)
+`motor-svg/PROMPT-NARRACAO.md` → `blocos-<tema>.json` → `python montar.py` → `python render.py --audio narracao.wav`.
+Exemplo pronto: `motor-svg/blocos-revolta.json` (A Revolta da Vacina, ~10 min).

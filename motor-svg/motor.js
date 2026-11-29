@@ -60,6 +60,12 @@ function animar(t){
         el.setAttribute('opacity',(k<.2?k/.2*.55:.55*(1-(k-.2)/.8)).toFixed(3));break}
       case 'chuva':tr=`translate(${(-8*((t*3)%1)).toFixed(1)} ${(60*((t*3)%1)).toFixed(1)})`;break;
       case 'tracejado':el.setAttribute('stroke-dashoffset',(-t*40).toFixed(1));continue;
+      case 'arco':{const d=el.dataset,per=+d.per,k=((t/per+ph)%1+1)%1,x=+d.x0+(+d.x1-+d.x0)*k,y=+d.y0+(+d.y1-+d.y0)*k-(+d.alt)*4*k*(1-k);
+        el.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(k*540).toFixed(0)})`);el.setAttribute('opacity',k>.97?0:1);continue}
+      case 'clarao':{const per=+el.dataset.per||1.3,k=((t/per+ph)%1+1)%1;el.setAttribute('opacity',k<.08?1:0);continue}
+      case 'lanceta':{const k=(1-Math.cos(t*TAU/2.4+ph))/2;tr=`translate(${(-30*k).toFixed(1)} ${(40*k).toFixed(1)})`;break}
+      case 'arremessar':{const k=((t/1.6+ph/TAU)%1+1)%1,a=k<.6?-30-120*(k/.6):-150+150*((k-.6)/.4);tr=`rotate(${a.toFixed(1)})`;break}
+      case 'discursar':{const k=S(t*TAU/2.2+ph)*.6+S(t*TAU/1.1+ph)*.4;tr=`rotate(${(-120+25*k).toFixed(1)})`;break}
       case 'piscar':el.setAttribute('opacity',(.82+.18*S(t*TAU/3+ph)).toFixed(3));continue;
     }
     el.setAttribute('transform',tr);

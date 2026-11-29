@@ -1,0 +1,61 @@
+b001: Em novembro de mil novecentos e quatro, o centro do Rio de Janeiro passou noites inteiras no escuro.
+b002: Os lampiões das ruas tinham sido quebrados, um por um. Bondes estavam tombados no meio das avenidas, alguns ainda em chamas. Os trilhos tinham sido arrancados do chão.
+b003: Nas esquinas, homens e mulheres empilhavam paralelepípedos, carroças e sacos de areia para fechar as ruas.
+b004: Do outro lado, a polícia, a cavalaria e o Exército.
+b005: O motivo, pelo menos o motivo que estava escrito nos jornais, era uma vacina.
+b006: Mas para entender por que a capital do Brasil virou um campo de batalha por causa de uma agulha, a gente precisa voltar alguns anos.
+b007: No começo do século vinte, o Rio de Janeiro era a capital da República e a maior cidade do país.
+b008: Era também uma das cidades mais insalubres do mundo.
+b009: O centro era um emaranhado de ruas estreitas, sobrados antigos e cortiços, onde famílias inteiras dividiam um único cômodo, sem água encanada e sem esgoto.
+b010: Navios estrangeiros evitavam o porto. Muitos preferiam seguir viagem direto para Buenos Aires.
+b011: O motivo eram as doenças.
+b012: A febre amarela matava todos os verões. A peste bubônica chegava com os ratos dos navios. E a varíola voltava em ondas, deixando cicatrizes em quem sobrevivia.
+b013: Em mil novecentos e dois, um novo presidente tomou posse com uma promessa: sanear e modernizar a capital. O nome dele era Rodrigues Alves.
+b014: Para a reforma da cidade, Rodrigues Alves escolheu o engenheiro Pereira Passos como prefeito.
+b015: Passos tinha um plano inspirado em Paris: abrir avenidas largas, alargar ruas e derrubar tudo o que estivesse no caminho.
+b016: E foi exatamente o que aconteceu.
+b017: Em poucos anos, centenas de prédios vieram abaixo. Os cortiços foram demolidos, e quem morava neles teve que sair.
+b018: A população chamou a reforma de "bota-abaixo".
+b019: Sem ter para onde ir, muitas famílias pobres subiram os morros ao redor do centro, ou foram para os subúrbios, cada vez mais longe do trabalho.
+b020: No lugar das casas antigas surgiu a Avenida Central, com prédios elegantes, calçadas largas e iluminação moderna.
+b021: A cidade ficava mais bonita. Mas, para boa parte do povo, ficava também mais cara e mais hostil.
+b022: Para cuidar da saúde, o presidente chamou um médico jovem, de apenas trinta anos, que tinha estudado no Instituto Pasteur, em Paris.
+b023: Seu nome era Oswaldo Cruz.
+b024: Em março de mil novecentos e três, ele assumiu a Diretoria-Geral de Saúde Pública e declarou guerra às epidemias.
+b025: Contra a febre amarela, criou as brigadas mata-mosquitos: agentes uniformizados que entravam nas casas, inspecionavam quintais, esvaziavam caixas d'água e, quando achavam necessário, interditavam imóveis.
+b026: Contra a peste, começou uma caçada aos ratos. O governo passou a pagar por cada rato entregue.
+b027: E o resultado foi um comércio inesperado: teve gente que começou a criar ratos só para vender ao governo.
+b028: Os jornais adoravam. As caricaturas mostravam Oswaldo Cruz como um general, comandando um exército de vassouras e seringas.
+b029: Mas nas ruas, a desconfiança crescia. Para muita gente, os agentes da saúde eram invasores que entravam sem pedir licença.
+b030: Em mil novecentos e quatro, a varíola explodiu.
+b031: Só naquele ano, cerca de três mil e quinhentas pessoas morreram da doença no Rio de Janeiro.
+b032: A vacina existia havia mais de um século. Mas era aplicada com uma lanceta, que arranhava a pele do braço, e quase ninguém queria tomar.
+b033: Corriam boatos de que ela transmitia outras doenças. Outros diziam que, feita a partir de um vírus de vaca, ela deixaria as pessoas com cara de boi.
+b034: Oswaldo Cruz decidiu que não havia mais tempo para convencer ninguém.
+b035: No dia trinta e um de outubro de mil novecentos e quatro, foi aprovada a lei que tornava a vacinação obrigatória.
+b036: Poucos dias depois, no dia cinco de novembro, a oposição fundou a Liga Contra a Vacina Obrigatória, presidida pelo senador e militar Lauro Sodré.
+b037: E então, no dia nove de novembro, um jornal publicou o rascunho das regras da vacinação.
+b038: Sem o comprovante de vacina, ninguém poderia se matricular na escola, conseguir emprego, viajar, casar ou votar.
+b039: Para muita gente, aquilo foi a gota d'água.
+b040: No dia dez de novembro, estudantes e trabalhadores começaram a se reunir no centro da cidade.
+b041: No dia seguinte, a Liga marcou um comício no Largo de São Francisco. A polícia proibiu. A multidão foi assim mesmo.
+b042: Quando a polícia avançou, o comício virou batalha.
+b043: Nos dias seguintes, a revolta se espalhou pelo centro e pelos bairros operários.
+b044: Os revoltosos viravam bondes, arrancavam trilhos e quebravam os lampiões, tantos que a revolta também ficou conhecida como Quebra-Lampiões.
+b045: No bairro da Saúde, perto do porto, as barricadas foram tão fortes que a região ganhou o apelido de Porto Arthur, uma referência a uma batalha que acontecia do outro lado do mundo, na guerra entre a Rússia e o Japão.
+b046: Ali, um dos líderes era um homem conhecido como Prata Preta.
+b047: E então, na noite do dia quatorze, a revolta tomou um rumo ainda mais perigoso.
+b048: Na Escola Militar da Praia Vermelha, um grupo de oficiais aproveitou o caos para tentar derrubar o presidente.
+b049: Liderados pelo general Silvestre Travassos, centenas de cadetes saíram armados em direção ao Palácio do Catete.
+b050: No caminho, na escuridão da Rua da Passagem, eles deram de cara com as tropas do governo.
+b051: O tiroteio durou pouco. Os cadetes recuaram, o general foi ferido, e a tentativa de golpe terminou antes do amanhecer.
+b052: A vacina, que tinha sido o estopim, agora era quase um detalhe.
+b053: No dia dezesseis de novembro, o governo decretou estado de sítio. No mesmo dia, suspendeu a obrigatoriedade da vacina.
+b054: Mas a repressão continuou.
+b055: A polícia passou dias fazendo batidas nos bairros pobres, prendendo não só revoltosos, mas desempregados, ambulantes e qualquer um considerado suspeito.
+b056: O saldo oficial foi de trinta mortos, cento e dez feridos e novecentos e quarenta e cinco presos na Ilha das Cobras.
+b057: Desses, quatrocentos e sessenta e um foram colocados em navios e mandados para o Acre, a milhares de quilômetros dali, na fronteira da Amazônia.
+b058: Prata Preta estava entre eles.
+b059: Quatro anos depois, em mil novecentos e oito, uma nova epidemia de varíola atingiu o Rio de Janeiro. Desta vez, quase seis mil e quatrocentas pessoas morreram.
+b060: E as filas se formaram sozinhas. Sem lei e sem polícia, a população procurou os postos de vacinação.
+b061: A Revolta da Vacina não foi só sobre uma agulha. Foi sobre uma cidade que mudou rápido demais, e sobre um povo que sentiu que essa mudança estava sendo feita contra ele.

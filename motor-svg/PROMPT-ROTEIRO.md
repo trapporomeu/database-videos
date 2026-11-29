@@ -47,3 +47,9 @@ Responda só com a lista JSON dos planos do capítulo.
 - **Objetos**: cama, rede, cadeira, sofa, escrivaninha, lousa, retrato, estante, tv, radio, geladeira, fogao, vaso, ventilador, jornal(`manchete`), livro, pergaminho(`sup,titulo,sub`), cavalete, balanca, ouro, dinheiro, barril(`radio`), pneus, saco, escada, lupa, telefone, guardaSol, detector, capsula, mesa, quadro, relogio, janela, cartaz, letreiro, corda, trouxa, rato.
 - **Infográficos/mapa**: fundo `mapa` + `terra` (massa de terra por semente ou `pts`), `rota` (tracejado animado), `marcador`; `grade` (bonecos com `destaques`); `degraus`.
 - **Fundos**: cidade, noite, porto, campo, floresta(`rio`), vila (casas de madeira + asfalto), acampamento, cava, interior, tribunal, salaAula, cozinha, mapa, liso.
+
+## Peças novas (v6)
+- **Revolta urbana / saúde / poder**: lampiaoQuebrado, trilhos(`arrancado`), barricada, pedraVoando(`x0,y0,x1,y1,alt,per`), tiro (clarão), balde, gaiola (ratos), pacienteCama(`marcas`), bracoVacina (close com lanceta), palacio, morroPao, ilhaForte, mapaBrasil(`k,rota,marcadores:[{ll:[lon,lat],texto}]`).
+- **Poses novas**: `braco:"arremessar"`, `"discursar"`, `"mirar"` (fuzil), `"cartaz"` (+`texto`).
+- **Revisão 2**: mapaPapel(`rotulo,mao`), nevoaChao, neblina; fundos `mata` (floresta com névoa), `plantacao`, `escritorio` (tábuas + mapa na parede), `hospital`, `baia` (baía com morro).
+- Cartela do canal entra sozinha antes do capítulo I (montar.py).
