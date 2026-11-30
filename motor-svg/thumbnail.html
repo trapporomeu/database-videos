@@ -6,8 +6,7 @@
 <!-- Gera a thumbnail (1280x720) com as mesmas peças do vídeo. Usado por thumbnail.py; também abre no navegador:
      thumbnail.html?s=thumb-revolta&v=0&p=pecas-revolta  (s = arquivo de especificação sem .json, v = variante, p = pecas extras) -->
 <style>
-@font-face{font-family:'Poppins';font-weight:800;src:url(fontes/poppins-latin-800-normal.woff2) format('woff2')}
-@font-face{font-family:'Poppins';font-weight:700;src:url(fontes/poppins-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:200 800;font-stretch:75% 100%;src:url(fontes/bricolage-grotesque-latin-variavel.woff2) format('woff2')}
 *{box-sizing:border-box;margin:0}
 html,body{background:#111;width:1280px;height:720px;overflow:hidden}
 #thumb{position:relative;width:1280px;height:720px;overflow:hidden;background:#000}
@@ -19,11 +18,11 @@ html,body{background:#111;width:1280px;height:720px;overflow:hidden}
 #divisa{position:absolute;inset:0;pointer-events:none}
 /* texto: medido nas 4 thumbnails da referência (1280x720) */
 #titulo{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;text-align:center;
-  font-family:'Poppins',sans-serif;font-weight:800;text-transform:uppercase;line-height:1;pointer-events:none}
+  font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-variation-settings:'opsz' 96,'wdth' 100;text-transform:uppercase;line-height:1;pointer-events:none}
 .ln{white-space:nowrap;color:#FDF8EC;-webkit-text-stroke:var(--tr,30px) #29241E;paint-order:stroke fill;
   text-shadow:0 8px 22px rgba(0,0,0,.45);letter-spacing:.005em}
 .ln.ouro{color:#E8AE4C}
-.rot{position:absolute;bottom:34px;font:800 68px/1 'Poppins',sans-serif;color:#FDF8EC;-webkit-text-stroke:22px #29241E;paint-order:stroke fill;
+.rot{position:absolute;bottom:34px;font:800 68px/1 'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 96,'wdth' 100;color:#FDF8EC;-webkit-text-stroke:22px #29241E;paint-order:stroke fill;
   text-shadow:0 6px 16px rgba(0,0,0,.45);text-transform:uppercase}
 .rot.e{left:40px}.rot.d{right:40px}
 </style>
@@ -76,7 +75,7 @@ const carregar=src=>new Promise((ok,erro)=>{const s=document.createElement('scri
     if(v.cam&&!v.camB)pl.cam=Object.assign({},pl.cam||{},v.cam);
     const M=MOTOR.init({planos:[Object.assign({},pl,{dur})]});M.atual=-1;M.renderAt(dur*(frac??0.5));};
   if(v.grade)document.documentElement.style.setProperty('--grade',v.grade);
-  try{await Promise.all(['800 40px Poppins','700 40px Poppins'].map(f=>document.fonts.load(f)))}catch(e){}
+  try{await Promise.all(['800 40px "Bricolage Grotesque"'].map(f=>document.fonts.load(f)))}catch(e){}
   const $=id=>document.getElementById(id);
   const copia=()=>{const c=$('stage').querySelector('svg').cloneNode(true);c.querySelectorAll('#cam').forEach(e=>e.removeAttribute('id'));return c};
   if(v.layout==='antes_depois'){

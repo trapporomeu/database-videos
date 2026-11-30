@@ -3,6 +3,16 @@
   "metodo": "Recortes de texto em 1080p comparados com renderizações das candidatas no mesmo tamanho: formato de G, R, S, A, C, Q, terminais, contraste de traço e largura das letras.",
   "fontes": [
     {
+      "id": "sans_pesada_titulos",
+      "uso": "Thumbnails (título), chamadas de palavra-chave no canto superior esquerdo e perguntas-gancho da abertura.",
+      "fonte": "Bricolage Grotesque",
+      "peso": "ExtraBold (800), largura 100 %, tamanho óptico 96",
+      "confianca": "alta — escolhida em 30/11/2026: G comparado com 150 fontes gratuitas (sobreposição com o G do vídeo em 1080p) e conferida lado a lado pelo Romeu.",
+      "onde_baixar": "https://fonts.google.com/specimen/Bricolage+Grotesque (OFL; já em motor-svg/fontes/)",
+      "css": "font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-variation-settings:'opsz' 96,'wdth' 100;text-transform:uppercase;",
+      "medidas_1080p": "chamada: maiúsculas ~58 px (font-size 4,4 % da largura); pergunta: maiúsculas ~49 px (3,72 % da largura)"
+    },
+    {
       "id": "serifa_display",
       "uso": "Cartões de capítulo (numeral romano e título), texto principal das placas de citação, números das placas de dado (ex.: '50%', '5 mil'), títulos de placas de lei.",
       "fonte": "Fraunces",
@@ -13,7 +23,7 @@
     },
     {
       "id": "sans_titulo_e_rodape",
-      "uso": "Chamadas de palavra-chave (ex.: 'POR QUE UM MAJOR MANDAVA NUM...'), rodapé de identificação (nome em linha grande).",
+      "uso": "Rodapé de identificação (nome em linha grande) e textos pequenos. As chamadas e perguntas passaram para Bricolage Grotesque (ver sans_pesada_titulos).",
       "fonte": "Barlow (títulos) e Barlow Semi Condensed ou Barlow Condensed (nomes longos nos rodapés)",
       "peso": "Bold (700) a ExtraBold (800)",
       "confianca": "média-alta. Formato do Q, do R, do J e do 1 batem com a família Barlow; o nome longo do rodapé é mais estreito que o Barlow normal, então é Semi Condensed ou Condensed.",

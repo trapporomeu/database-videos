@@ -8,6 +8,7 @@
 @font-face{font-family:'Barlow Condensed';font-weight:500;src:url(fontes/barlow-condensed-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Barlow Condensed';font-weight:600;src:url(fontes/barlow-condensed-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Barlow Condensed';font-weight:800;src:url(fontes/barlow-condensed-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:200 800;font-stretch:75% 100%;src:url(fontes/bricolage-grotesque-latin-variavel.woff2) format('woff2')}
 @font-face{font-family:'Fraunces';font-weight:700;src:url(fontes/fraunces-latin-700-normal.woff2) format('woff2')}
 </style>
 <style>
@@ -40,12 +41,12 @@ header span{font-size:15px;opacity:.65;letter-spacing:.5px;text-transform:upperc
 #papel .s{font:600 1.45cqw/1 'Barlow Condensed',sans-serif;letter-spacing:.18cqw;color:#5E5348;text-transform:uppercase;margin-bottom:.9cqw}
 #papel .s:empty{display:none}
 #chamada{position:absolute;left:3.4cqw;top:3.2cqw;opacity:0;pointer-events:none;text-align:left}
-#chamada .k{font:800 3.9cqw/1.0 'Barlow Condensed',sans-serif;color:#FBF7EE;text-transform:uppercase;letter-spacing:.03cqw;-webkit-text-stroke:.34cqw #2B2018;paint-order:stroke fill;text-shadow:0 .15cqw .4cqw #0006}
+#chamada .k{font:800 4.4cqw/1.0 'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 96,'wdth' 100;color:#FBF7EE;text-transform:uppercase;letter-spacing:.03cqw;-webkit-text-stroke:1.15cqw #2B2018;paint-order:stroke fill;text-shadow:0 .15cqw .4cqw #0006}
 #chamada .k b,#pergunta .o{color:var(--gold)}
 #chamada .l{width:5.5cqw;height:.32cqw;background:var(--gold);margin:.7cqw 0 .55cqw}
 #chamada .s{font:600 1.6cqw/1.25 'Barlow Condensed',sans-serif;color:#FBF7EE;letter-spacing:.1cqw;text-transform:uppercase;-webkit-text-stroke:.22cqw #2B2018;paint-order:stroke fill;max-width:34cqw}
 #chamada .s:empty{display:none}
-#pergunta{position:absolute;left:8%;right:8%;top:4.2cqw;text-align:center;opacity:0;pointer-events:none;font:800 4.3cqw/1.08 'Barlow Condensed',sans-serif;color:#FBF7EE;text-transform:uppercase;letter-spacing:.03cqw;-webkit-text-stroke:.36cqw #2B2018;paint-order:stroke fill;text-shadow:0 .15cqw .45cqw #0007}
+#pergunta{position:absolute;left:8%;right:8%;top:4.2cqw;text-align:center;opacity:0;pointer-events:none;font:800 3.72cqw/1.12 'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 96,'wdth' 100;color:#FBF7EE;text-transform:uppercase;letter-spacing:.03cqw;-webkit-text-stroke:1.15cqw #2B2018;paint-order:stroke fill;text-shadow:0 .15cqw .45cqw #0007}
 #papel .t{font:700 3.1cqw/1.12 'Fraunces',serif;color:#2B2420;text-transform:uppercase}
 .ctrl{width:min(1280px,100%);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 button{font:800 16px 'Barlow Condensed',sans-serif;letter-spacing:.8px;text-transform:uppercase;background:#2a241c;color:var(--cream);border:1px solid #4a3f30;border-radius:4px;padding:8px 14px;cursor:pointer}
@@ -107,7 +108,7 @@ body.render .stage{width:1920px;height:1080px;border-radius:0;box-shadow:none}
   if(!rot)rot=NOME==='roteiro-demo'?window.ROTEIRO_DEMO:window.ROTEIRO;
   const M=MOTOR.init(rot),$=id=>document.getElementById(id);
   $('titulo').textContent=rot.titulo||'Motor SVG';
-  try{await Promise.all(['800 20px "Barlow Condensed"','600 20px "Barlow Condensed"','700 20px Fraunces'].map(f=>document.fonts.load(f)));await document.fonts.ready}catch(e){}
+  try{await Promise.all(['800 20px "Barlow Condensed"','600 20px "Barlow Condensed"','700 20px Fraunces','800 20px "Bricolage Grotesque"'].map(f=>document.fonts.load(f)));await document.fonts.ready}catch(e){}
   window.renderAt=t=>M.renderAt(t);window.TOTAL=M.total;window.FPS=rot.fps||30;window.PRONTO=true;
   if(RENDER){M.renderAt(0);return}
   const fmt=s=>{s=Math.floor(s);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};

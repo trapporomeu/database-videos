@@ -1,25 +1,62 @@
 {
   "_sobre": "Thumbnails dos 4 vídeos longos do canal de referência (Cartógrafo, @cartografohistoria), vistas em 1280x720 e medidas pixel a pixel em 30/11/2026. As imagens não ficam no repositório (são do canal); veja-as pelos links. Os títulos mudam com o tempo (o canal testa títulos): ficam aqui o título original e o atual.",
   "thumbnails": [
-    {"id": "SP", "link_imagem": "https://i.ytimg.com/vi/rLJqeAjxuHg/maxresdefault.jpg", "video": "https://www.youtube.com/watch?v=rLJqeAjxuHg",
-     "titulo_atual": "SERRA PELADA: a cava que virou um lago", "views_30_11_2026": "434 mil",
-     "texto": ["SERRA (branco)", "PELADA (dourado)"], "rotulos": ["1983 (canto inferior esquerdo)", "HOJE (canto inferior direito)"],
-     "composicao": "Antes × depois: metade esquerda a cava lotada de garimpeiros em 1983 (laranja/ocre), metade direita o lago verde-azulado de hoje; divisa branca levemente inclinada; pôr do sol dourado ao fundo."},
-    {"id": "GP", "link_imagem": "https://i.ytimg.com/vi/1VFUgrHrfGE/maxresdefault.jpg", "video": "https://www.youtube.com/watch?v=1VFUgrHrfGE",
-     "titulo_atual": "GUERRA DO PARAGUAI: a história completa", "views_30_11_2026": "3,6 mil",
-     "texto": ["GUERRA DO (branco)", "PARAGUAI (dourado)"],
-     "composicao": "Confronto simétrico: dois cavaleiros (oficial brasileiro × paraguaio de vermelho) avançando um contra o outro no centro, tropas atrás de cada um, bandeira de cada país nas pontas, sol se pondo exatamente no meio, poeira e fumaça."},
-    {"id": "FO", "link_imagem": "https://i.ytimg.com/vi/48SCE6uoCJM/maxresdefault.jpg", "video": "https://www.youtube.com/watch?v=48SCE6uoCJM",
-     "titulo_original": "HENRY FORD: o homem que levou os Estados Unidos para a Amazônia", "titulo_atual": "FORDLÂNDIA: o plano secreto de Henry Ford no Brasil", "views_30_11_2026": "600",
-     "texto": ["CIDADE (branco)", "AMERICANA (branco)"],
-     "composicao": "Paradoxo visual: casas americanas brancas com cerca de madeira e bandeira dos EUA no meio da mata tropical; o protagonista (velho de chapéu e terno) de meio corpo na borda direita, olhando a cena."},
-    {"id": "CE", "link_imagem": "https://i.ytimg.com/vi/yfDKfP2mbas/maxresdefault.jpg", "video": "https://www.youtube.com/watch?v=yfDKfP2mbas",
-     "titulo_original": "CÉSIO-137: o maior acidente radiológico do mundo foi no Brasil", "titulo_atual": "O PIOR ACIDENTE RADIOLÓGICO DA HISTÓRIA FOI NO BRASIL", "views_30_11_2026": "291",
-     "texto": ["GOIÂNIA, 1987 (branco, uma linha)"],
-     "composicao": "Ação com emoção: técnico de roupa branca e máscara passando o detector num homem assustado (sobrancelhas para cima, suor), fila de pessoas no estádio ao fundo, barracas, bandeira do Brasil."}
+    {
+      "id": "SP",
+      "link_imagem": "https://i.ytimg.com/vi/rLJqeAjxuHg/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=rLJqeAjxuHg",
+      "titulo_atual": "SERRA PELADA: a cava que virou um lago",
+      "views_30_11_2026": "434 mil",
+      "texto": [
+        "SERRA (branco)",
+        "PELADA (dourado)"
+      ],
+      "rotulos": [
+        "1983 (canto inferior esquerdo)",
+        "HOJE (canto inferior direito)"
+      ],
+      "composicao": "Antes × depois: metade esquerda a cava lotada de garimpeiros em 1983 (laranja/ocre), metade direita o lago verde-azulado de hoje; divisa branca levemente inclinada; pôr do sol dourado ao fundo."
+    },
+    {
+      "id": "GP",
+      "link_imagem": "https://i.ytimg.com/vi/1VFUgrHrfGE/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=1VFUgrHrfGE",
+      "titulo_atual": "GUERRA DO PARAGUAI: a história completa",
+      "views_30_11_2026": "3,6 mil",
+      "texto": [
+        "GUERRA DO (branco)",
+        "PARAGUAI (dourado)"
+      ],
+      "composicao": "Confronto simétrico: dois cavaleiros (oficial brasileiro × paraguaio de vermelho) avançando um contra o outro no centro, tropas atrás de cada um, bandeira de cada país nas pontas, sol se pondo exatamente no meio, poeira e fumaça."
+    },
+    {
+      "id": "FO",
+      "link_imagem": "https://i.ytimg.com/vi/48SCE6uoCJM/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=48SCE6uoCJM",
+      "titulo_original": "HENRY FORD: o homem que levou os Estados Unidos para a Amazônia",
+      "titulo_atual": "FORDLÂNDIA: o plano secreto de Henry Ford no Brasil",
+      "views_30_11_2026": "600",
+      "texto": [
+        "CIDADE (branco)",
+        "AMERICANA (branco)"
+      ],
+      "composicao": "Paradoxo visual: casas americanas brancas com cerca de madeira e bandeira dos EUA no meio da mata tropical; o protagonista (velho de chapéu e terno) de meio corpo na borda direita, olhando a cena."
+    },
+    {
+      "id": "CE",
+      "link_imagem": "https://i.ytimg.com/vi/yfDKfP2mbas/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=yfDKfP2mbas",
+      "titulo_original": "CÉSIO-137: o maior acidente radiológico do mundo foi no Brasil",
+      "titulo_atual": "O PIOR ACIDENTE RADIOLÓGICO DA HISTÓRIA FOI NO BRASIL",
+      "views_30_11_2026": "291",
+      "texto": [
+        "GOIÂNIA, 1987 (branco, uma linha)"
+      ],
+      "composicao": "Ação com emoção: técnico de roupa branca e máscara passando o detector num homem assustado (sobrancelhas para cima, suor), fila de pessoas no estádio ao fundo, barracas, bandeira do Brasil."
+    }
   ],
   "medidas_do_texto_1280x720": {
-    "fonte": "sans geométrica pesada (parecida com Poppins ExtraBold 800), tudo em maiúsculas",
+    "fonte": "Bricolage Grotesque 800 (largura 100 %, opsz 96) — escolhida comparando a letra G com 150 fontes gratuitas e conferida lado a lado; tudo em maiúsculas",
     "posicao": "centralizado no alto; nada de texto no meio da imagem",
     "linha_1": "branca #FDF8EC, altura das maiúsculas ~62 px (8,6 % da altura), topo em y≈35",
     "linha_2": "dourada #E8AE4C (ou branca), altura das maiúsculas ~108 px (15 % da altura), de y≈139 a y≈250; ocupa até ~84 % da largura",
@@ -38,7 +75,11 @@
     "Arte mais detalhada que a do vídeo (parece pintada à parte), mas no mesmo estilo de personagens"
   ],
   "titulos_do_video": {
-    "formas": ["TEMA EM MAIÚSCULAS: complemento em minúsculas (SERRA PELADA: a cava que virou um lago)", "frase-afirmação toda em maiúsculas (O PIOR ACIDENTE RADIOLÓGICO DA HISTÓRIA FOI NO BRASIL)", "promessa de completude (GUERRA DO PARAGUAI: a história completa)"],
+    "formas": [
+      "TEMA EM MAIÚSCULAS: complemento em minúsculas (SERRA PELADA: a cava que virou um lago)",
+      "frase-afirmação toda em maiúsculas (O PIOR ACIDENTE RADIOLÓGICO DA HISTÓRIA FOI NO BRASIL)",
+      "promessa de completude (GUERRA DO PARAGUAI: a história completa)"
+    ],
     "observacao": "O canal troca títulos depois de publicar (teste A/B): Fordlândia e Césio-137 já mudaram de título."
   }
 }

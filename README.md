@@ -58,7 +58,7 @@ tremulando cada uma a ~3,7 Hz, sobre toras, com discos de brilho e brasas; à no
 e `fogueira` refeitas nesse padrão.
 
 ## thumbnails-referencia.json + motor-svg/PROMPT-THUMBNAIL.md + motor-svg/thumbnail.py
-As 4 thumbnails da referência (links, títulos, composições) medidas pixel a pixel: texto no alto em sans pesada (Poppins 800),
+As 4 thumbnails da referência (links, títulos, composições) medidas pixel a pixel: texto no alto em sans pesada (Bricolage Grotesque 800),
 1ª linha branca ~62 px, 2ª linha dourada #E8AE4C ~108 px, contorno #29241E de ~15 px; fórmulas antes × depois, confronto,
 paradoxo e rosto com emoção. `thumbnail.py thumb-<tema>.json` gera 3 variantes 1280×720 com as peças do motor e um mosaico
 em tamanho de celular. Exemplo: `motor-svg/thumb-revolta.json` → `thumbnail-revolta-1..3.jpg`.

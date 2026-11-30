@@ -18,7 +18,7 @@ Logo depois de montar os planos (Passo 3 do PROMPT-MESTRE), antes de gravar o MP
 2. **Personagens grandes**: cabeça e tronco ocupando 40–70 % da altura (`h` 600–850 com `y` 1150–1230), no terço de baixo e nas
    laterais. Rosto sempre visível: nada de braço erguido na frente da cara (use `braco: "apontar"` ou `"gesto"`).
 3. **Terço de cima livre** para o texto (céu). Nenhuma cabeça acima de y≈400 (em 1920×1080).
-4. **Texto (o gerador já aplica as medidas)**: 1 a 3 palavras em maiúsculas, centralizadas no alto. Duas linhas = 1ª branca
+4. **Texto (o gerador já aplica as medidas; fonte Bricolage Grotesque 800)**: 1 a 3 palavras em maiúsculas, centralizadas no alto. Duas linhas = 1ª branca
    menor + 2ª grande dourada (`destaque: 2`) ou branca (`destaque: 0`); uma linha = "LUGAR, ANO". O texto **não repete o título**
    do vídeo: complementa (tema, lugar e ano, ou o paradoxo).
 5. Bandeira do país quando ajuda a identificar; luz quente (pôr do sol, fogo) ou céu azul limpo. O gerador satura um pouco mais
