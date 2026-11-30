@@ -16,7 +16,7 @@ def tipo(p):
     f = achar(el) or {}
     nome = f.get('nome', ''); ceu = f.get('ceu', 'dia')
     tom = max([e.get('op', 0) for e in el if e.get('t') == 'tom' and e.get('cor', '').lower() in ('#101318', '#14203a', '#2a2422')] + [0])
-    if ts & {'mapaReal', 'mapaBrasil', 'barras', 'grade', 'terra'} or nome == 'mapa': return 'mapa/infográfico'
+    if ts & {'mapaReal', 'mapaRef', 'mapaBrasil', 'barras', 'grade', 'terra'} or nome == 'mapa': return 'mapa/infográfico'
     if nome == 'noite' or ceu in ('noite', 'poente') or tom >= .14: return 'noite/entardecer'
     if nome in INT: return 'interior'
     if nome in EXT or not f and ts & {'fachada'}: return 'exterior dia' if not ts & {'fachada'} else 'detalhe/documento'

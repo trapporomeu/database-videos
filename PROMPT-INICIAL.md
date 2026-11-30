@@ -21,7 +21,7 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
      `palavras-chave-medidas.json`, `estatisticas-cortes-e-audio.json`, `paleta-e-luz.json`, `personagens.json`, `cenarios.json`,
      `objetos.json`, `textos-e-placas.json`, `transicoes-capitulos.json`, `biblioteca-svg.json`;
    - o exemplo completo de 26 min: `motor-svg/gerar_revolta_longa.py` (modelo de como escrever os planos).
-3. Prepare o ambiente: Python 3, ffmpeg, Node, `pip install playwright piper-tts numpy` e `playwright install chromium`.
+3. Prepare o ambiente: Python 3, ffmpeg, Node, `pip install playwright piper-tts numpy` e `playwright install chromium` (para refazer medições de câmera: `pip install opencv-python-headless`).
    Voz provisória (Piper, licença CC BY 4.0): baixe `https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-pt-br-edresson-low.tar.gz`,
    extraia e coloque `pt-br-edresson-low.onnx` e `pt-br-edresson-low.onnx.json` em `motor-svg/vozes/`.
 4. Confirme para mim em 2–3 linhas que leu o repositório (diga quantas peças tem a biblioteca e quais são as etapas do PROMPT-MESTRE).
