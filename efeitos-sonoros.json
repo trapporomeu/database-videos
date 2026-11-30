@@ -1,0 +1,879 @@
+{
+ "descricao": "Efeitos sonoros mais usados em documentários de história e geografia no YouTube, organizados por categoria, com a peça do motor SVG que costuma pedir cada som. Lista montada por experiência de edição (não medida nos vídeos de referência).",
+ "regras_de_mixagem": {
+  "voz": "−16 LUFS na narração; o vídeo final sai a −14 LUFS",
+  "ambiente": "25–30 dB abaixo da voz, entra e sai com fade de 0,5–1 s, nunca cobre a fala",
+  "pontual": "12–22 dB abaixo da voz; o pico nunca passa da voz",
+  "quantidade": "1 ambiente por cena + no máximo 1–2 sons pontuais por plano; silêncio também é efeito",
+  "sincronia": "som pontual no quadro exato da ação (tiro no clarão, impacto no cartão)"
+ },
+ "onde_baixar": [
+  {
+   "site": "Freesound.org",
+   "licenca": "varia por arquivo: prefira CC0; CC BY exige crédito na descrição; evite CC BY-NC (canal monetizado)"
+  },
+  {
+   "site": "Pixabay (efeitos sonoros)",
+   "licenca": "licença Pixabay: uso comercial sem crédito"
+  },
+  {
+   "site": "Biblioteca de áudio do YouTube (Estúdio › Biblioteca de áudio)",
+   "licenca": "livre para vídeos do YouTube; alguns pedem crédito"
+  },
+  {
+   "site": "Sonniss GDC Game Audio Bundle",
+   "licenca": "royalty-free, uso comercial sem crédito"
+  },
+  {
+   "site": "Zapsplat",
+   "licenca": "grátis com crédito (plano pago sem crédito)"
+  },
+  {
+   "site": "BBC Sound Effects",
+   "licenca": "EVITAR em canal monetizado: licença só para uso pessoal/educacional/pesquisa"
+  }
+ ],
+ "pasta_sugerida": "motor-svg/sons/<categoria>/<efeito>.wav (fora do git se os arquivos forem grandes ou exigirem crédito; anote a fonte e a licença em sons/CREDITOS.txt)",
+ "efeitos": [
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Whoosh (passagem rápida)",
+   "quando_usar": "Corte para outro lugar ou época; entrada de mapa; virada de capítulo",
+   "peca_ou_gatilho_no_motor": "transicao \"mergulho\", mapaRef, cartao",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−18 dB",
+   "duracao": "0,5–1 s",
+   "buscar_como": "whoosh, swoosh, swish"
+  },
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Impacto grave (boom de cinema)",
+   "quando_usar": "Cartão de capítulo, revelação de número chocante, fim do gancho",
+   "peca_ou_gatilho_no_motor": "cartao, pergunta (última palavra)",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−14 dB",
+   "duracao": "1–3 s",
+   "buscar_como": "cinematic boom, impact hit, sub drop"
+  },
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Riser (subida de tensão)",
+   "quando_usar": "Antes de uma revelação, nos 2–4 s que antecedem um impacto",
+   "peca_ou_gatilho_no_motor": "pergunta, final de bloco antes do cartao",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "2–6 s",
+   "buscar_como": "riser, tension build, swell"
+  },
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Virar página / papel deslizando",
+   "quando_usar": "Documento, jornal, carta, lei aparecendo",
+   "peca_ou_gatilho_no_motor": "papel, jornal, pergaminho",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−18 dB",
+   "duracao": "0,5–1 s",
+   "buscar_como": "page turn, paper slide, paper rustle"
+  },
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Pop / bolha",
+   "quando_usar": "Palavra-chave entrando, marcador no mapa, ícone surgindo",
+   "peca_ou_gatilho_no_motor": "chamada, marcador, barras",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "0,2 s",
+   "buscar_como": "pop, bubble pop, ui pop"
+  },
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Tique (contagem)",
+   "quando_usar": "Números subindo, barras crescendo, datas passando",
+   "peca_ou_gatilho_no_motor": "barras, contador",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "0,1 s cada",
+   "buscar_como": "tick, click, counter"
+  },
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Brilho / sino curto",
+   "quando_usar": "Destaque positivo, descoberta, conquista",
+   "peca_ou_gatilho_no_motor": "halo (claro), destaque de mapa",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "0,5–1 s",
+   "buscar_como": "sparkle, chime, shimmer"
+  },
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Máquina de escrever",
+   "quando_usar": "Texto de data/lugar aparecendo, telegrama, relatório",
+   "peca_ou_gatilho_no_motor": "local, placa, papel",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "1–2 s",
+   "buscar_como": "typewriter typing, typewriter bell"
+  },
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Obturador de câmera / flash",
+   "quando_usar": "Foto histórica, retrato, momento registrado",
+   "peca_ou_gatilho_no_motor": "retrato, foto de arquivo",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−18 dB",
+   "duracao": "0,3 s",
+   "buscar_como": "camera shutter, old camera flash"
+  },
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Projetor de filme",
+   "quando_usar": "Abertura de trecho \"de arquivo\", flashback",
+   "peca_ou_gatilho_no_motor": "tom sépia, SEPIA",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "em loop",
+   "buscar_como": "film projector, 16mm projector"
+  },
+  {
+   "categoria": "Transição e edição",
+   "efeito": "Silêncio súbito",
+   "quando_usar": "Logo depois de uma explosão ou frase forte (corta todo o som 0,5–1 s)",
+   "peca_ou_gatilho_no_motor": "depois de explosao",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "—",
+   "duracao": "0,5–1 s",
+   "buscar_como": "(edição: cortar ambiente)"
+  },
+  {
+   "categoria": "Mapa e infográfico",
+   "efeito": "Zoom de mapa (whoosh longo)",
+   "quando_usar": "Mergulho do mundo até o país/cidade",
+   "peca_ou_gatilho_no_motor": "mapaRef com cam.alvo",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "1–3 s",
+   "buscar_como": "zoom whoosh, map zoom, swoosh long"
+  },
+  {
+   "categoria": "Mapa e infográfico",
+   "efeito": "Caneta riscando",
+   "quando_usar": "Rota se desenhando, linha de fronteira, seta",
+   "peca_ou_gatilho_no_motor": "mapaRef rotas, rota",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "1–4 s",
+   "buscar_como": "pen scribble, marker drawing, pencil writing"
+  },
+  {
+   "categoria": "Mapa e infográfico",
+   "efeito": "Mapa desdobrando",
+   "quando_usar": "Mapa de papel aparecendo",
+   "peca_ou_gatilho_no_motor": "mapaPapel, estilo \"papel\"",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "1 s",
+   "buscar_como": "map unfold, paper unfold"
+  },
+  {
+   "categoria": "Mapa e infográfico",
+   "efeito": "Globo girando",
+   "quando_usar": "Visão do planeta, mudança de continente",
+   "peca_ou_gatilho_no_motor": "mapa-múndi",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "1–2 s",
+   "buscar_como": "globe spin, swoosh"
+  },
+  {
+   "categoria": "Mapa e infográfico",
+   "efeito": "Alfinete no mapa",
+   "quando_usar": "Cidade marcada, ponto de interesse",
+   "peca_ou_gatilho_no_motor": "marcador",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "0,2 s",
+   "buscar_como": "pin drop, ui click soft"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Chuva leve",
+   "quando_usar": "Cena chuvosa calma, melancolia",
+   "peca_ou_gatilho_no_motor": "chuva2 (forca < 1)",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−26 dB",
+   "duracao": "loop",
+   "buscar_como": "light rain, rain ambience"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Chuva forte / temporal",
+   "quando_usar": "Tempestade, enchente, desastre",
+   "peca_ou_gatilho_no_motor": "chuva2",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "loop",
+   "buscar_como": "heavy rain, rainstorm"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Trovão",
+   "quando_usar": "Tempestade; também como impacto dramático",
+   "peca_ou_gatilho_no_motor": "chuva2 + clarão",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−16 dB",
+   "duracao": "2–5 s",
+   "buscar_como": "thunder clap, thunder rumble"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Vento",
+   "quando_usar": "Deserto, montanha, campo aberto, frio, abandono",
+   "peca_ou_gatilho_no_motor": "campo, cava, neve",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "wind howling, wind ambience"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Mar e ondas",
+   "quando_usar": "Litoral, porto, navegação",
+   "peca_ou_gatilho_no_motor": "baia, porto",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−26 dB",
+   "duracao": "loop",
+   "buscar_como": "ocean waves, sea shore"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Rio / correnteza",
+   "quando_usar": "Travessia de rio, garimpo, floresta",
+   "peca_ou_gatilho_no_motor": "rioFaixa, floresta (rio)",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "river stream, rapids"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Floresta tropical (pássaros e insetos)",
+   "quando_usar": "Amazônia, Mata Atlântica, seringais",
+   "peca_ou_gatilho_no_motor": "floresta, mata, seringueira",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "rainforest ambience, jungle birds"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Noite no campo (grilos, sapos)",
+   "quando_usar": "Cenas noturnas fora da cidade",
+   "peca_ou_gatilho_no_motor": "noite (sem cidade), acampamento",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−30 dB",
+   "duracao": "loop",
+   "buscar_como": "crickets night, frogs night"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Pássaros de dia",
+   "quando_usar": "Manhã no campo, fazenda, vila",
+   "peca_ou_gatilho_no_motor": "campo, vila, passaros",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−30 dB",
+   "duracao": "loop",
+   "buscar_como": "birds morning, countryside ambience"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Fogo crepitando",
+   "quando_usar": "Fogueira, lareira, acampamento",
+   "peca_ou_gatilho_no_motor": "fogueira",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−26 dB",
+   "duracao": "loop",
+   "buscar_como": "campfire crackling"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Incêndio grande",
+   "quando_usar": "Prédio/cidade em chamas, queimada",
+   "peca_ou_gatilho_no_motor": "fogo2",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "loop",
+   "buscar_como": "fire roaring, building fire"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Terremoto / ronco do chão",
+   "quando_usar": "Terremoto, desabamento, mina",
+   "peca_ou_gatilho_no_motor": "tremor da câmera",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−16 dB",
+   "duracao": "3–6 s",
+   "buscar_como": "earthquake rumble, ground rumble"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Deslizamento / desabamento",
+   "quando_usar": "Barragem, mina, prédio caindo",
+   "peca_ou_gatilho_no_motor": "ruinaPredio, entulho",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−16 dB",
+   "duracao": "3–5 s",
+   "buscar_como": "debris collapse, rockslide"
+  },
+  {
+   "categoria": "Clima e natureza",
+   "efeito": "Água enchendo / enchente",
+   "quando_usar": "Inundação, cava enchendo, represa",
+   "peca_ou_gatilho_no_motor": "água subindo",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "loop",
+   "buscar_como": "water flooding, water rushing"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Multidão murmurando",
+   "quando_usar": "Ruas, praças, mercado, comício antes do tumulto",
+   "peca_ou_gatilho_no_motor": "multidao, plateia",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "crowd murmur, walla, street crowd"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Mercado / feira",
+   "quando_usar": "Comércio, porto movimentado",
+   "peca_ou_gatilho_no_motor": "loja, quiosque, porto",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "market ambience, bazaar"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Sinos de igreja",
+   "quando_usar": "Cidade colonial, missa, aviso, morte",
+   "peca_ou_gatilho_no_motor": "igreja, igrejaBarroca",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "3–8 s",
+   "buscar_como": "church bells"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Cavalo a trote / carruagem",
+   "quando_usar": "Ruas do século XIX, viagens",
+   "peca_ou_gatilho_no_motor": "cavalo, carroca, tilburi, bondeBurro",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "loop curto",
+   "buscar_como": "horse trot cobblestone, carriage wheels"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Sino de bonde",
+   "quando_usar": "Bonde passando, cidade 1890–1950",
+   "peca_ou_gatilho_no_motor": "bonde, bondeBurro",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "1 s",
+   "buscar_como": "tram bell, trolley bell"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Trem a vapor (chug + apito)",
+   "quando_usar": "Ferrovias, expansão, chegada de imigrantes",
+   "peca_ou_gatilho_no_motor": "locomotiva, trilhos",
+   "camada": "Ambiente + pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "loop",
+   "buscar_como": "steam train, steam whistle"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Apito de navio",
+   "quando_usar": "Chegada/partida, porto, deportação",
+   "peca_ou_gatilho_no_motor": "navio, vapor",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−18 dB",
+   "duracao": "2–4 s",
+   "buscar_como": "ship horn, steamship whistle"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Porto (gaivotas, correntes, madeira)",
+   "quando_usar": "Cais, estiva, carga",
+   "peca_ou_gatilho_no_motor": "porto, cais",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "harbor ambience, seagulls, dock"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Fábrica / máquinas",
+   "quando_usar": "Industrialização, operários",
+   "peca_ou_gatilho_no_motor": "fabrica, galpao",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−26 dB",
+   "duracao": "loop",
+   "buscar_como": "factory machinery, industrial ambience"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Obra (picaretas, martelos, pás)",
+   "quando_usar": "Construção, demolição, garimpo",
+   "peca_ou_gatilho_no_motor": "braco picareta/pa, predio em obra",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "loop",
+   "buscar_como": "pickaxe digging, construction hammer"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Buzina de carro antigo",
+   "quando_usar": "Carros dos anos 1910–1950, rua movimentada",
+   "peca_ou_gatilho_no_motor": "carro, caminhao, onibus",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "0,5–1 s",
+   "buscar_como": "old car horn, vintage car horn, ahooga"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Motor de carro/caminhão antigo",
+   "quando_usar": "Estrada, transporte, chegada de algo",
+   "peca_ou_gatilho_no_motor": "carro, jipe, caminhao",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "loop",
+   "buscar_como": "old car engine, truck passing"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Buzina e trânsito moderno",
+   "quando_usar": "Cidade a partir de 1960",
+   "peca_ou_gatilho_no_motor": "onibus, cidade moderna",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "city traffic ambience, car horns"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Sirene de polícia / ambulância",
+   "quando_usar": "Ocorrência, acidente, crise (moderno)",
+   "peca_ou_gatilho_no_motor": "sirene",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "2–5 s",
+   "buscar_como": "police siren, ambulance siren"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Telefone antigo tocando",
+   "quando_usar": "Notícia chegando, denúncia, ligação decisiva",
+   "peca_ou_gatilho_no_motor": "telefone",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "2 s",
+   "buscar_como": "old telephone ring, rotary phone"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Relógio tic-tac",
+   "quando_usar": "Prazo, espera, tensão, escritório",
+   "peca_ou_gatilho_no_motor": "relogio",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−26 dB",
+   "duracao": "loop",
+   "buscar_como": "clock ticking"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Rádio com chiado",
+   "quando_usar": "Notícias de época, guerra, anúncio oficial",
+   "peca_ou_gatilho_no_motor": "radio",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "loop",
+   "buscar_como": "radio static, old radio tuning"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Telégrafo (código Morse)",
+   "quando_usar": "Notícias rápidas no século XIX",
+   "peca_ou_gatilho_no_motor": "telégrafo, papel",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "1–3 s",
+   "buscar_como": "telegraph morse code"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Gramofone / disco chiando",
+   "quando_usar": "Anos 1920–40, festa, ambiente de época",
+   "peca_ou_gatilho_no_motor": "vitrola",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "vinyl crackle, gramophone"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Porta abrindo / fechando",
+   "quando_usar": "Entrada em interior, agentes chegando, prisão",
+   "peca_ou_gatilho_no_motor": "interior, fachada (porta)",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "1 s",
+   "buscar_como": "door open close, wooden door creak"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Batida na porta",
+   "quando_usar": "Fiscal/autoridade chegando",
+   "peca_ou_gatilho_no_motor": "fachada",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−18 dB",
+   "duracao": "1 s",
+   "buscar_como": "door knock"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Passos",
+   "quando_usar": "Personagem andando em close; marcha lenta",
+   "peca_ou_gatilho_no_motor": "pessoa anda (planos próximos)",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−26 dB",
+   "duracao": "loop",
+   "buscar_como": "footsteps cobblestone, footsteps wood"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Moedas / dinheiro",
+   "quando_usar": "Economia, pagamento, corrupção, recompensa",
+   "peca_ou_gatilho_no_motor": "dinheiro, balanca",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "0,5–1 s",
+   "buscar_como": "coins drop, cash register old"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Carimbo / assinatura",
+   "quando_usar": "Lei aprovada, decreto, contrato",
+   "peca_ou_gatilho_no_motor": "papel, escrivaninha",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "0,3 s",
+   "buscar_como": "rubber stamp, pen signing"
+  },
+  {
+   "categoria": "Cidade e época",
+   "efeito": "Escola (sino, crianças)",
+   "quando_usar": "Educação, infância (sem vozes identificáveis)",
+   "peca_ou_gatilho_no_motor": "salaAula, lousa",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "school bell, schoolyard ambience"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Tiro de fuzil antigo",
+   "quando_usar": "Combate, execução, repressão",
+   "peca_ou_gatilho_no_motor": "tiro, braco mirar",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−14 dB",
+   "duracao": "0,5–1 s",
+   "buscar_como": "old rifle shot, musket shot"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Tiroteio distante",
+   "quando_usar": "Batalha ao fundo, revolta noturna",
+   "peca_ou_gatilho_no_motor": "tiro (vários), noite",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "loop",
+   "buscar_como": "distant gunfire, battle ambience"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Metralhadora",
+   "quando_usar": "Guerras do século XX",
+   "peca_ou_gatilho_no_motor": "tiro (rajada)",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−16 dB",
+   "duracao": "1–3 s",
+   "buscar_como": "machine gun burst"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Canhão",
+   "quando_usar": "Batalha naval, artilharia, cerco",
+   "peca_ou_gatilho_no_motor": "fumacaCanhao",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−14 dB",
+   "duracao": "1–2 s",
+   "buscar_como": "cannon fire, artillery"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Explosão próxima",
+   "quando_usar": "Bomba, mina, ataque",
+   "peca_ou_gatilho_no_motor": "explosao",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−12 dB",
+   "duracao": "2–4 s",
+   "buscar_como": "explosion close, bomb blast"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Explosão distante",
+   "quando_usar": "Bombardeio ao longe",
+   "peca_ou_gatilho_no_motor": "explosao (pequena, ao fundo)",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "2–4 s",
+   "buscar_como": "distant explosion, far bomb"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Zumbido no ouvido",
+   "quando_usar": "Logo depois de explosão (efeito de choque)",
+   "peca_ou_gatilho_no_motor": "depois de explosao",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "2–3 s",
+   "buscar_como": "ear ringing, tinnitus"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Avião de guerra passando",
+   "quando_usar": "Ataques aéreos, aviação",
+   "peca_ou_gatilho_no_motor": "aviao",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−18 dB",
+   "duracao": "3–5 s",
+   "buscar_como": "plane flyby, ww2 plane"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Sirene antiaérea",
+   "quando_usar": "Ataque iminente, guerra mundial",
+   "peca_ou_gatilho_no_motor": "sirene (alarme)",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "5–10 s",
+   "buscar_como": "air raid siren"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Marcha de soldados",
+   "quando_usar": "Tropas chegando, desfile, repressão",
+   "peca_ou_gatilho_no_motor": "multidao uniforme + sinc",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "loop",
+   "buscar_como": "marching soldiers, army march"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Cavalaria galopando",
+   "quando_usar": "Carga de cavalaria, fuga",
+   "peca_ou_gatilho_no_motor": "cavalo correndo",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−18 dB",
+   "duracao": "3–5 s",
+   "buscar_como": "cavalry charge, horses galloping"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Espadas / baionetas",
+   "quando_usar": "Combate corpo a corpo",
+   "peca_ou_gatilho_no_motor": "arma branca",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "0,5 s",
+   "buscar_como": "sword clash"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Corneta militar",
+   "quando_usar": "Toque de ataque/recolher, quartel",
+   "peca_ou_gatilho_no_motor": "forte, mastro, acampamento",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "2–4 s",
+   "buscar_como": "bugle call, military trumpet"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Tambores",
+   "quando_usar": "Marcha, guerra antiga, tensão",
+   "peca_ou_gatilho_no_motor": "acampamento, marcha",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "loop",
+   "buscar_como": "war drums, snare march"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Gritos de multidão / protesto",
+   "quando_usar": "Revolta, comício virando confusão",
+   "peca_ou_gatilho_no_motor": "multidao braco erguido/arremessar",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "loop",
+   "buscar_como": "angry crowd, protest crowd"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Vidro quebrando",
+   "quando_usar": "Lampiões e vitrines quebrados, invasão",
+   "peca_ou_gatilho_no_motor": "lampiaoQuebrado, pedraVoando",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−18 dB",
+   "duracao": "1 s",
+   "buscar_como": "glass break, window smash"
+  },
+  {
+   "categoria": "Conflito e guerra",
+   "efeito": "Pedras atiradas / batendo",
+   "quando_usar": "Quebra-quebra, barricadas",
+   "peca_ou_gatilho_no_motor": "pedraVoando, barricada",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "0,5 s",
+   "buscar_como": "rock impact, stones thrown"
+  },
+  {
+   "categoria": "Ciência, saúde e tecnologia",
+   "efeito": "Contador Geiger",
+   "quando_usar": "Radiação, acidente nuclear/radiológico",
+   "peca_ou_gatilho_no_motor": "halo azul, detector",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−22 dB",
+   "duracao": "loop",
+   "buscar_como": "geiger counter"
+  },
+  {
+   "categoria": "Ciência, saúde e tecnologia",
+   "efeito": "Zumbido elétrico",
+   "quando_usar": "Laboratório, usina, máquina ligada",
+   "peca_ou_gatilho_no_motor": "halo, fabrica",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "electric hum, power hum"
+  },
+  {
+   "categoria": "Ciência, saúde e tecnologia",
+   "efeito": "Faísca elétrica",
+   "quando_usar": "Curto-circuito, invenção, raio",
+   "peca_ou_gatilho_no_motor": "clarão",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−20 dB",
+   "duracao": "0,5 s",
+   "buscar_como": "electric spark"
+  },
+  {
+   "categoria": "Ciência, saúde e tecnologia",
+   "efeito": "Laboratório (vidros, bipes)",
+   "quando_usar": "Pesquisa, vacina, cientista",
+   "peca_ou_gatilho_no_motor": "hospital, escrivaninha, lupa",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "laboratory ambience, glass clink"
+  },
+  {
+   "categoria": "Ciência, saúde e tecnologia",
+   "efeito": "Batimento cardíaco",
+   "quando_usar": "Doença, tensão, suspense",
+   "peca_ou_gatilho_no_motor": "pacienteCama, close",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "loop",
+   "buscar_como": "heartbeat slow"
+  },
+  {
+   "categoria": "Ciência, saúde e tecnologia",
+   "efeito": "Tosse / doentes",
+   "quando_usar": "Epidemias (usar pouco e baixo)",
+   "peca_ou_gatilho_no_motor": "pacienteCama, hospital",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−26 dB",
+   "duracao": "1 s",
+   "buscar_como": "cough"
+  },
+  {
+   "categoria": "Ciência, saúde e tecnologia",
+   "efeito": "Monitor hospitalar",
+   "quando_usar": "Hospital moderno",
+   "peca_ou_gatilho_no_motor": "hospital",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−26 dB",
+   "duracao": "loop",
+   "buscar_como": "hospital monitor beep"
+  },
+  {
+   "categoria": "Ciência, saúde e tecnologia",
+   "efeito": "Escavação / detector de metais",
+   "quando_usar": "Garimpo, arqueologia, busca",
+   "peca_ou_gatilho_no_motor": "detector, cava, pa",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "loop",
+   "buscar_como": "metal detector beep, shovel digging"
+  },
+  {
+   "categoria": "Atmosfera e tensão (design de som)",
+   "efeito": "Drone grave",
+   "quando_usar": "Mistério, ameaça, cena noturna, antes de uma tragédia",
+   "peca_ou_gatilho_no_motor": "noite, cena escura",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−30 dB",
+   "duracao": "loop",
+   "buscar_como": "dark drone, ambient drone"
+  },
+  {
+   "categoria": "Atmosfera e tensão (design de som)",
+   "efeito": "Pulso de tensão",
+   "quando_usar": "Investigação, contagem regressiva",
+   "peca_ou_gatilho_no_motor": "sequência de cortes rápidos",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−28 dB",
+   "duracao": "loop",
+   "buscar_como": "tension pulse, suspense pulse"
+  },
+  {
+   "categoria": "Atmosfera e tensão (design de som)",
+   "efeito": "Vento frio + sino distante",
+   "quando_usar": "Abandono, cidade fantasma, ruínas",
+   "peca_ou_gatilho_no_motor": "ruinas, vila vazia",
+   "camada": "Ambiente",
+   "volume_em_relacao_a_voz": "−30 dB",
+   "duracao": "loop",
+   "buscar_como": "ghost town ambience"
+  },
+  {
+   "categoria": "Atmosfera e tensão (design de som)",
+   "efeito": "Coro/“aah” etéreo curto",
+   "quando_usar": "Revelação histórica, final emocionante (raro)",
+   "peca_ou_gatilho_no_motor": "epílogo",
+   "camada": "Pontual",
+   "volume_em_relacao_a_voz": "−24 dB",
+   "duracao": "2–4 s",
+   "buscar_como": "ethereal choir hit"
+  }
+ ]
+}

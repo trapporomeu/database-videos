@@ -20,15 +20,17 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
    - os JSONs da raiz (banco de estilo medido): `especificacoes-medidas.json`, `movimentos-medidos.json`, `camera-efeitos-medidos.json`,
      `palavras-chave-medidas.json`, `estatisticas-cortes-e-audio.json`, `paleta-e-luz.json`, `personagens.json`, `cenarios.json`,
      `objetos.json`, `textos-e-placas.json`, `transicoes-capitulos.json`, `biblioteca-svg.json`;
-   - o exemplo completo de 26 min: `motor-svg/gerar_revolta_longa.py` (modelo de como escrever os planos).
+   - o exemplo completo de 26 min: `motor-svg/gerar_revolta_longa.py` (modelo de como escrever os planos);
+   - `EFEITOS-SONOROS.md` (efeitos sonoros por categoria, quando usar, volume e licenças).
 3. Prepare o ambiente: Python 3, ffmpeg, Node, `pip install playwright piper-tts numpy` e `playwright install chromium` (para refazer medições de câmera: `pip install opencv-python-headless`).
    Voz provisória (Piper, licença CC BY 4.0): baixe `https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-pt-br-edresson-low.tar.gz`,
    extraia e coloque `pt-br-edresson-low.onnx` e `pt-br-edresson-low.onnx.json` em `motor-svg/vozes/`.
 4. Confirme para mim em 2–3 linhas que leu o repositório (diga quantas peças tem a biblioteca e quais são as etapas do PROMPT-MESTRE).
 
 ## 2. Antes de produzir, me pergunte (e espere a resposta)
-Tema e recorte · duração (10 min ≈ 1.100 palavras; 25 min ≈ 3.000; 30 min ≈ 3.500) · voz (Voicebox no meu computador com qual perfil,
-provisória Piper, ElevenLabs ou gravação minha) · trilha (pad provisório, faixa minha ou nenhuma) · efeitos sonoros (sim/não) ·
+Tema e recorte · duração (10 min ≈ 1.100 palavras; 25 min ≈ 3.000; 30 min ≈ 3.500) · voz (padrão: **minha voz "Adam Narrador" no
+Voicebox**, motor Qwen3-TTS 1.7B; ou provisória Piper se não houver Voicebox) · trilha (pad provisório, faixa minha ou nenhuma) ·
+efeitos sonoros (sim/não — lista em `EFEITOS-SONOROS.md`) ·
 legendas (só .srt separado, que é o padrão, ou queimadas) · se já tenho fotos/referências para as peças sob medida.
 
 ## 3. Regras que não mudam
@@ -50,7 +52,8 @@ legendas (só .srt separado, que é o padrão, ou queimadas) · se já tenho fot
 pesquisa + narração em blocos → `pecas-<tema>.js` → `gerar_<tema>.py` → `python montar.py blocos-<tema>.json` →
 servidor local (`python -m http.server 8765` em `motor-svg`) → `verifica_direcao.py` e `analise/mistura.py` →
 confira 10–15 quadros → `python render.py --workers 4 --jpg --audio narracao.wav --saida <tema>.mp4`.
-Voz definitiva no meu PC: com o Voicebox aberto, `python voz_voicebox.py --perfil "<perfil>"` e rode `montar.py` de novo antes de gravar.
+Voz definitiva no meu PC: com o Voicebox aberto, `python voz_voicebox.py --perfil "Adam Narrador" --motor qwen` e rode `montar.py`
+de novo antes de gravar. Efeitos sonoros: escolha na `EFEITOS-SONOROS.md` (cada som tem a peça do motor que o pede e o volume).
 Vídeos longos: gere a narração e os planos capítulo por capítulo; mostre-me a narração antes de montar os planos.
 
 ## 5. Entrega

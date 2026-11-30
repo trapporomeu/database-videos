@@ -25,8 +25,8 @@ def pedir(metodo, caminho, corpo=None, bruto=False, espera=600):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--listar', action='store_true')
-    ap.add_argument('--perfil', help='nome (ou id) do perfil de voz no Voicebox')
-    ap.add_argument('--motor', default=None, help='qwen | qwen_custom_voice | chatterbox | kokoro … (padrão: o do perfil)')
+    ap.add_argument('--perfil', default='Adam Narrador', help='nome (ou id) do perfil de voz no Voicebox (padrão do canal: Adam Narrador)')
+    ap.add_argument('--motor', default='qwen', help='qwen | qwen_custom_voice | chatterbox | kokoro … (padrão: o do perfil)')
     ap.add_argument('--tamanho', default='1.7B', help='1.7B ou 0.6B (Qwen)')
     ap.add_argument('--semente', type=int, default=1904)
     ap.add_argument('--texto', default='narracao.txt')
@@ -38,7 +38,7 @@ def main():
     except Exception:
         sys.exit('O Voicebox não respondeu em 127.0.0.1:17493. Abra o app e espere ficar "Online" em Configurações › Geral.')
     perfis = pedir('GET', '/profiles')
-    if a.listar or not a.perfil:
+    if a.listar:
         for p in perfis: print(f"{p['name']:35s} id={p['id']}  idioma={p['language']}  tipo={p.get('voice_type')}  motor={p.get('preset_engine') or '-'}")
         return
     p = next((p for p in perfis if a.perfil in (p['name'], p['id'])), None)

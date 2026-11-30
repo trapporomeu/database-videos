@@ -69,3 +69,11 @@ Voz: `motor-svg/voz_voicebox.py` gera a narração no Voicebox local.
 ## instaladores/
 `instalar-mcp-voicebox.bat` (+ `.ps1`): dois cliques no Windows instalam o MCP do Voicebox no Claude Code e, se você quiser, no app
 Claude para desktop. O Voicebox em si se baixa em voicebox.sh.
+
+## EFEITOS-SONOROS.md / efeitos-sonoros.json
+84 efeitos sonoros comuns em documentários de história e geografia (transições, mapas, clima, cidade e época, guerra, ciência,
+atmosfera), com quando usar, a peça do motor que pede o som, camada, volume em relação à voz, duração, termo de busca e onde baixar
+com licença adequada para canal monetizado.
+
+## Voz do canal
+Perfil **"Adam Narrador"** no Voicebox (voz do Romeu), motor Qwen3-TTS 1.7B — padrão do `motor-svg/voz_voicebox.py`.

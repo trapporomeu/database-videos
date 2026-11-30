@@ -16,10 +16,11 @@ Ele liga as quatro partes do sistema:
 Antes de produzir qualquer coisa, pergunte e espere a resposta:
 1. **Tema** e recorte (período, lugar, ponto de vista).
 2. **Duração** (10 min ≈ 1.100 palavras · 25 min ≈ 3.000 · 30 min ≈ 3.500).
-3. **Voz**: Voicebox no computador (grátis; qual perfil? voz clonada só da SUA voz ou de quem autorizou com amostra nova — nunca
+3. **Voz**: padrão = **"Adam Narrador"** (a voz do Romeu no Voicebox, motor Qwen3-TTS 1.7B). Outras opções: Voicebox no computador (grátis; qual perfil? voz clonada só da SUA voz ou de quem autorizou com amostra nova — nunca
    voz tirada de vídeo de outro canal; ou voz integrada), provisória (Piper), ElevenLabs (créditos? uso comercial exige plano pago)
    ou gravação própria. Detalhes em `PROMPT-NARRACAO.md` › Voz definitiva.
-4. **Trilha**: pad sintético provisório, faixa própria (arquivo) ou sem trilha. **Efeitos sonoros**: sim/não.
+4. **Trilha**: pad sintético provisório, faixa própria (arquivo) ou sem trilha. **Efeitos sonoros**: sim/não (se sim, use
+   `EFEITOS-SONOROS.md` / `efeitos-sonoros.json`: 1 ambiente por cena, 1–2 sons pontuais por plano, licença de cada arquivo anotada).
 5. **Legendas**: só `.srt` separado (padrão — a referência não usa legenda corrida na tela) ou queimadas no vídeo.
 6. Se já existem **peças sob medida** (prédios, veículos, uniformes) ou fotos de referência para elas.
 

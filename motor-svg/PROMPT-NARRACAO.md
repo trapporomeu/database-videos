@@ -47,6 +47,9 @@ http://127.0.0.1:17493/mcp --header "X-Voicebox-Client-Id: claude-code"` e, se v
 Em Configurações › GPU, ative a placa NVIDIA (sem isso roda só no processador, bem mais lento). Se o servidor aparecer "Offline",
 feche TODAS as janelas do Voicebox e abra uma só (duas janelas brigam pela porta 17493).
 
+*Perfil padrão do canal:* **"Adam Narrador"** (voz do Romeu), motor `qwen` (Qwen3-TTS 1.7B), idioma pt:
+`python voz_voicebox.py --perfil "Adam Narrador" --motor qwen`.
+
 *Voz (regra do canal):* só clonar a SUA voz ou a de alguém que gravou uma amostra nova para isso e autorizou por escrito.
 Nunca clonar voz tirada de vídeo de outro canal ou narrador (nem do Cartógrafo). Alternativas sem clonagem: vozes integradas
 (Kokoro: Dora, Alex, Santa em português; Qwen CustomVoice com instrução de estilo, ex.: "narrador de documentário, calmo, grave").
