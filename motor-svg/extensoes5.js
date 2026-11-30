@@ -7,7 +7,7 @@
    ===================================================================== */
 (function(){
 'use strict';
-const {U,ITENS,FUNDOS,uid}=BIB,S=U.shade;
+const {U,ITENS,FUNDOS,uid,lingua,brasas,FOGO}=BIB,S=U.shade;
 const N=v=>typeof v==='number'?(Math.round(v*10)/10).toString():v;
 const R=(x,y,w,h,c,o='')=>`<rect x="${N(x)}" y="${N(y)}" width="${N(w)}" height="${N(h)}" fill="${c}" ${o}/>`;
 const C=(x,y,r,c,o='')=>`<circle cx="${N(x)}" cy="${N(y)}" r="${N(r)}" fill="${c}" ${o}/>`;
@@ -25,14 +25,21 @@ ITENS.chuva2=e=>{const r=U.rng(e.semente||5),ang=(e.ang??6)*Math.PI/180,n=e.n||2
   return s};
 
 /* FOGO (chamas em 3 cores + brilho no chão + faíscas + fumaça escura opcional) */
-ITENS.fogo2=e=>{const id=uid(),k=e.esc||1;let s=`<defs><radialGradient id="${id}"><stop offset="0" stop-color="#FFB04A" stop-opacity=".55"/><stop offset=".5" stop-color="#FF7A2A" stop-opacity=".18"/><stop offset="1" stop-color="#FF7A2A" stop-opacity="0"/></radialGradient></defs>`;
-  s+=`<g data-a="pulsar" data-amp=".06" data-per="1.1">${E(0,-60,340,220,`url(#${id})`)}</g>`;
-  const lingua=(w,h,cor,ph,dx=0)=>`<g transform="translate(${dx} 0)"><g data-a="chama" data-ph="${ph}"><path d="M${-w},0 C${-w},${-h*.45} ${-w*.25},${-h*.55} 0,${-h} C${w*.25},${-h*.55} ${w},${-h*.45} ${w},0Z" fill="${cor}"/></g></g>`;
-  for(let i=-2;i<=2;i++)s+=lingua(46-Math.abs(i)*8,170-Math.abs(i)*35,'#D8432A',i*1.3,i*48);
-  for(let i=-1;i<=1;i++)s+=lingua(36,128-Math.abs(i)*30,'#F08A2C',i*1.7+.5,i*44);
-  s+=lingua(26,86,'#FFD15A',2.2,0);
-  for(let i=0;i<7;i++)s+=`<g data-a="faisca" data-ph="${(i*.137).toFixed(3)}">${C(-60+i*20,-80,3,'#FFD98A')}</g>`;
-  return `<g transform="translate(${e.x||0} ${e.y||0}) scale(${k})">${s}</g>`+(e.fumaca!==false?ITENS.fumaca({x:e.x||0,y:(e.y||0)-160*k,n:e.nFumaca||6,cor:e.corFumaca||'#3A3634',esc:k*1.2}):'')};
+ITENS.fogo2=e=>{const k=e.esc||1,n=e.n||5,larg=e.largura||300,r=U.rng(e.semente||7),P=FOGO;
+  // brilho: elipses quentes e baixas (como na referência) + halo radial suave que pulsa devagar
+  let s=`<g data-a="pulsar" data-amp=".05" data-per="1.3"><circle cx="0" cy="-80" r="${(larg*.75+180).toFixed(0)}" fill="url(#fireglow)" opacity=".5"/></g>`;
+  // discos de brilho/fumaça baixos e sobrepostos ao longo do fogo (marrom-âmbar translúcido, como na referência)
+  for(let i=0;i<Math.max(3,Math.round(n*.7));i++){const ex=(r()-.5)*larg,rx=larg*(.22+r()*.2)+60;s+=`<ellipse cx="${ex.toFixed(0)}" cy="${(-6-r()*30).toFixed(0)}" rx="${rx.toFixed(0)}" ry="${(rx*.22).toFixed(0)}" fill="${r()<.5?'#A8703C':'#8A5E3E'}" opacity=".32"/>`}
+  // toras/vigas: metade atrás das línguas, metade na frente (as chamas saem de dentro do monte, como na referência)
+  const cs=['#6C4824','#5C4438','#7A5536','#4E3A32'],tora=()=>{const tx=(r()-.5)*larg*1.15,ty=-4-r()*30,w=80+r()*70,a=((r()-.5)*18).toFixed(1);
+    return `<rect x="${(tx-w/2).toFixed(0)}" y="${(ty-12).toFixed(0)}" width="${w.toFixed(0)}" height="24" rx="12" fill="${cs[Math.floor(r()*4)]}" transform="rotate(${a} ${tx.toFixed(0)} ${ty.toFixed(0)})"/>`};
+  const nt=e.toras===false?0:Math.round(n*2.2);let atras='',frente='';for(let i=0;i<nt;i++){if(i%2)frente+=tora();else atras+=tora()}
+  s+=atras;
+  const ordem=[...Array(n).keys()].sort(()=>r()-.5);
+  ordem.forEach(i=>{const x=n>1?-larg/2+larg*i/(n-1):0,h=(100+r()*80)*(e.altura||1),w=h*(.29+r()*.05);s+=`<g transform="translate(0 ${(-14-r()*14).toFixed(0)})">${lingua(x+(r()-.5)*20,w,h,r()*6.28,1,P)}</g>`});
+  s+=frente;
+  s+=brasas(e.brasas??Math.round(n*1.6),larg+120,220,(e.semente||7)+3);
+  return `<g data-luz="1" transform="translate(${e.x||0} ${e.y||0}) scale(${k})">${s}</g>`+(e.fumaca!==false?ITENS.fumaca({x:e.x||0,y:(e.y||0)-200*k,n:e.nFumaca||6,cor:e.corFumaca||'#45424A',esc:k*1.2}):'')};
 
 /* EXPLOSÃO (one-shot: clarão, anel, bolas de fumaça que crescem e sobem, estilhaços). de = segundo do plano */
 ITENS.explosao=e=>{const de=e.de??.4,k=e.esc||1,r=U.rng(e.semente||3);let s='';

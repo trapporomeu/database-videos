@@ -52,6 +52,11 @@ Medidas de andar, correr e câmera tiradas dos vídeos de referência (ver arqui
 `motor-svg/PROMPT-NARRACAO.md` → `blocos-<tema>.json` → `python montar.py` → `python render.py --audio narracao.wav`.
 Exemplo pronto: `motor-svg/blocos-revolta.json` (A Revolta da Vacina, ~10 min).
 
+## fogo-medido.json (motor v9)
+Como é o fogo da referência, medido quadro a quadro: línguas em forma de folha com 3 cores chapadas (laranja, âmbar, creme),
+tremulando cada uma a ~3,7 Hz, sobre toras, com discos de brilho e brasas; à noite o fogo não escurece. Peças `fogo`, `fogo2`
+e `fogueira` refeitas nesse padrão.
+
 ## thumbnails-referencia.json + motor-svg/PROMPT-THUMBNAIL.md + motor-svg/thumbnail.py
 As 4 thumbnails da referência (links, títulos, composições) medidas pixel a pixel: texto no alto em sans pesada (Poppins 800),
 1ª linha branca ~62 px, 2ª linha dourada #E8AE4C ~108 px, contorno #29241E de ~15 px; fórmulas antes × depois, confronto,

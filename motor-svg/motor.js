@@ -22,7 +22,14 @@ function construir(p){
   if(M.g)M.g.remove();
   const g=document.createElementNS(NS,'g');
   g.innerHTML=(p.el||[]).map(e=>{const f=ITENS[e.t];if(!f){console.warn('tipo desconhecido',e.t);return ''}return f(e)}).join('')+
-    (p.tom?`<rect x="-400" y="-300" width="2720" height="1700" fill="${p.tom[0]}" opacity="${p.tom[1]}"/>`:'');
+    (p.tom?`<rect x="-400" y="-300" width="2720" height="1700" fill="${p.tom[0]}" opacity="${p.tom[1]}" data-tom="1"/>`:'');
+  // fogo é luz: o escurecimento de noite ('tom') não cobre o fogo — máscara com o recorte das peças data-luz (acompanha a animação via <use>)
+  const luzes=[...g.querySelectorAll('[data-luz]')],toms=[...g.querySelectorAll('[data-tom]')];
+  if(luzes.length&&toms.length){const id='luz'+(++M._nl||(M._nl=1));
+    luzes.forEach((el,i)=>el.id=id+'_'+i);
+    const mk=document.createElementNS(NS,'g');
+    mk.innerHTML=`<defs><filter id="${id}f"><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter><mask id="${id}m" maskUnits="userSpaceOnUse" x="-400" y="-300" width="2720" height="1700"><rect x="-400" y="-300" width="2720" height="1700" fill="#fff"/><g filter="url(#${id}f)">${luzes.map((el,i)=>`<use href="#${id}_${i}"/>`).join('')}</g></mask></defs>`;
+    g.insertBefore(mk,g.firstChild);toms.forEach(t=>t.setAttribute('mask',`url(#${id}m)`))}
   M.cam.appendChild(g);M.g=g;M.atual=p.i;
   M.movs=[...g.querySelectorAll('[data-mv]')].map(el=>{const [dx,dy]=el.dataset.mv.split(',').map(Number);return{el,dx,dy,b:el.dataset.b||el.getAttribute('transform')||''}});
   M.vels=[...g.querySelectorAll('[data-vel]')].map(el=>({el,v:+el.dataset.vel,b:el.dataset.b||el.getAttribute('transform')||''}));
@@ -54,6 +61,8 @@ function animar(t,lt=t){
       case 'acenar':tr=`rotate(${(-12+16*S(t*TAU/1+ph)).toFixed(2)})`;break;
       case 'pular':tr=`translate(0 ${(-14*Math.abs(S(t*TAU/1.1+ph))).toFixed(2)})`;break;
       case 'balanco':tr=`translate(0 ${(-3-3*S(t*TAU/4.8+ph)).toFixed(2)})`;break;
+      case 'labareda':{const k=S(t*TAU*3.7+ph),k2=S(t*TAU*6.1+ph*1.7);tr=`scale(${(1-.05*k).toFixed(3)} ${(1+.13*k+.04*k2).toFixed(3)}) skewX(${(3*S(t*TAU*1.3+ph)).toFixed(2)})`;break}
+      case 'brasa':{const k=((t/2.6+ph)%1+1)%1;tr=`translate(${(12*S(t*2+ph*5)).toFixed(1)} ${(-160*k).toFixed(1)})`;el.setAttribute('opacity',Math.sin(Math.PI*k).toFixed(2));break}
       case 'chama':{const k=S(t*TAU*2.6+ph);tr=`scale(${(.96-.05*k).toFixed(3)} ${(.97+.14*k).toFixed(3)}) skewX(${(5*S(t*TAU*1.9+ph)).toFixed(2)})`;break}
       case 'fumaca':{const k=((t/5+ph)%1+1)%1;tr=`translate(${(70*k).toFixed(1)} ${(-420*k*q.esc).toFixed(1)}) scale(${(.5+2.1*k).toFixed(3)})`;
         el.setAttribute('opacity',(k<.15?k/.15*.55:.55*(1-(k-.15)/.85)).toFixed(3));break}

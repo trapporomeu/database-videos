@@ -1,0 +1,23 @@
+{
+  "_sobre": "Como é o fogo no canal de referência, medido quadro a quadro no MP4 1080p (Serra Pelada 21:00, galpão em chamas à noite; 3:30, fogueira com panela; Guerra do Paraguai 14:30, navio). 30/11/2026. Implementado no motor v9: peças fogo, fogo2 e fogueira.",
+  "forma": "Cada chama é uma 'língua' em forma de folha/gota: lados levemente convexos, ponta fina e um pouco inclinada, base arredondada escondida atrás de toras. Não é zigue-zague nem serrilhado.",
+  "camadas": [
+    {"camada": "fora (a mais alta, atrás, à esquerda)", "cor_na_tela": "#E46C30"},
+    {"camada": "meio (âmbar, deslocada para a direita, forma o 2º bico mais baixo)", "cor_na_tela": "#F0A848"},
+    {"camada": "miolo (creme, embaixo e à direita)", "cor_na_tela": "#FCE4AC"}
+  ],
+  "regras_de_cor": "Cores chapadas, sem degradê nem contorno; sem vermelho. O laranja fica sempre do mesmo lado (esquerda) e o âmbar/creme do outro em todas as chamas da cena.",
+  "proporcao": "altura ≈ 1,4 a 1,6 × largura total; chamas de alturas diferentes (70 a 140 px num galpão em 1080p), separadas por pequenos vãos",
+  "movimento": "Cada chama tremula sozinha (fase própria): altura oscila ±13–17 % a ~3,5–4 Hz (período de 7–9 quadros a 30 fps), com leve balanço lateral; movimento contínuo, sem trocar de desenho. Quando a cena abre, as chamas crescem do zero em ~0,7 s.",
+  "base": "Toras/vigas marrons arredondadas empilhadas (#6C4824, #5C4438, #7A5536), parte na frente das chamas; discos de brilho/fumaça baixos e translúcidos em marrom-âmbar (elipses sobrepostas, opacidade ~0,3).",
+  "luz": "À noite o fogo não escurece com a cena: as chamas ficam com a mesma cor do dia. Janelas acesas #F0A040; elipse de luz quente no chão.",
+  "brasas": "Pontinhos creme pequenos e esparsos subindo devagar.",
+  "fumaca": "Círculos cinza-escuros (noite) ou claros translúcidos (dia, fogueira) sobrepostos, subindo e crescendo em coluna.",
+  "no_motor": {
+    "fogo": "{t:'fogo', x, y, esc} — 3 línguas (central grande + 2 laterais), brilho, brasas",
+    "fogo2": "{t:'fogo2', x, y, esc, n:5, largura:300, altura:1, toras:true, fumaca:true, semente} — fileira de línguas sobre toras (telhado, barricada, galpão, navio)",
+    "fogueira": "{t:'fogueira', x, y, esc, panela} — toras cruzadas + fogo pequeno",
+    "noite": "o motor recorta o fogo (data-luz) do escurecimento 'tom' com uma máscara: o fogo continua aceso na noite",
+    "animacao": "labareda (altura ±15 % a 3,7 Hz + harmônica 6,1 Hz, balanço 1,3 Hz); brasa (sobe 160 px em 2,6 s)"
+  }
+}

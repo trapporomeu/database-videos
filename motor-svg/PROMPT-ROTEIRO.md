@@ -84,7 +84,7 @@ onde `[x,y]` é a posição do marcador na tela (projete com a mesma `bbox`).
 | Efeito | Peça | Como usar |
 |---|---|---|
 | Chuva | `{"t":"chuva2","chao":960}` | riscos finos quase verticais em 3 camadas + respingos; já escurece e acinzenta a cena (`escuro`, `forca`). Céu `nublado`, `sol:false`. Câmera continua andando. |
-| Fogo | `{"t":"fogo2","x":..,"y":..,"esc":1.2}` | chamas em 3 cores, brilho pulsando, faíscas e fumaça escura. À noite, some um `halo` laranja atrás. |
+| Fogo | `{"t":"fogo2","x":..,"y":..,"n":5,"largura":300}` (fileira sobre toras: telhado, barricada, navio) · `{"t":"fogo",...}` (foco pequeno) · `fogueira` | v9, medido (`fogo-medido.json`): línguas em folha com 3 cores chapadas (laranja à esquerda, âmbar, miolo creme), cada uma tremulando sozinha, toras na base, discos de brilho, brasas e fumaça. À noite o fogo fica aceso (não escurece com o `tom`). Nada de vermelho nem zigue-zague. |
 | Explosão | `{"t":"explosao","x":..,"y":..,"de":0.5}` + `cam.tremor:8,tremorEm:0.6` | clarão, anel, bolas de fumaça que crescem e sobem, estilhaços. Raro. |
 | Fumaça de canhão | `{"t":"fumacaCanhao","x":..,"y":..,"de":0.2,"per":1.6,"dir":1}` | bolas cinza-claras saindo da boca do cano (repete a cada `per`). |
 | Fumaça de chaminé | `{"t":"fumaca",...}` | contínua, bolas cinza subindo. |

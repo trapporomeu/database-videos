@@ -235,8 +235,22 @@ function paredeQuebrada(x,yb,w,h,cor){const r=U.rng(Math.floor(x*3+w));let d=`M$
   return `<path d="${d}" fill="${cor}"/><path d="M${x+w*.2},${yb} L${x+w*.2},${yb-h*.45} A${w*.08},${w*.08} 0 0 1 ${x+w*.36},${yb-h*.45} L${x+w*.36},${yb}Z" fill="#4A3326"/>`}
 function poeira(x,y,n=5,esp=120,cor='#E3D6BC'){let s='';for(let i=0;i<n;i++)s+=`<g transform="translate(${x+i*esp} ${y+(i%2)*16})"><g data-a="poeira" data-ph="${(i/n).toFixed(2)}"><circle r="${50+i%3*16}" fill="${cor}"/></g></g>`;return s}
 function fumaca(x,y,n=6,cor='#4A4440',esc=1){let s='';for(let i=0;i<n;i++)s+=`<g transform="translate(${x} ${y})"><g data-a="fumaca" data-ph="${(i/n).toFixed(2)}" data-esc="${esc}"><circle r="${(30+i%3*10)*esc}" fill="${cor}"/></g></g>`;return s}
-function fogo(x,y,e=1){return `<g transform="translate(${x} ${y}) scale(${e})"><circle cx="0" cy="-60" r="300" fill="url(#fireglow)"/>`+
-  [['-90,0 -66,-80 -42,-30 -18,-140 12,-44 34,-110 56,-36 84,-90 100,0','#D9602B',0],['-60,0 -40,-60 -18,-22 6,-96 30,-30 52,-66 68,0','#E8A13B',1],['-30,0 -14,-36 4,-14 20,-58 38,0','#F6D27A',2]].map(q=>`<g data-a="chama" data-ph="${q[2]*1.7}"><polygon points="${q[0]}" fill="${q[1]}"/></g>`).join('')+'</g>'}
+/* FOGO (v9, medido na referência — ver fogo-medido.json): línguas em forma de folha/gota com 3 cores chapadas aninhadas
+   (laranja #E46C30 por fora, âmbar #F0A848, miolo creme #FCE4AC), uma língua menor colada ao lado, cada uma tremulando
+   sozinha (~3,7 Hz, altura ±15 %); brilho baixo em elipse no chão; brasas claras subindo devagar. Sem vermelho, sem zigue-zague. */
+// cores ANTES do filtro de cor do vídeo (saturate 1.25 · contrast 1.04 · brightness .95): saem na tela como as medidas
+// #E46C30 / #F0A848 / #FCE4AC. Fogo é luz: o motor tira o fogo (data-luz) do escurecimento de noite ('tom') com uma máscara.
+const FOGO={fora:'#D87746',meio:'#EBB163',miolo:'#FFECBF'};
+function folhaFogo(w,h,tx,cor,dx=0){const f=n=>n.toFixed(1);
+  return `<path d="M${f(dx-w)},0 C${f(dx-w*1.02)},${f(-h*.3)} ${f(dx+tx-w*.3)},${f(-h*.62)} ${f(dx+tx)},${f(-h)} C${f(dx+tx+w*.12)},${f(-h*.66)} ${f(dx+w*1.02)},${f(-h*.34)} ${f(dx+w)},0 C${f(dx+w*.5)},${f(w*.18)} ${f(dx-w*.5)},${f(w*.18)} ${f(dx-w)},0Z" fill="${cor}"/>`}
+// língua = 3 folhas: laranja atrás (a mais alta), âmbar deslocada para um lado (forma o 2º bico), miolo creme por cima
+function lingua(x,w,h,ph,lado=1,P=FOGO){const L=.16*lado;
+  return `<g transform="translate(${x.toFixed(1)} 0)"><g data-a="labareda" data-ph="${ph.toFixed(2)}">`+
+    folhaFogo(w,h,L*w,P.fora)+folhaFogo(w*.78,h*.8,L*w*.7,P.meio,w*.32*lado)+folhaFogo(w*.4,h*.48,L*w*.4,P.miolo,w*.34*lado)+'</g></g>'}
+function brasas(n,larg,alt,seed){const r=U.rng(seed);let s='';for(let i=0;i<n;i++)s+=`<g data-a="brasa" data-ph="${r().toFixed(3)}"><circle cx="${((r()-.5)*larg).toFixed(0)}" cy="${(-alt*(.5+r()*.6)).toFixed(0)}" r="${(2+r()*2).toFixed(1)}" fill="#F6E2B8"/></g>`;return s}
+function fogo(x,y,e=1){const P=FOGO;return `<g data-luz="1" transform="translate(${x} ${y}) scale(${e})"><circle cx="0" cy="-70" r="240" fill="url(#fireglow)" opacity=".45"/>`+
+  `<ellipse cx="0" cy="6" rx="220" ry="50" fill="#A8703C" opacity=".3"/>`+
+  lingua(-66,44,120,1.3,1,P)+lingua(70,40,104,2.6,1,P)+lingua(0,62,180,0,1,P)+brasas(5,180,190,Math.round(x+y))+'</g>'}
 function chuva(n=90,seed=3){const r=U.rng(seed);let s='<g data-a="chuva">';for(let i=0;i<n;i++){const x=r()*2100-90,y=r()*1180-100;s+=`<line x1="${x.toFixed(0)}" y1="${y.toFixed(0)}" x2="${(x-4).toFixed(0)}" y2="${(y+34).toFixed(0)}" stroke="#E6ECEE" stroke-width="2" opacity=".55"/>`}return s+'</g>'}
 function navio(x,yb,esc=1,mv=null){const b=`translate(${x} ${yb}) scale(${esc})`;
   return `<g transform="${b}" data-b="${b}"${mv?` data-mv="${mv[0]},${mv[1]}"`:''}><path d="M-10,-60 L560,-60 L520,0 L30,0Z" fill="#2E2C2B"/>${R(-10,-64,570,6,'#E9E4D8')}${R(20,-24,500,5,'#A3503A')}${R(120,-104,260,40,'#EFE9DD')}${R(140,-94,240,4,'#C9C3B6')}${[150,190,230,270,310,350].map(q=>R(q,-88,18,16,'#3F4A55')).join('')}${R(220,-180,46,76,'#2E2C2B')}${R(220,-168,46,12,'#E8C56A')}${R(60,-200,4,140,'#3A3532')}${R(470,-190,4,130,'#3A3532')}<path d="M62,-198 L230,-110 M472,-188 L330,-110" stroke="#3A3532" stroke-width="1.5"/></g>`}
@@ -325,7 +339,7 @@ const ITENS={
   rato:e=>{const b=`translate(${e.x} ${e.y}) scale(${e.dir||1} 1)`;return `<g transform="${b}" data-b="${b}" data-mv="${(e.mv||[0,0]).join(',')}"><ellipse cx="0" cy="-7" rx="16" ry="7" fill="#5A4E44"/><circle cx="15" cy="-9" r="6" fill="#5A4E44"/><circle cx="12" cy="-15" r="3" fill="#7A6A5E"/><circle cx="20" cy="-8" r="1.6" fill="#C98A8A"/><path d="M-15 -6 Q-32 -2 -38 -12" stroke="#5A4E44" stroke-width="2.5" fill="none"/></g>`},
   letreiro:e=>`<g transform="translate(${e.x} ${e.y})">${R(-e.w/2,0,e.w,e.h||46,e.cor||'#EFE3C8')}${R(-e.w/2,(e.h||46)-5,e.w,5,'#000','opacity=".12"')}<text x="0" y="${(e.h||46)*.7}" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="${(e.h||46)*.58}" letter-spacing="2" fill="${e.corTexto||'#2B2420'}">${e.texto}</text></g>`,
   trouxa:e=>`<g transform="translate(${e.x} ${e.y})"><ellipse cx="0" cy="-${(e.r||22)*.8}" rx="${e.r||22}" ry="${(e.r||22)*.8}" fill="${e.cor||'#C9B79A'}"/><path d="M-6 -${(e.r||22)*1.5} l6 -8 l6 8z" fill="${U.shade(e.cor||'#C9B79A',-.2)}"/></g>`,
-  ret:e=>R(e.x,e.y,e.w,e.h,e.cor||'#000',e.extra||''), svg:e=>e.d, tom:e=>R(-400,-300,2720,1700,e.cor||'#000',`opacity="${e.op??.2}"`)
+  ret:e=>R(e.x,e.y,e.w,e.h,e.cor||'#000',e.extra||''), svg:e=>e.d, tom:e=>R(-400,-300,2720,1700,e.cor||'#000',`opacity="${e.op??.2}" data-tom="1"`)
 };
-global.BIB={U,PAL,pessoa,FUNDOS,ITENS,uid};
+global.BIB={U,PAL,pessoa,FUNDOS,ITENS,uid,lingua,brasas,FOGO};
 })(window);
