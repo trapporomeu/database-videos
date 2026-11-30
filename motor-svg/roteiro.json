@@ -49,7 +49,7 @@
      ]
     ]
    },
-   "dur": 8.444
+   "dur": 7.38
   },
   {
    "el": [
@@ -99,7 +99,7 @@
      ]
     ]
    },
-   "dur": 6.03
+   "dur": 3.233
   },
   {
    "el": [
@@ -152,11 +152,7 @@
      ]
     ]
    },
-   "pergunta": {
-    "texto": "UMA CIDADE INTEIRA <b>NO ESCURO</b>?",
-    "de": 0.3
-   },
-   "dur": 6.03
+   "dur": 3.233
   },
   {
    "el": [
@@ -206,7 +202,7 @@
      ]
     ]
    },
-   "dur": 6.03
+   "dur": 3.233
   },
   {
    "el": [
@@ -275,7 +271,7 @@
      ]
     ]
    },
-   "dur": 11.648
+   "dur": 5.33
   },
   {
    "el": [
@@ -346,7 +342,7 @@
      ]
     ]
    },
-   "dur": 4.516
+   "dur": 5.33
   },
   {
    "el": [
@@ -417,7 +413,7 @@
      ]
     ]
    },
-   "dur": 6.964
+   "dur": 3.57
   },
   {
    "el": [
@@ -464,101 +460,27 @@
      ]
     ]
    },
-   "pergunta": {
-    "texto": "UMA GUERRA POR CAUSA DE <b>UMA VACINA</b>?",
-    "de": 1.0
-   },
-   "dur": 7.506
+   "dur": 3.57
   },
   {
    "el": [
     {
-     "semente": 31,
-     "sol": [
-      1500,
-      220,
-      50
-     ],
-     "t": "fundo",
-     "nome": "porto"
-    },
-    {
-     "y": 900,
-     "t": "cais"
-    },
-    {
-     "x": 1100,
-     "y": 900,
-     "esc": 0.9,
-     "t": "navio"
-    },
-    {
-     "n": 7,
-     "x0": 100,
-     "x1": 1000,
-     "y": 960,
-     "h": 180,
-     "semente": 32,
-     "anda": true,
-     "dir": 1,
-     "sacos": 0.7,
-     "sujo": 0.4,
-     "t": "multidao"
-    }
-   ],
-   "cam": {
-    "z": [
-     1,
-     1.04
-    ],
-    "c": [
-     [
-      900,
-      560
-     ],
-     [
-      1000,
-      560
-     ]
-    ]
-   },
-   "dur": 7.167
-  },
-  {
-   "el": [
-    {
-     "semente": 40,
-     "lampioes": [
-      500,
-      1400
-     ],
-     "acesos": true,
+     "semente": 105,
+     "lampioes": [],
      "t": "fundo",
      "nome": "noite"
     },
     {
-     "x": 420,
-     "y": 780,
-     "esc": 0.95,
-     "t": "palacioCatete"
+     "x": 400,
+     "y": 1000,
+     "w": 1100,
+     "semente": 11,
+     "esc": 1.4,
+     "t": "barricada"
     },
     {
-     "n": 9,
-     "x0": 300,
-     "x1": 1700,
-     "y": 990,
-     "h": 170,
-     "semente": 41,
-     "dir": -1,
-     "uniforme": [
-      "#2F3D55",
-      "#E9E4D8",
-      "kepi"
-     ],
-     "fuzil": true,
-     "sinc": true,
-     "jx": 6,
-     "t": "multidao"
+     "d": "<g transform=\"translate(900 820) rotate(-12)\"><rect x=\"-260\" y=\"-26\" width=\"520\" height=\"52\" rx=\"10\" fill=\"#2E2A28\"/><circle cx=\"-260\" cy=\"0\" r=\"34\" fill=\"#2E2A28\"/></g>",
+     "t": "svg"
     },
     {
      "cor": "#101318",
@@ -568,8 +490,69 @@
    ],
    "cam": {
     "z": [
+     1.0,
+     1.1
+    ],
+    "c": [
+     [
+      960,
+      560
+     ],
+     [
+      900,
+      640
+     ]
+    ]
+   },
+   "pergunta": {
+    "texto": "COMO UM POSTE VIROU <b>CANHÃO</b>?",
+    "de": 0.2
+   },
+   "dur": 6.66
+  },
+  {
+   "el": [
+    {
+     "semente": 59,
+     "lampioes": [
+      400
+     ],
+     "t": "fundo",
+     "nome": "noite"
+    },
+    {
+     "x": 200,
+     "y": 1080,
+     "w": 900,
+     "semente": 7,
+     "esc": 1.4,
+     "t": "barricada"
+    },
+    {
+     "x": 1200,
+     "y": 1200,
+     "h": 860,
+     "dir": -1,
+     "braco": "erguido",
+     "fala": true,
+     "pele": "#6E4029",
+     "camisa": "#E4D9C2",
+     "calca": "#4A4540",
+     "cabelo": "#1D1714",
+     "suspensorio": true,
+     "chapeu": "palha",
+     "t": "pessoa"
+    },
+    {
+     "cor": "#2A2422",
+     "op": 0.14,
+     "t": "tom"
+    }
+   ],
+   "cam": {
+    "z": [
      1,
-     1.05
+     1.04
     ],
     "c": [
      [
@@ -582,7 +565,11 @@
      ]
     ]
    },
-   "dur": 7.167
+   "pergunta": {
+    "texto": "QUEM ERA <b>PRATA PRETA</b>?",
+    "de": 0.2
+   },
+   "dur": 5.86
   },
   {
    "el": [
@@ -686,9 +673,9 @@
    },
    "pergunta": {
     "texto": "COMO <b>461 PESSOAS</b> FORAM PARAR NO ACRE?",
-    "de": 0.6
+    "de": 0.2
    },
-   "dur": 7.167
+   "dur": 6.02
   },
   {
    "el": [
@@ -721,7 +708,55 @@
      ]
     ]
    },
-   "dur": 5.322
+   "pergunta": {
+    "texto": "FOI MESMO SÓ POR <b>UMA VACINA</b>?",
+    "de": 0.2
+   },
+   "dur": 3.49
+  },
+  {
+   "el": [
+    {
+     "semente": 63,
+     "ceu": "nublado",
+     "sol": false,
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "n": 5,
+     "x0": 300,
+     "x1": 1500,
+     "y": 950,
+     "h": 150,
+     "semente": 90,
+     "anda": true,
+     "dir": -1,
+     "mulheres": 0.4,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.04
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "pergunta": {
+    "texto": "E QUANDO A DOENÇA <b>VOLTOU</b>?",
+    "de": 0.2
+   },
+   "dur": 3.49
   },
   {
    "el": [
@@ -766,7 +801,7 @@
     ]
    },
    "transicao": "mergulho",
-   "dur": 5.322
+   "dur": 6.5
   },
   {
    "dur": 5.5,
@@ -847,7 +882,7 @@
    "dur": 4.6,
    "cartao": {
     "num": "I",
-    "titulo": "A cidade doente",
+    "titulo": "Rio de Janeiro, 1902",
     "ate": 3.9
    },
    "transicao": "corte"
@@ -907,7 +942,7 @@
      ]
     ]
    },
-   "dur": 3.974,
+   "dur": 2.833,
    "local": {
     "titulo": "Rio de Janeiro",
     "sub": "1902"
@@ -982,7 +1017,7 @@
      ]
     ]
    },
-   "dur": 3.974
+   "dur": 2.833
   },
   {
    "el": [
@@ -1051,7 +1086,7 @@
      ]
     ]
    },
-   "dur": 4.395
+   "dur": 2.833
   },
   {
    "el": [
@@ -1111,7 +1146,7 @@
      ]
     ]
    },
-   "dur": 8.137
+   "dur": 6.167
   },
   {
    "el": [
@@ -1171,7 +1206,7 @@
      ]
     ]
    },
-   "dur": 8.137
+   "dur": 6.167
   },
   {
    "el": [
@@ -1227,7 +1262,7 @@
      ]
     ]
    },
-   "dur": 8.137
+   "dur": 6.167
   },
   {
    "el": [
@@ -1282,7 +1317,7 @@
      ]
     ]
    },
-   "dur": 6.853
+   "dur": 5.05
   },
   {
    "el": [
@@ -1363,7 +1398,7 @@
      ]
     ]
    },
-   "dur": 6.853
+   "dur": 5.05
   },
   {
    "el": [
@@ -1413,7 +1448,7 @@
      ]
     ]
    },
-   "dur": 4.245
+   "dur": 3.33
   },
   {
    "el": [
@@ -1502,7 +1537,7 @@
      ]
     ]
    },
-   "dur": 4.245
+   "dur": 3.33
   },
   {
    "el": [
@@ -1561,7 +1596,7 @@
     "sub": "Apelido do porto do Rio",
     "de": 0.6
    },
-   "dur": 6.688
+   "dur": 6.45
   },
   {
    "el": [
@@ -1609,7 +1644,7 @@
      ]
     ]
    },
-   "dur": 6.688
+   "dur": 6.45
   },
   {
    "el": [
@@ -1682,7 +1717,7 @@
      ]
     ]
    },
-   "dur": 5.851
+   "dur": 4.033
   },
   {
    "el": [
@@ -1755,7 +1790,7 @@
      ]
     ]
    },
-   "dur": 5.851
+   "dur": 4.033
   },
   {
    "el": [
@@ -1799,7 +1834,7 @@
      ]
     ]
    },
-   "dur": 5.851
+   "dur": 4.033
   },
   {
    "el": [
@@ -1844,7 +1879,7 @@
      ]
     ]
    },
-   "dur": 2.763
+   "dur": 2.74
   },
   {
    "el": [
@@ -1922,7 +1957,7 @@
     "sup": "Rio de Janeiro",
     "titulo": "Febre amarela · Peste · Varíola"
    },
-   "dur": 5.251
+   "dur": 3.58
   },
   {
    "el": [
@@ -1987,7 +2022,7 @@
      ]
     ]
    },
-   "dur": 5.251
+   "dur": 3.58
   },
   {
    "el": [
@@ -2032,7 +2067,7 @@
      ]
     ]
    },
-   "dur": 5.251
+   "dur": 3.58
   },
   {
    "el": [
@@ -2077,7 +2112,7 @@
      ]
     ]
    },
-   "dur": 11.061
+   "dur": 7.49
   },
   {
    "el": [
@@ -2114,7 +2149,7 @@
      ]
     ]
    },
-   "dur": 11.061
+   "dur": 7.49
   },
   {
    "el": [
@@ -2205,7 +2240,7 @@
     "sub": "Quase mil mortos em 1902",
     "de": 0.6
    },
-   "dur": 6.968
+   "dur": 5.313
   },
   {
    "el": [
@@ -2257,7 +2292,7 @@
      ]
     ]
    },
-   "dur": 6.968
+   "dur": 5.313
   },
   {
    "el": [
@@ -2309,7 +2344,7 @@
      ]
     ]
    },
-   "dur": 6.968
+   "dur": 5.313
   },
   {
    "el": [
@@ -2375,7 +2410,7 @@
     "sub": "Demolido em 1893",
     "de": 0.6
    },
-   "dur": 7.54
+   "dur": 6.46
   },
   {
    "el": [
@@ -2460,7 +2495,7 @@
      ]
     ]
    },
-   "dur": 7.54
+   "dur": 6.46
   },
   {
    "el": [
@@ -2514,7 +2549,120 @@
     "funcao": "Prefeito do Rio (1892–1893)",
     "lado": "dir"
    },
-   "dur": 7.54
+   "dur": 6.46
+  },
+  {
+   "el": [
+    {
+     "semente": 4,
+     "casas": false,
+     "sol": [
+      1500,
+      180,
+      50
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "x": -200,
+     "y": 860,
+     "w": 900,
+     "h": 420,
+     "cor": "#E4D6BD",
+     "t": "parede"
+    },
+    {
+     "x": 1150,
+     "y": 860,
+     "w": 900,
+     "h": 330,
+     "cor": "#BE9D92",
+     "t": "parede"
+    },
+    {
+     "x": -100,
+     "y": 900,
+     "w": 900,
+     "t": "entulho"
+    },
+    {
+     "x": 1200,
+     "y": 900,
+     "w": 800,
+     "cor": "#B5A083",
+     "t": "entulho"
+    },
+    {
+     "x": 300,
+     "y": 820,
+     "n": 6,
+     "esp": 230,
+     "t": "poeira"
+    },
+    {
+     "x": 560,
+     "y": 1080,
+     "h": 520,
+     "dir": -1,
+     "pele": "#8A5438",
+     "camisa": "#E4D9C2",
+     "calca": "#5A5148",
+     "chapeu": "palha",
+     "braco": "picareta",
+     "fase": 0.0,
+     "suspensorio": true,
+     "sujo": 0.6,
+     "t": "pessoa"
+    },
+    {
+     "x": 1020,
+     "y": 1080,
+     "h": 520,
+     "dir": -1,
+     "pele": "#C68A62",
+     "camisa": "#C7D1D9",
+     "calca": "#5A5148",
+     "chapeu": "palha",
+     "braco": "picareta",
+     "fase": 1.7,
+     "suspensorio": false,
+     "sujo": 0.6,
+     "t": "pessoa"
+    },
+    {
+     "x": 1460,
+     "y": 1080,
+     "h": 520,
+     "dir": -1,
+     "pele": "#6E4029",
+     "camisa": "#F0ECE4",
+     "calca": "#5A5148",
+     "chapeu": "palha",
+     "braco": "picareta",
+     "fase": 3.4,
+     "suspensorio": true,
+     "sujo": 0.6,
+     "t": "pessoa"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.04
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 6.82
   },
   {
    "el": [
@@ -2571,7 +2719,70 @@
      ]
     ]
    },
-   "dur": 5.487
+   "dur": 4.6,
+   "cartao": {
+    "num": "II",
+    "titulo": "O bota-abaixo",
+    "ate": 3.9
+   },
+   "transicao": "corte"
+  },
+  {
+   "el": [
+    {
+     "semente": 60,
+     "horizonte": 520,
+     "base": 700,
+     "casas": false,
+     "sol": [
+      1500,
+      200,
+      54
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "x": 520,
+     "y": 760,
+     "w": 900,
+     "t": "palacio"
+    },
+    {
+     "x": 470,
+     "y": 760,
+     "t": "mastro"
+    },
+    {
+     "n": 8,
+     "x0": 200,
+     "x1": 1700,
+     "y": 900,
+     "h": 120,
+     "semente": 13,
+     "dir": 1,
+     "elite": 0.6,
+     "mulheres": 0.3,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.04
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 5.49
   },
   {
    "el": [
@@ -2632,7 +2843,7 @@
     "funcao": "Presidente da República (1902–1906)",
     "lado": "esq"
    },
-   "dur": 5.487
+   "dur": 5.49
   },
   {
    "el": [
@@ -2667,7 +2878,7 @@
     "sub": "O plano de Rodrigues Alves",
     "de": 0.6
    },
-   "dur": 8.398
+   "dur": 6.57
   },
   {
    "el": [
@@ -2721,7 +2932,7 @@
      ]
     ]
    },
-   "dur": 8.398
+   "dur": 6.57
   },
   {
    "el": [
@@ -2779,99 +2990,7 @@
      ]
     ]
    },
-   "dur": 8.743
-  },
-  {
-   "el": [
-    {
-     "semente": 52,
-     "casas": false,
-     "sol": [
-      1600,
-      200,
-      52
-     ],
-     "t": "fundo",
-     "nome": "cidade"
-    },
-    {
-     "y": 780,
-     "semente": 53,
-     "x0": -120,
-     "x1": 600,
-     "t": "casario"
-    },
-    {
-     "x": 820,
-     "y": 780,
-     "w": 420,
-     "h": 230,
-     "cor": "#E4D6BD",
-     "t": "parede"
-    },
-    {
-     "x": 1340,
-     "y": 780,
-     "w": 320,
-     "h": 190,
-     "cor": "#BE9D92",
-     "t": "parede"
-    },
-    {
-     "x": 1700,
-     "y": 780,
-     "w": 320,
-     "h": 250,
-     "cor": "#BAA6BB",
-     "t": "parede"
-    },
-    {
-     "x": 780,
-     "y": 820,
-     "w": 520,
-     "t": "entulho"
-    },
-    {
-     "x": 760,
-     "y": 1020,
-     "h": 580,
-     "dir": 1,
-     "braco": "segurar",
-     "item": "<rect x=\"-6\" y=\"40\" width=\"44\" height=\"34\" fill=\"#EFE3C8\" transform=\"rotate(-10)\"/>",
-     "pele": "#EBC4A0",
-     "paleto": "#2F2A27",
-     "camisa": "#F0ECE4",
-     "calca": "#2F2A27",
-     "cabelo": "#B7AFA6",
-     "barba": true,
-     "bigode": true,
-     "chapeu": "cartola",
-     "t": "pessoa"
-    }
-   ],
-   "cam": {
-    "z": [
-     1,
-     1.03
-    ],
-    "c": [
-     [
-      960,
-      540
-     ],
-     [
-      960,
-      540
-     ]
-    ]
-   },
-   "dur": 4.6,
-   "cartao": {
-    "num": "II",
-    "titulo": "O bota-abaixo",
-    "ate": 3.9
-   },
-   "transicao": "corte"
+   "dur": 7.38
   },
   {
    "el": [
@@ -2962,7 +3081,7 @@
     "funcao": "Prefeito do Rio de Janeiro",
     "lado": "dir"
    },
-   "dur": 6.48
+   "dur": 6.26
   },
   {
    "el": [
@@ -3015,7 +3134,7 @@
      ]
     ]
    },
-   "dur": 5.695
+   "dur": 4.05
   },
   {
    "el": [
@@ -3080,7 +3199,7 @@
     "titulo": "Paris",
     "sub": "Modelo da reforma"
    },
-   "dur": 5.695
+   "dur": 4.05
   },
   {
    "el": [
@@ -3167,7 +3286,7 @@
      ]
     ]
    },
-   "dur": 8.592
+   "dur": 5.21
   },
   {
    "el": [
@@ -3222,7 +3341,7 @@
     "titulo": "Paris",
     "sub": "Os bulevares de Haussmann"
    },
-   "dur": 8.592
+   "dur": 5.21
   },
   {
    "el": [
@@ -3372,7 +3491,7 @@
      ]
     ]
    },
-   "dur": 3.038
+   "dur": 2.74
   },
   {
    "el": [
@@ -3485,7 +3604,7 @@
      ]
     ]
    },
-   "dur": 5.237
+   "dur": 4.13
   },
   {
    "el": [
@@ -3556,7 +3675,7 @@
      ]
     ]
    },
-   "dur": 5.237
+   "dur": 4.13
   },
   {
    "el": [
@@ -3603,7 +3722,7 @@
      ]
     ]
    },
-   "dur": 4.097
+   "dur": 3.38
   },
   {
    "el": [
@@ -3670,7 +3789,7 @@
     "sub": "Os decretos de Pereira Passos",
     "de": 0.6
    },
-   "dur": 8.44
+   "dur": 6.165
   },
   {
    "el": [
@@ -3732,7 +3851,7 @@
      ]
     ]
    },
-   "dur": 8.44
+   "dur": 6.165
   },
   {
    "el": [
@@ -3801,7 +3920,7 @@
      ]
     ]
    },
-   "dur": 8.44
+   "dur": 6.165
   },
   {
    "el": [
@@ -3848,7 +3967,7 @@
      ]
     ]
    },
-   "dur": 8.44
+   "dur": 6.165
   },
   {
    "el": [
@@ -3904,7 +4023,7 @@
      ]
     ]
    },
-   "dur": 5.666
+   "dur": 4.37
   },
   {
    "el": [
@@ -3960,7 +4079,7 @@
      ]
     ]
    },
-   "dur": 5.666
+   "dur": 4.37
   },
   {
    "el": [
@@ -4020,7 +4139,7 @@
      ]
     ]
    },
-   "dur": 8.182
+   "dur": 6.407
   },
   {
    "el": [
@@ -4080,7 +4199,7 @@
      ]
     ]
    },
-   "dur": 8.182
+   "dur": 6.407
   },
   {
    "el": [
@@ -4143,7 +4262,66 @@
     "titulo": "Morro da Favella",
     "sub": "Hoje, Morro da Providência"
    },
-   "dur": 8.182
+   "dur": 6.407
+  },
+  {
+   "el": [
+    {
+     "semente": 71,
+     "casas": false,
+     "mata": false,
+     "horizonte": 640,
+     "base": 980,
+     "amp": 320,
+     "sol": [
+      1500,
+      170,
+      50
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "d": "<g transform=\"translate(500 720)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#B89463\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(585 624)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#A88A6A\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(670 528)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#C9A97A\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(755 612)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#8A7A62\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(840 516)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#B89463\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(925 600)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#A88A6A\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(1010 504)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#C9A97A\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(1095 408)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#8A7A62\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(1180 492)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#B89463\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(1265 396)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#A88A6A\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(1350 480)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#C9A97A\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g><g transform=\"translate(1435 384)\"><rect x=\"0\" y=\"-56\" width=\"76\" height=\"56\" fill=\"#8A7A62\"/><polygon points=\"-6,-56 38,-84 82,-56\" fill=\"#7A6A5A\"/><rect x=\"28\" y=\"-34\" width=\"16\" height=\"34\" fill=\"#4A3326\"/></g>",
+     "t": "svg"
+    },
+    {
+     "x": 900,
+     "y": 220,
+     "n": 4,
+     "t": "passaros"
+    },
+    {
+     "n": 5,
+     "x0": 200,
+     "x1": 900,
+     "y": 1010,
+     "h": 160,
+     "semente": 72,
+     "anda": true,
+     "dir": 1,
+     "sacos": 0.5,
+     "mulheres": 0.5,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.04,
+     1.12
+    ],
+    "c": [
+     [
+      1000,
+      600
+     ],
+     [
+      1100,
+      520
+     ]
+    ]
+   },
+   "dur": 6.98
   },
   {
    "el": [
@@ -4234,7 +4412,7 @@
     "titulo": "Avenida Central",
     "sub": "Hoje, Avenida Rio Branco"
    },
-   "dur": 10.796
+   "dur": 7.54
   },
   {
    "el": [
@@ -4291,7 +4469,7 @@
     "funcao": "Engenheiro da Avenida Central",
     "lado": "dir"
    },
-   "dur": 6.703
+   "dur": 4.593
   },
   {
    "el": [
@@ -4344,7 +4522,7 @@
     "sub": "Inaugurada em 7/9/1904",
     "de": 0.6
    },
-   "dur": 6.703
+   "dur": 4.593
   },
   {
    "el": [
@@ -4407,7 +4585,7 @@
      ]
     ]
    },
-   "dur": 6.703
+   "dur": 4.593
   },
   {
    "el": [
@@ -4462,7 +4640,7 @@
      ]
     ]
    },
-   "dur": 6.116
+   "dur": 4.513
   },
   {
    "el": [
@@ -4518,7 +4696,7 @@
      ]
     ]
    },
-   "dur": 6.116
+   "dur": 4.513
   },
   {
    "el": [
@@ -4574,7 +4752,7 @@
     "titulo": "Theatro Municipal",
     "sub": "Obras a partir de 1905"
    },
-   "dur": 6.116
+   "dur": 4.513
   },
   {
    "el": [
@@ -4653,7 +4831,129 @@
      ]
     ]
    },
-   "dur": 8.701
+   "dur": 6.9
+  },
+  {
+   "el": [
+    {
+     "parede": "#E3DCC8",
+     "lambri": "#7A8F84",
+     "piso": "#8A6A4A",
+     "t": "fundo",
+     "nome": "interior"
+    },
+    {
+     "x": 120,
+     "y": 860,
+     "w": 300,
+     "h": 480,
+     "t": "estante"
+    },
+    {
+     "x": 700,
+     "y": 780,
+     "w": 700,
+     "cor": "#E9E4D8",
+     "t": "mesa"
+    },
+    {
+     "d": "<g transform=\"translate(820 740)\"><rect x=\"0\" y=\"-60\" width=\"20\" height=\"60\" fill=\"#9DB4BE\" opacity=\".8\"/><rect x=\"40\" y=\"-80\" width=\"24\" height=\"80\" fill=\"#C9DDE0\" opacity=\".8\"/><circle cx=\"140\" cy=\"-30\" r=\"30\" fill=\"#9DB4BE\" opacity=\".7\"/><rect x=\"200\" y=\"-120\" width=\"16\" height=\"120\" fill=\"#3A3532\"/><rect x=\"180\" y=\"-140\" width=\"56\" height=\"26\" fill=\"#3A3532\"/></g>",
+     "t": "svg"
+    },
+    {
+     "x": 1500,
+     "y": 1100,
+     "h": 620,
+     "dir": -1,
+     "braco": "segurar",
+     "cls": "balanco",
+     "pele": "#E1B38A",
+     "paleto": "#3F3B38",
+     "camisa": "#F0ECE4",
+     "calca": "#3A3632",
+     "cabelo": "#2A1E18",
+     "bigode": true,
+     "t": "pessoa"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.04
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 3.77
+  },
+  {
+   "el": [
+    {
+     "parede": "#E3DCC8",
+     "lambri": "#7A8F84",
+     "piso": "#8A6A4A",
+     "t": "fundo",
+     "nome": "interior"
+    },
+    {
+     "x": 120,
+     "y": 860,
+     "w": 300,
+     "h": 480,
+     "t": "estante"
+    },
+    {
+     "x": 700,
+     "y": 780,
+     "w": 700,
+     "cor": "#E9E4D8",
+     "t": "mesa"
+    },
+    {
+     "d": "<g transform=\"translate(820 740)\"><rect x=\"0\" y=\"-60\" width=\"20\" height=\"60\" fill=\"#9DB4BE\" opacity=\".8\"/><rect x=\"40\" y=\"-80\" width=\"24\" height=\"80\" fill=\"#C9DDE0\" opacity=\".8\"/><circle cx=\"140\" cy=\"-30\" r=\"30\" fill=\"#9DB4BE\" opacity=\".7\"/><rect x=\"200\" y=\"-120\" width=\"16\" height=\"120\" fill=\"#3A3532\"/><rect x=\"180\" y=\"-140\" width=\"56\" height=\"26\" fill=\"#3A3532\"/></g>",
+     "t": "svg"
+    },
+    {
+     "x": 1500,
+     "y": 1100,
+     "h": 620,
+     "dir": -1,
+     "braco": "segurar",
+     "cls": "balanco",
+     "pele": "#E1B38A",
+     "paleto": "#3F3B38",
+     "camisa": "#F0ECE4",
+     "calca": "#3A3632",
+     "cabelo": "#2A1E18",
+     "bigode": true,
+     "t": "pessoa"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.42,
+     1.47
+    ],
+    "c": [
+     [
+      1290,
+      660
+     ],
+     [
+      1350,
+      660
+     ]
+    ]
+   },
+   "dur": 3.77
   },
   {
    "el": [
@@ -4717,7 +5017,7 @@
    "dur": 4.6,
    "cartao": {
     "num": "III",
-    "titulo": "O general mata-mosquitos",
+    "titulo": "O mata-mosquitos",
     "ate": 3.9
    },
    "transicao": "corte"
@@ -4781,68 +5081,7 @@
      ]
     ]
    },
-   "dur": 5.186
-  },
-  {
-   "el": [
-    {
-     "parede": "#E3DCC8",
-     "lambri": "#7A8F84",
-     "piso": "#8A6A4A",
-     "t": "fundo",
-     "nome": "interior"
-    },
-    {
-     "x": 120,
-     "y": 860,
-     "w": 300,
-     "h": 480,
-     "t": "estante"
-    },
-    {
-     "x": 700,
-     "y": 780,
-     "w": 700,
-     "cor": "#E9E4D8",
-     "t": "mesa"
-    },
-    {
-     "d": "<g transform=\"translate(820 740)\"><rect x=\"0\" y=\"-60\" width=\"20\" height=\"60\" fill=\"#9DB4BE\" opacity=\".8\"/><rect x=\"40\" y=\"-80\" width=\"24\" height=\"80\" fill=\"#C9DDE0\" opacity=\".8\"/><circle cx=\"140\" cy=\"-30\" r=\"30\" fill=\"#9DB4BE\" opacity=\".7\"/><rect x=\"200\" y=\"-120\" width=\"16\" height=\"120\" fill=\"#3A3532\"/><rect x=\"180\" y=\"-140\" width=\"56\" height=\"26\" fill=\"#3A3532\"/></g>",
-     "t": "svg"
-    },
-    {
-     "x": 1500,
-     "y": 1100,
-     "h": 620,
-     "dir": -1,
-     "braco": "segurar",
-     "cls": "balanco",
-     "pele": "#E1B38A",
-     "paleto": "#3F3B38",
-     "camisa": "#F0ECE4",
-     "calca": "#3A3632",
-     "cabelo": "#2A1E18",
-     "bigode": true,
-     "t": "pessoa"
-    }
-   ],
-   "cam": {
-    "z": [
-     1.42,
-     1.47
-    ],
-    "c": [
-     [
-      1290,
-      660
-     ],
-     [
-      1350,
-      660
-     ]
-    ]
-   },
-   "dur": 5.186
+   "dur": 8.18
   },
   {
    "el": [
@@ -4904,7 +5143,7 @@
     "funcao": "Diretor-geral de Saúde Pública",
     "lado": "esq"
    },
-   "dur": 3.422
+   "dur": 2.98
   },
   {
    "el": [
@@ -4990,7 +5229,7 @@
      ]
     ]
    },
-   "dur": 8.643
+   "dur": 6.73
   },
   {
    "el": [
@@ -5059,7 +5298,7 @@
     "titulo": "Manguinhos",
     "sub": "Instituto Soroterápico"
    },
-   "dur": 8.643
+   "dur": 6.73
   },
   {
    "el": [
@@ -5118,7 +5357,7 @@
     "sup": "Março de 1903",
     "titulo": "Guerra às epidemias"
    },
-   "dur": 9.474
+   "dur": 7.14
   },
   {
    "el": [
@@ -5159,7 +5398,7 @@
     "sub": "Carlos Finlay, Cuba",
     "de": 0.6
    },
-   "dur": 15.511
+   "dur": 11.01
   },
   {
    "el": [
@@ -5206,7 +5445,7 @@
      ]
     ]
    },
-   "dur": 15.511
+   "dur": 11.01
   },
   {
    "el": [
@@ -5265,7 +5504,7 @@
      ]
     ]
    },
-   "dur": 6.725
+   "dur": 4.487
   },
   {
    "el": [
@@ -5351,7 +5590,7 @@
      ]
     ]
    },
-   "dur": 6.725
+   "dur": 4.487
   },
   {
    "el": [
@@ -5443,7 +5682,7 @@
      ]
     ]
    },
-   "dur": 6.725
+   "dur": 4.487
   },
   {
    "el": [
@@ -5513,7 +5752,7 @@
      ]
     ]
    },
-   "dur": 7.936
+   "dur": 5.847
   },
   {
    "el": [
@@ -5561,7 +5800,7 @@
      ]
     ]
    },
-   "dur": 7.936
+   "dur": 5.847
   },
   {
    "el": [
@@ -5596,7 +5835,235 @@
      ]
     ]
    },
-   "dur": 7.936
+   "dur": 5.847
+  },
+  {
+   "el": [
+    {
+     "cor": "#EFE3C8",
+     "t": "fundo",
+     "nome": "liso"
+    },
+    {
+     "d": "<rect x=\"300\" y=\"80\" width=\"1320\" height=\"900\" fill=\"none\" stroke=\"#2A2420\" stroke-width=\"6\"/><text x=\"960\" y=\"170\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"64\" fill=\"#2A2420\">O GENERAL MATA-MOSQUITOS</text>",
+     "t": "svg"
+    },
+    {
+     "x": 960,
+     "y": 900,
+     "h": 560,
+     "dir": 1,
+     "paleto": "#2F3D55",
+     "camisa": "#2F3D55",
+     "calca": "#E9E4D8",
+     "chapeu": "kepi",
+     "braco": "apontar",
+     "bigode": true,
+     "pele": "#E1B38A",
+     "cabelo": "#2A1E18",
+     "t": "pessoa"
+    },
+    {
+     "n": 6,
+     "x0": 420,
+     "x1": 780,
+     "y": 920,
+     "h": 220,
+     "semente": 40,
+     "dir": 1,
+     "anda": true,
+     "uniforme": [
+      "#E9E4D8",
+      "#E9E4D8",
+      "kepi"
+     ],
+     "sinc": true,
+     "vel": 0,
+     "t": "multidao"
+    },
+    {
+     "cor": "#5A4A30",
+     "op": 0.12,
+     "t": "tom"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.02,
+     1.08
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 7.54
+  },
+  {
+   "el": [
+    {
+     "semente": 23,
+     "postes": [
+      400,
+      1500
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "n": 5,
+     "x0": -400,
+     "x1": 300,
+     "y": 960,
+     "h": 160,
+     "semente": 74,
+     "anda": true,
+     "dir": 1,
+     "uniforme": [
+      "#E9E4D8",
+      "#E9E4D8",
+      "kepi"
+     ],
+     "sinc": true,
+     "t": "multidao"
+    },
+    {
+     "n": 9,
+     "x0": 700,
+     "x1": 1850,
+     "y": 930,
+     "h": 150,
+     "semente": 75,
+     "braco": "cruzado",
+     "dir": -1,
+     "mulheres": 0.4,
+     "fala": 0.5,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.05
+    ],
+    "c": [
+     [
+      1100,
+      560
+     ],
+     [
+      900,
+      560
+     ]
+    ]
+   },
+   "dur": 4.33
+  },
+  {
+   "el": [
+    {
+     "cor": "#BE9D92",
+     "y": 1180,
+     "vaos": [
+      {
+       "tipo": "janela",
+       "x": 600,
+       "w": 240,
+       "y": 150
+      },
+      {
+       "tipo": "janela",
+       "x": 1400,
+       "w": 240,
+       "y": 150
+      }
+     ],
+     "t": "fachada"
+    },
+    {
+     "n": 6,
+     "x0": 380,
+     "x1": 1540,
+     "y": 1180,
+     "h": 600,
+     "semente": 76,
+     "braco": "mix",
+     "dir": 1,
+     "mulheres": 0.4,
+     "fala": 0.6,
+     "jx": 40,
+     "yv": 30,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.02,
+     1.06
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 4.33
+  },
+  {
+   "el": [
+    {
+     "cor": "#1E2C48",
+     "t": "fundo",
+     "nome": "liso"
+    },
+    {
+     "dados": [
+      [
+       "1902",
+       984
+      ],
+      [
+       "1903",
+       584
+      ],
+      [
+       "1904",
+       48
+      ]
+     ],
+     "titulo": "MORTES POR FEBRE AMARELA NO RIO",
+     "destaque": 2,
+     "t": "barras"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.03
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 12.66
   },
   {
    "el": [
@@ -5681,7 +6148,183 @@
      ]
     ]
    },
-   "dur": 4.478
+   "dur": 5.14
+  },
+  {
+   "el": [
+    {
+     "semente": 20,
+     "casas": false,
+     "mata": false,
+     "nuvens": false,
+     "sol": false,
+     "altCasas": [
+      240,
+      300
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "cor": "#C9B48E",
+     "y": 1180,
+     "vaos": [
+      {
+       "tipo": "porta",
+       "x": 300,
+       "w": 260
+      },
+      {
+       "tipo": "porta",
+       "x": 1600,
+       "w": 260
+      }
+     ],
+     "t": "fachada"
+    },
+    {
+     "x": 960,
+     "y": 900,
+     "n": 4,
+     "esc": 2.2,
+     "t": "gaiola"
+    },
+    {
+     "x": -100,
+     "y": 1060,
+     "mv": [
+      900,
+      0
+     ],
+     "t": "rato"
+    },
+    {
+     "x": -260,
+     "y": 1080,
+     "mv": [
+      1000,
+      0
+     ],
+     "t": "rato"
+    },
+    {
+     "x": 2000,
+     "y": 1050,
+     "mv": [
+      -800,
+      0
+     ],
+     "t": "rato"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.06
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 4.6,
+   "cartao": {
+    "num": "IV",
+    "titulo": "300 réis por rato",
+    "ate": 3.9
+   },
+   "transicao": "corte"
+  },
+  {
+   "el": [
+    {
+     "semente": 20,
+     "casas": false,
+     "mata": false,
+     "nuvens": false,
+     "sol": false,
+     "altCasas": [
+      240,
+      300
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "cor": "#C9B48E",
+     "y": 1180,
+     "vaos": [
+      {
+       "tipo": "porta",
+       "x": 300,
+       "w": 260
+      },
+      {
+       "tipo": "porta",
+       "x": 1600,
+       "w": 260
+      }
+     ],
+     "t": "fachada"
+    },
+    {
+     "x": 960,
+     "y": 900,
+     "n": 4,
+     "esc": 2.2,
+     "t": "gaiola"
+    },
+    {
+     "x": -100,
+     "y": 1060,
+     "mv": [
+      900,
+      0
+     ],
+     "t": "rato"
+    },
+    {
+     "x": -260,
+     "y": 1080,
+     "mv": [
+      1000,
+      0
+     ],
+     "t": "rato"
+    },
+    {
+     "x": 2000,
+     "y": 1050,
+     "mv": [
+      -800,
+      0
+     ],
+     "t": "rato"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.06
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 6.41
   },
   {
    "el": [
@@ -5756,7 +6399,7 @@
     "sub": "A caçada contra a peste",
     "de": 0.6
    },
-   "dur": 4.478
+   "dur": 6.41
   },
   {
    "el": [
@@ -5819,7 +6462,7 @@
      ]
     ]
    },
-   "dur": 9.607
+   "dur": 6.74
   },
   {
    "el": [
@@ -5879,7 +6522,7 @@
     "sup": "Jornal do Brasil",
     "titulo": "11 de agosto de 1904"
    },
-   "dur": 7.158
+   "dur": 5.29
   },
   {
    "el": [
@@ -5935,235 +6578,7 @@
      ]
     ]
    },
-   "dur": 7.158
-  },
-  {
-   "el": [
-    {
-     "cor": "#EFE3C8",
-     "t": "fundo",
-     "nome": "liso"
-    },
-    {
-     "d": "<rect x=\"300\" y=\"80\" width=\"1320\" height=\"900\" fill=\"none\" stroke=\"#2A2420\" stroke-width=\"6\"/><text x=\"960\" y=\"170\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"64\" fill=\"#2A2420\">O GENERAL MATA-MOSQUITOS</text>",
-     "t": "svg"
-    },
-    {
-     "x": 960,
-     "y": 900,
-     "h": 560,
-     "dir": 1,
-     "paleto": "#2F3D55",
-     "camisa": "#2F3D55",
-     "calca": "#E9E4D8",
-     "chapeu": "kepi",
-     "braco": "apontar",
-     "bigode": true,
-     "pele": "#E1B38A",
-     "cabelo": "#2A1E18",
-     "t": "pessoa"
-    },
-    {
-     "n": 6,
-     "x0": 420,
-     "x1": 780,
-     "y": 920,
-     "h": 220,
-     "semente": 40,
-     "dir": 1,
-     "anda": true,
-     "uniforme": [
-      "#E9E4D8",
-      "#E9E4D8",
-      "kepi"
-     ],
-     "sinc": true,
-     "vel": 0,
-     "t": "multidao"
-    },
-    {
-     "cor": "#5A4A30",
-     "op": 0.12,
-     "t": "tom"
-    }
-   ],
-   "cam": {
-    "z": [
-     1.02,
-     1.08
-    ],
-    "c": [
-     [
-      960,
-      540
-     ],
-     [
-      960,
-      540
-     ]
-    ]
-   },
-   "dur": 11.281
-  },
-  {
-   "el": [
-    {
-     "semente": 23,
-     "postes": [
-      400,
-      1500
-     ],
-     "t": "fundo",
-     "nome": "cidade"
-    },
-    {
-     "n": 5,
-     "x0": -400,
-     "x1": 300,
-     "y": 960,
-     "h": 160,
-     "semente": 74,
-     "anda": true,
-     "dir": 1,
-     "uniforme": [
-      "#E9E4D8",
-      "#E9E4D8",
-      "kepi"
-     ],
-     "sinc": true,
-     "t": "multidao"
-    },
-    {
-     "n": 9,
-     "x0": 700,
-     "x1": 1850,
-     "y": 930,
-     "h": 150,
-     "semente": 75,
-     "braco": "cruzado",
-     "dir": -1,
-     "mulheres": 0.4,
-     "fala": 0.5,
-     "t": "multidao"
-    }
-   ],
-   "cam": {
-    "z": [
-     1,
-     1.05
-    ],
-    "c": [
-     [
-      1100,
-      560
-     ],
-     [
-      900,
-      560
-     ]
-    ]
-   },
-   "dur": 5.727
-  },
-  {
-   "el": [
-    {
-     "cor": "#BE9D92",
-     "y": 1180,
-     "vaos": [
-      {
-       "tipo": "janela",
-       "x": 600,
-       "w": 240,
-       "y": 150
-      },
-      {
-       "tipo": "janela",
-       "x": 1400,
-       "w": 240,
-       "y": 150
-      }
-     ],
-     "t": "fachada"
-    },
-    {
-     "n": 6,
-     "x0": 380,
-     "x1": 1540,
-     "y": 1180,
-     "h": 600,
-     "semente": 76,
-     "braco": "mix",
-     "dir": 1,
-     "mulheres": 0.4,
-     "fala": 0.6,
-     "jx": 40,
-     "yv": 30,
-     "t": "multidao"
-    }
-   ],
-   "cam": {
-    "z": [
-     1.02,
-     1.06
-    ],
-    "c": [
-     [
-      960,
-      540
-     ],
-     [
-      960,
-      540
-     ]
-    ]
-   },
-   "dur": 5.727
-  },
-  {
-   "el": [
-    {
-     "cor": "#1E2C48",
-     "t": "fundo",
-     "nome": "liso"
-    },
-    {
-     "dados": [
-      [
-       "1902",
-       984
-      ],
-      [
-       "1903",
-       584
-      ],
-      [
-       "1904",
-       48
-      ]
-     ],
-     "titulo": "MORTES POR FEBRE AMARELA NO RIO",
-     "destaque": 2,
-     "t": "barras"
-    }
-   ],
-   "cam": {
-    "z": [
-     1,
-     1.03
-    ],
-    "c": [
-     [
-      960,
-      540
-     ],
-     [
-      960,
-      540
-     ]
-    ]
-   },
-   "dur": 16.2
+   "dur": 5.29
   },
   {
    "el": [
@@ -6226,7 +6641,7 @@
      ]
     ]
    },
-   "dur": 5.818
+   "dur": 4.77
   },
   {
    "el": [
@@ -6264,7 +6679,7 @@
     ]
    },
    "transicao": "mergulho",
-   "dur": 5.818
+   "dur": 4.77
   },
   {
    "el": [
@@ -6330,8 +6745,8 @@
    },
    "dur": 4.6,
    "cartao": {
-    "num": "IV",
-    "titulo": "A lei",
+    "num": "V",
+    "titulo": "A varíola",
     "ate": 3.9
    },
    "transicao": "corte"
@@ -6398,7 +6813,7 @@
      ]
     ]
    },
-   "dur": 4.215
+   "dur": 4.1
   },
   {
    "el": [
@@ -6513,7 +6928,7 @@
     "sup": "Varíola no Rio · 1904",
     "titulo": "Cerca de 3.500 mortos"
    },
-   "dur": 3.759
+   "dur": 3.01
   },
   {
    "el": [
@@ -6559,7 +6974,7 @@
      ]
     ]
    },
-   "dur": 3.759
+   "dur": 3.01
   },
   {
    "el": [
@@ -6597,7 +7012,7 @@
      ]
     ]
    },
-   "dur": 7.754
+   "dur": 6.167
   },
   {
    "el": [
@@ -6639,7 +7054,7 @@
      ]
     ]
    },
-   "dur": 7.754
+   "dur": 6.167
   },
   {
    "el": [
@@ -6681,7 +7096,7 @@
      ]
     ]
    },
-   "dur": 7.754
+   "dur": 6.167
   },
   {
    "el": [
@@ -6713,7 +7128,7 @@
      ]
     ]
    },
-   "dur": 6.958
+   "dur": 4.37
   },
   {
    "el": [
@@ -6766,7 +7181,7 @@
      ]
     ]
    },
-   "dur": 6.958
+   "dur": 4.37
   },
   {
    "el": [
@@ -6829,7 +7244,7 @@
     "sub": "Edward Jenner, 1796",
     "de": 0.6
    },
-   "dur": 7.339
+   "dur": 5.793
   },
   {
    "el": [
@@ -6887,7 +7302,7 @@
      ]
     ]
    },
-   "dur": 7.339
+   "dur": 5.793
   },
   {
    "el": [
@@ -6938,7 +7353,7 @@
      ]
     ]
    },
-   "dur": 7.339
+   "dur": 5.793
   },
   {
    "el": [
@@ -7001,7 +7416,7 @@
      ]
     ]
    },
-   "dur": 6.368
+   "dur": 5.01
   },
   {
    "el": [
@@ -7054,7 +7469,7 @@
      ]
     ]
    },
-   "dur": 6.368
+   "dur": 5.01
   },
   {
    "el": [
@@ -7125,7 +7540,7 @@
      ]
     ]
    },
-   "dur": 11.912
+   "dur": 7.18
   },
   {
    "el": [
@@ -7196,7 +7611,7 @@
      ]
     ]
    },
-   "dur": 11.912
+   "dur": 7.18
   },
   {
    "el": [
@@ -7256,7 +7671,7 @@
      ]
     ]
    },
-   "dur": 11.912
+   "dur": 7.18
   },
   {
    "el": [
@@ -7299,7 +7714,7 @@
      ]
     ]
    },
-   "dur": 12.929
+   "dur": 10.58
   },
   {
    "el": [
@@ -7354,7 +7769,52 @@
      ]
     ]
    },
-   "dur": 6.533
+   "dur": 6.74
+  },
+  {
+   "el": [
+    {
+     "t": "fundo",
+     "nome": "tribunal"
+    },
+    {
+     "n": 10,
+     "x0": 200,
+     "x1": 1800,
+     "y": 1000,
+     "h": 260,
+     "semente": 51,
+     "dir": 1,
+     "elite": 1,
+     "braco": "mix",
+     "sentado": false,
+     "jx": 20,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.04
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 4.6,
+   "cartao": {
+    "num": "VI",
+    "titulo": "A lei",
+    "ate": 3.9
+   },
+   "transicao": "corte"
   },
   {
    "el": [
@@ -7397,7 +7857,7 @@
     "sup": "31 de outubro de 1904",
     "titulo": "Lei da vacinação obrigatória"
    },
-   "dur": 5.103
+   "dur": 3.65
   },
   {
    "el": [
@@ -7436,7 +7896,7 @@
      ]
     ]
    },
-   "dur": 5.103
+   "dur": 3.65
   },
   {
    "el": [
@@ -7496,7 +7956,7 @@
     "funcao": "Senador",
     "lado": "esq"
    },
-   "dur": 8.784
+   "dur": 6.3
   },
   {
    "el": [
@@ -7551,7 +8011,7 @@
      ]
     ]
    },
-   "dur": 8.784
+   "dur": 6.3
   },
   {
    "el": [
@@ -7598,7 +8058,7 @@
      ]
     ]
    },
-   "dur": 8.784
+   "dur": 6.3
   },
   {
    "el": [
@@ -7658,7 +8118,7 @@
     "funcao": "Senador",
     "lado": "esq"
    },
-   "dur": 6.638
+   "dur": 4.727
   },
   {
    "el": [
@@ -7713,7 +8173,7 @@
      ]
     ]
    },
-   "dur": 6.638
+   "dur": 4.727
   },
   {
    "el": [
@@ -7759,7 +8219,7 @@
      ]
     ]
    },
-   "dur": 6.638
+   "dur": 4.727
   },
   {
    "el": [
@@ -7828,7 +8288,7 @@
     "funcao": "Senador e militar",
     "lado": "dir"
    },
-   "dur": 9.688
+   "dur": 6.73
   },
   {
    "el": [
@@ -7892,7 +8352,7 @@
      ]
     ]
    },
-   "dur": 9.688
+   "dur": 6.73
   },
   {
    "el": [
@@ -7948,7 +8408,7 @@
      ]
     ]
    },
-   "dur": 8.332
+   "dur": 6.09
   },
   {
    "el": [
@@ -8004,7 +8464,7 @@
      ]
     ]
    },
-   "dur": 8.332
+   "dur": 6.09
   },
   {
    "el": [
@@ -8051,7 +8511,7 @@
      ]
     ]
    },
-   "dur": 22.004
+   "dur": 16.1
   },
   {
    "el": [
@@ -8102,7 +8562,7 @@
     "sup": "9 de novembro de 1904",
     "titulo": "O regulamento vaza"
    },
-   "dur": 9.971
+   "dur": 6.26
   },
   {
    "el": [
@@ -8132,7 +8592,7 @@
      ]
     ]
    },
-   "dur": 4.473
+   "dur": 3.89
   },
   {
    "el": [
@@ -8195,7 +8655,7 @@
      ]
     ]
    },
-   "dur": 4.473
+   "dur": 3.89
   },
   {
    "el": [
@@ -8242,7 +8702,7 @@
      ]
     ]
    },
-   "dur": 2.8
+   "dur": 2.6
   },
   {
    "el": [
@@ -8377,7 +8837,7 @@
      ]
     ]
    },
-   "dur": 2.8
+   "dur": 2.6
   },
   {
    "el": [
@@ -8434,7 +8894,7 @@
     "sub": "9 de novembro de 1904",
     "de": 0.6
    },
-   "dur": 3.588
+   "dur": 4.18
   },
   {
    "el": [
@@ -8500,8 +8960,8 @@
    },
    "dur": 4.6,
    "cartao": {
-    "num": "V",
-    "titulo": "Seis dias de guerra",
+    "num": "VII",
+    "titulo": "Seis dias",
     "ate": 3.9
    },
    "transicao": "corte"
@@ -8568,7 +9028,7 @@
      ]
     ]
    },
-   "dur": 7.204,
+   "dur": 6.34,
    "local": {
     "titulo": "Centro do Rio",
     "sub": "10 de novembro de 1904"
@@ -8656,7 +9116,7 @@
     "titulo": "Rua do Ouvidor",
     "sub": "10 de novembro"
    },
-   "dur": 6.753
+   "dur": 5.09
   },
   {
    "el": [
@@ -8736,7 +9196,7 @@
      ]
     ]
    },
-   "dur": 6.753
+   "dur": 5.09
   },
   {
    "el": [
@@ -8813,7 +9273,7 @@
     "titulo": "Largo de São Francisco",
     "sub": "11 de novembro"
    },
-   "dur": 5.319
+   "dur": 3.97
   },
   {
    "el": [
@@ -8886,7 +9346,7 @@
      ]
     ]
    },
-   "dur": 5.319
+   "dur": 3.97
   },
   {
    "el": [
@@ -8968,7 +9428,7 @@
      ]
     ]
    },
-   "dur": 4.157
+   "dur": 4.18
   },
   {
    "el": [
@@ -9026,7 +9486,7 @@
     "titulo": "Palácio do Catete",
     "sub": "12 de novembro"
    },
-   "dur": 8.07
+   "dur": 6.29
   },
   {
    "el": [
@@ -9077,7 +9537,7 @@
     "sup": "14 de novembro de 1904",
     "titulo": "\"Houve de tudo ontem\""
    },
-   "dur": 8.07
+   "dur": 6.29
   },
   {
    "el": [
@@ -9111,7 +9571,7 @@
      ]
     ]
    },
-   "dur": 6.798
+   "dur": 5.14
   },
   {
    "el": [
@@ -9205,7 +9665,7 @@
      ]
     ]
    },
-   "dur": 4.627
+   "dur": 3.153
   },
   {
    "el": [
@@ -9268,7 +9728,7 @@
      ]
     ]
    },
-   "dur": 4.627
+   "dur": 3.153
   },
   {
    "el": [
@@ -9335,7 +9795,7 @@
     "sup": "Apelido da revolta",
     "titulo": "Quebra-Lampiões"
    },
-   "dur": 4.627
+   "dur": 3.153
   },
   {
    "el": [
@@ -9406,7 +9866,7 @@
      ]
     ]
    },
-   "dur": 6.519
+   "dur": 4.97
   },
   {
    "el": [
@@ -9481,7 +9941,7 @@
      ]
     ]
    },
-   "dur": 6.519
+   "dur": 4.97
   },
   {
    "el": [
@@ -9551,7 +10011,7 @@
      ]
     ]
    },
-   "dur": 11.396
+   "dur": 7.98
   },
   {
    "el": [
@@ -9631,7 +10091,7 @@
      ]
     ]
    },
-   "dur": 11.396
+   "dur": 7.98
   },
   {
    "el": [
@@ -9691,7 +10151,7 @@
      ]
     ]
    },
-   "dur": 11.396
+   "dur": 7.98
   },
   {
    "el": [
@@ -9750,7 +10210,7 @@
      ]
     ]
    },
-   "dur": 6.529
+   "dur": 4.967
   },
   {
    "el": [
@@ -9808,7 +10268,7 @@
     "titulo": "Gamboa",
     "sub": "Zona portuária"
    },
-   "dur": 6.529
+   "dur": 4.967
   },
   {
    "el": [
@@ -9871,7 +10331,7 @@
      ]
     ]
    },
-   "dur": 6.529
+   "dur": 4.967
   },
   {
    "el": [
@@ -9952,7 +10412,7 @@
     "sub": "Apelido das barricadas da Saúde",
     "de": 4.0
    },
-   "dur": 4.635
+   "dur": 4.38
   },
   {
    "el": [
@@ -10024,7 +10484,7 @@
      ]
     ]
    },
-   "dur": 4.635
+   "dur": 4.38
   },
   {
    "el": [
@@ -10081,7 +10541,7 @@
     "sup": "1904",
     "titulo": "Guerra Russo-Japonesa"
    },
-   "dur": 4.635
+   "dur": 4.38
   },
   {
    "el": [
@@ -10143,7 +10603,7 @@
     "funcao": "Líder das barricadas da Saúde",
     "lado": "esq"
    },
-   "dur": 5.452
+   "dur": 4.18
   },
   {
    "el": [
@@ -10188,7 +10648,7 @@
     ]
    },
    "transicao": "mergulho",
-   "dur": 8.709
+   "dur": 5.46
   },
   {
    "el": [
@@ -10242,8 +10702,8 @@
    },
    "dur": 4.6,
    "cartao": {
-    "num": "VI",
-    "titulo": "A noite da Escola Militar",
+    "num": "VIII",
+    "titulo": "A Escola Militar",
     "ate": 3.9
    },
    "transicao": "corte"
@@ -10302,7 +10762,7 @@
     "titulo": "Praia Vermelha",
     "sub": "14 de novembro, noite"
    },
-   "dur": 8.322
+   "dur": 6.34
   },
   {
    "el": [
@@ -10367,7 +10827,7 @@
     "sub": "~300 cadetes",
     "de": 0.6
    },
-   "dur": 7.141
+   "dur": 5.97
   },
   {
    "el": [
@@ -10433,7 +10893,7 @@
      ]
     ]
    },
-   "dur": 7.141
+   "dur": 5.97
   },
   {
    "el": [
@@ -10489,7 +10949,7 @@
     "funcao": "General do Exército",
     "lado": "esq"
    },
-   "dur": 4.169
+   "dur": 3.17
   },
   {
    "el": [
@@ -10546,7 +11006,7 @@
      ]
     ]
    },
-   "dur": 4.169
+   "dur": 3.17
   },
   {
    "el": [
@@ -10610,7 +11070,7 @@
     "titulo": "Realengo",
     "sub": "14 de novembro"
    },
-   "dur": 6.234
+   "dur": 6.05
   },
   {
    "el": [
@@ -10663,7 +11123,7 @@
     "funcao": "Comandante da Escola de Realengo",
     "lado": "dir"
    },
-   "dur": 6.234
+   "dur": 6.05
   },
   {
    "el": [
@@ -10733,7 +11193,7 @@
     "titulo": "Rua da Passagem",
     "sub": "Botafogo"
    },
-   "dur": 7.472
+   "dur": 5.54
   },
   {
    "el": [
@@ -10890,7 +11350,7 @@
      ]
     ]
    },
-   "dur": 3.57
+   "dur": 2.753
   },
   {
    "el": [
@@ -10945,7 +11405,7 @@
      ]
     ]
    },
-   "dur": 3.57
+   "dur": 2.753
   },
   {
    "el": [
@@ -10990,7 +11450,7 @@
      ]
     ]
    },
-   "dur": 3.57
+   "dur": 2.753
   },
   {
    "el": [
@@ -11038,7 +11498,7 @@
      ]
     ]
    },
-   "dur": 6.76
+   "dur": 4.45
   },
   {
    "el": [
@@ -11102,7 +11562,7 @@
      ]
     ]
    },
-   "dur": 6.76
+   "dur": 4.45
   },
   {
    "el": [
@@ -11159,7 +11619,64 @@
      ]
     ]
    },
-   "dur": 7.762
+   "dur": 5.77
+  },
+  {
+   "el": [
+    {
+     "semente": 99,
+     "ceu": "nublado",
+     "sol": false,
+     "paoX": 1500,
+     "t": "fundo",
+     "nome": "baia"
+    },
+    {
+     "x": 60,
+     "y": 880,
+     "esc": 0.85,
+     "t": "escolaMilitar"
+    },
+    {
+     "y": 880,
+     "cor": "#8A7A5E",
+     "t": "chao"
+    },
+    {
+     "n": 10,
+     "x0": 200,
+     "x1": 1600,
+     "y": 980,
+     "h": 160,
+     "semente": 100,
+     "dir": -1,
+     "uniforme": [
+      "#2F3D55",
+      "#E9E4D8",
+      "kepi"
+     ],
+     "fuzil": true,
+     "jx": 20,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.42,
+     1.47
+    ],
+    "c": [
+     [
+      870.0,
+      660
+     ],
+     [
+      930.0,
+      660
+     ]
+    ]
+   },
+   "dur": 5.77
   },
   {
    "el": [
@@ -11197,7 +11714,7 @@
     ]
    },
    "transicao": "mergulho",
-   "dur": 7.021
+   "dur": 10.34
   },
   {
    "el": [
@@ -11273,7 +11790,7 @@
    },
    "dur": 4.6,
    "cartao": {
-    "num": "VII",
+    "num": "IX",
     "titulo": "Porto Arthur",
     "ate": 3.9
    },
@@ -11355,7 +11872,7 @@
     "titulo": "Saúde",
     "sub": "15 de novembro"
    },
-   "dur": 9.103
+   "dur": 6.85
   },
   {
    "el": [
@@ -11434,7 +11951,7 @@
     ],
     "seguir": 60
    },
-   "dur": 9.103
+   "dur": 6.85
   },
   {
    "el": [
@@ -11478,7 +11995,7 @@
      ]
     ]
    },
-   "dur": 6.667
+   "dur": 5.447
   },
   {
    "el": [
@@ -11532,7 +12049,7 @@
     "sub": "Um poste num carrinho de mão",
     "de": 0.6
    },
-   "dur": 6.667
+   "dur": 5.447
   },
   {
    "el": [
@@ -11581,7 +12098,7 @@
      ]
     ]
    },
-   "dur": 6.667
+   "dur": 5.447
   },
   {
    "el": [
@@ -11625,7 +12142,7 @@
      ]
     ]
    },
-   "dur": 4.698
+   "dur": 3.45
   },
   {
    "el": [
@@ -11673,7 +12190,7 @@
      ]
     ]
    },
-   "dur": 4.698
+   "dur": 3.45
   },
   {
    "el": [
@@ -11741,7 +12258,7 @@
     "sup": "17 de novembro de 1904",
     "titulo": "9 horas da manhã"
    },
-   "dur": 6.929
+   "dur": 5.953
   },
   {
    "el": [
@@ -11800,7 +12317,7 @@
      ]
     ]
    },
-   "dur": 6.929
+   "dur": 5.953
   },
   {
    "el": [
@@ -11830,7 +12347,7 @@
      ]
     ]
    },
-   "dur": 6.929
+   "dur": 5.953
   },
   {
    "el": [
@@ -11883,7 +12400,7 @@
     ]
    },
    "transicao": "mergulho",
-   "dur": 5.02
+   "dur": 6.42
   },
   {
    "el": [
@@ -11931,8 +12448,8 @@
    },
    "dur": 4.6,
    "cartao": {
-    "num": "VIII",
-    "titulo": "O preço",
+    "num": "X",
+    "titulo": "461",
     "ate": 3.9
    },
    "transicao": "corte"
@@ -11985,7 +12502,7 @@
     "sup": "16 de novembro de 1904",
     "titulo": "Estado de sítio"
    },
-   "dur": 5.567
+   "dur": 4.17
   },
   {
    "el": [
@@ -12032,7 +12549,7 @@
      ]
     ]
    },
-   "dur": 5.567
+   "dur": 4.17
   },
   {
    "el": [
@@ -12085,7 +12602,7 @@
      ]
     ]
    },
-   "dur": 3.003
+   "dur": 2.6
   },
   {
    "el": [
@@ -12149,7 +12666,7 @@
      ]
     ]
    },
-   "dur": 7.103
+   "dur": 5.21
   },
   {
    "el": [
@@ -12207,7 +12724,7 @@
      ]
     ]
    },
-   "dur": 7.103
+   "dur": 5.21
   },
   {
    "el": [
@@ -12250,7 +12767,7 @@
      ]
     ]
    },
-   "dur": 5.453
+   "dur": 4.57
   },
   {
    "el": [
@@ -12300,7 +12817,7 @@
      ]
     ]
    },
-   "dur": 5.453
+   "dur": 4.57
   },
   {
    "el": [
@@ -12340,7 +12857,7 @@
     "titulo": "Ilha das Cobras",
     "sub": "Baía de Guanabara"
    },
-   "dur": 2.84
+   "dur": 2.7
   },
   {
    "el": [
@@ -12384,7 +12901,7 @@
      ]
     ]
    },
-   "dur": 2.84
+   "dur": 2.7
   },
   {
    "el": [
@@ -12419,7 +12936,7 @@
      ]
     ]
    },
-   "dur": 2.84
+   "dur": 2.7
   },
   {
    "el": [
@@ -12485,7 +13002,7 @@
      ]
     ]
    },
-   "dur": 3.835
+   "dur": 3.687
   },
   {
    "el": [
@@ -12593,7 +13110,7 @@
     "sup": "Deportados",
     "titulo": "461 pessoas"
    },
-   "dur": 3.835
+   "dur": 3.687
   },
   {
    "el": [
@@ -12629,7 +13146,7 @@
      ]
     ]
    },
-   "dur": 3.835
+   "dur": 3.687
   },
   {
    "el": [
@@ -12675,7 +13192,7 @@
     "sub": "O degredo no Acre",
     "de": 0.6
    },
-   "dur": 8.189
+   "dur": 6.93
   },
   {
    "el": [
@@ -12719,7 +13236,56 @@
      ]
     ]
    },
-   "dur": 8.189
+   "dur": 6.93
+  },
+  {
+   "el": [
+    {
+     "ceu": "nublado",
+     "sol": false,
+     "semente": 16,
+     "t": "fundo",
+     "nome": "porto"
+    },
+    {
+     "x": 600,
+     "y": 1060,
+     "esc": 1.8,
+     "t": "navio"
+    },
+    {
+     "x": 1200,
+     "y": 1150,
+     "h": 760,
+     "dir": -1,
+     "braco": "costas",
+     "pele": "#6E4029",
+     "camisa": "#E4D9C2",
+     "calca": "#4A4540",
+     "cabelo": "#1D1714",
+     "suspensorio": true,
+     "chapeu": "palha",
+     "t": "pessoa"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.02,
+     1.06
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "transicao": "mergulho",
+   "dur": 6.9
   },
   {
    "el": [
@@ -12775,42 +13341,138 @@
      ]
     ]
    },
-   "dur": 9.327
+   "dur": 6.9
   },
   {
    "el": [
     {
-     "ceu": "nublado",
-     "sol": false,
-     "semente": 16,
-     "t": "fundo",
-     "nome": "porto"
-    },
-    {
-     "x": 600,
-     "y": 1060,
-     "esc": 1.8,
-     "t": "navio"
-    },
-    {
-     "x": 1200,
-     "y": 1150,
-     "h": 760,
-     "dir": -1,
-     "braco": "costas",
-     "pele": "#6E4029",
-     "camisa": "#E4D9C2",
-     "calca": "#4A4540",
-     "cabelo": "#1D1714",
-     "suspensorio": true,
-     "chapeu": "palha",
-     "t": "pessoa"
+     "bbox": [
+      -80,
+      -35,
+      -30,
+      8
+     ],
+     "destaques": {
+      "BRA": "#D9A441"
+     },
+     "estados": {
+      "AC": "#C9573A",
+      "RJ": "#C9573A"
+     },
+     "rios": 5,
+     "rotulos": [
+      "BRA",
+      "PER",
+      "BOL"
+     ],
+     "rotas": [
+      {
+       "pts": [
+        [
+         -43.2,
+         -22.9
+        ],
+        [
+         -39,
+         -14
+        ],
+        [
+         -35,
+         -6
+        ],
+        [
+         -44,
+         -1.5
+        ],
+        [
+         -50,
+         -0.5
+        ],
+        [
+         -56,
+         -3
+        ],
+        [
+         -60,
+         -3.2
+        ],
+        [
+         -64,
+         -6
+        ],
+        [
+         -67.8,
+         -9.9
+        ]
+       ],
+       "de": 0.5,
+       "ate": 5
+      }
+     ],
+     "marcadores": [
+      {
+       "ll": [
+        -43.2,
+        -22.9
+       ],
+       "texto": "RIO DE JANEIRO"
+      },
+      {
+       "ll": [
+        -67.8,
+        -9.9
+       ],
+       "texto": "ACRE",
+       "lado": "esq"
+      }
+     ],
+     "t": "mapaReal"
     }
    ],
    "cam": {
     "z": [
-     1.02,
-     1.06
+     1,
+     1.1
+    ],
+    "c": [
+     [
+      960,
+      560
+     ],
+     [
+      800,
+      500
+     ]
+    ]
+   },
+   "dur": 10.66
+  },
+  {
+   "el": [
+    {
+     "semente": 63,
+     "ceu": "nublado",
+     "sol": false,
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "n": 5,
+     "x0": 300,
+     "x1": 1500,
+     "y": 950,
+     "h": 150,
+     "semente": 90,
+     "anda": true,
+     "dir": -1,
+     "mulheres": 0.4,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.04
     ],
     "c": [
      [
@@ -12823,8 +13485,7 @@
      ]
     ]
    },
-   "transicao": "mergulho",
-   "dur": 3.267
+   "dur": 4.18
   },
   {
    "el": [
@@ -12866,8 +13527,8 @@
    },
    "dur": 4.6,
    "cartao": {
-    "num": "IX",
-    "titulo": "Quatro anos depois",
+    "num": "XI",
+    "titulo": "1908",
     "ate": 3.9
    },
    "transicao": "corte"
@@ -12914,7 +13575,7 @@
     "titulo": "Rio de Janeiro",
     "sub": "1908"
    },
-   "dur": 9.191
+   "dur": 5.81
   },
   {
    "el": [
@@ -12954,7 +13615,7 @@
     "sub": "A pior epidemia da história do Rio",
     "de": 0.8
    },
-   "dur": 9.191
+   "dur": 5.81
   },
   {
    "el": [
@@ -13039,7 +13700,7 @@
      ]
     ]
    },
-   "dur": 4.756
+   "dur": 3.45
   },
   {
    "el": [
@@ -13093,7 +13754,7 @@
      ]
     ]
    },
-   "dur": 4.756
+   "dur": 3.45
   },
   {
    "el": [
@@ -13174,7 +13835,7 @@
      ]
     ]
    },
-   "dur": 7.266
+   "dur": 6.245
   },
   {
    "el": [
@@ -13229,7 +13890,7 @@
     "titulo": "Instituto Oswaldo Cruz",
     "sub": "Manguinhos"
    },
-   "dur": 7.266
+   "dur": 6.245
   },
   {
    "el": [
@@ -13279,7 +13940,7 @@
      ]
     ]
    },
-   "dur": 7.266
+   "dur": 6.245
   },
   {
    "el": [
@@ -13329,7 +13990,7 @@
      ]
     ]
    },
-   "dur": 7.266
+   "dur": 6.245
   },
   {
    "el": [
@@ -13359,7 +14020,7 @@
      ]
     ]
    },
-   "dur": 14.116
+   "dur": 10.29
   },
   {
    "el": [
@@ -13396,50 +14057,7 @@
      ]
     ]
    },
-   "dur": 14.116
-  },
-  {
-   "el": [
-    {
-     "semente": 130,
-     "sol": [
-      1500,
-      200,
-      54
-     ],
-     "t": "fundo",
-     "nome": "cidade"
-    },
-    {
-     "n": 10,
-     "x0": 100,
-     "x1": 1800,
-     "y": 960,
-     "h": 160,
-     "semente": 131,
-     "anda": true,
-     "mulheres": 0.5,
-     "criancas": 0.3,
-     "t": "multidao"
-    }
-   ],
-   "cam": {
-    "z": [
-     1.04,
-     1.0
-    ],
-    "c": [
-     [
-      960,
-      540
-     ],
-     [
-      960,
-      540
-     ]
-    ]
-   },
-   "dur": 7.387
+   "dur": 10.29
   },
   {
    "el": [
@@ -13488,7 +14106,7 @@
      ]
     ]
    },
-   "dur": 6.292
+   "dur": 6.087
   },
   {
    "el": [
@@ -13548,7 +14166,7 @@
      ]
     ]
    },
-   "dur": 6.292
+   "dur": 6.087
   },
   {
    "el": [
@@ -13608,7 +14226,7 @@
      ]
     ]
    },
-   "dur": 6.292
+   "dur": 6.087
   },
   {
    "el": [
@@ -13669,7 +14287,7 @@
      ]
     ]
    },
-   "dur": 9.583
+   "dur": 5.41
   },
   {
    "el": [
@@ -13717,7 +14335,494 @@
      ]
     ]
    },
-   "dur": 9.583
+   "dur": 5.41
+  },
+  {
+   "el": [
+    {
+     "semente": 140,
+     "ceu": "claro",
+     "t": "fundo",
+     "nome": "avenidaCentral"
+    },
+    {
+     "n": 10,
+     "x0": 100,
+     "x1": 1800,
+     "y": 980,
+     "h": 160,
+     "semente": 141,
+     "anda": true,
+     "mulheres": 0.5,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.05
+    ],
+    "c": [
+     [
+      900,
+      540
+     ],
+     [
+      1020,
+      540
+     ]
+    ]
+   },
+   "dur": 4.6,
+   "cartao": {
+    "num": "XII",
+    "titulo": "O que ficou",
+    "ate": 3.9
+   },
+   "transicao": "corte"
+  },
+  {
+   "el": [
+    {
+     "semente": 140,
+     "ceu": "claro",
+     "t": "fundo",
+     "nome": "avenidaCentral"
+    },
+    {
+     "n": 10,
+     "x0": 100,
+     "x1": 1800,
+     "y": 980,
+     "h": 160,
+     "semente": 141,
+     "anda": true,
+     "mulheres": 0.5,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.05
+    ],
+    "c": [
+     [
+      900,
+      540
+     ],
+     [
+      1020,
+      540
+     ]
+    ]
+   },
+   "local": {
+    "titulo": "Avenida Rio Branco",
+    "sub": "Rio de Janeiro, hoje"
+   },
+   "dur": 7.65
+  },
+  {
+   "el": [
+    {
+     "semente": 140,
+     "ceu": "claro",
+     "t": "fundo",
+     "nome": "avenidaCentral"
+    },
+    {
+     "n": 10,
+     "x0": 100,
+     "x1": 1800,
+     "y": 980,
+     "h": 160,
+     "semente": 141,
+     "anda": true,
+     "mulheres": 0.5,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.42,
+     1.47
+    ],
+    "c": [
+     [
+      920.0,
+      660
+     ],
+     [
+      980.0,
+      660
+     ]
+    ]
+   },
+   "dur": 7.65
+  },
+  {
+   "el": [
+    {
+     "semente": 142,
+     "casas": false,
+     "sol": [
+      1500,
+      230,
+      54
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "x": 960,
+     "y": 900,
+     "esc": 1.1,
+     "t": "casteloMourisco"
+    },
+    {
+     "n": 5,
+     "x0": 300,
+     "x1": 1600,
+     "y": 990,
+     "h": 150,
+     "semente": 143,
+     "anda": true,
+     "mulheres": 0.5,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "c": [
+     [
+      960,
+      560
+     ],
+     [
+      960,
+      520
+     ]
+    ]
+   },
+   "local": {
+    "titulo": "Fiocruz",
+    "sub": "Manguinhos, Rio de Janeiro"
+   },
+   "dur": 5.09
+  },
+  {
+   "el": [
+    {
+     "semente": 142,
+     "casas": false,
+     "sol": [
+      1500,
+      230,
+      54
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "x": 960,
+     "y": 900,
+     "esc": 1.1,
+     "t": "casteloMourisco"
+    },
+    {
+     "n": 5,
+     "x0": 300,
+     "x1": 1600,
+     "y": 990,
+     "h": 150,
+     "semente": 143,
+     "anda": true,
+     "mulheres": 0.5,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.42,
+     1.47
+    ],
+    "c": [
+     [
+      920.0,
+      660
+     ],
+     [
+      980.0,
+      660
+     ]
+    ]
+   },
+   "dur": 5.09
+  },
+  {
+   "el": [
+    {
+     "semente": 70,
+     "casas": false,
+     "mata": false,
+     "horizonte": 640,
+     "base": 980,
+     "amp": 320,
+     "ceu": "poente",
+     "sol": [
+      1500,
+      420,
+      60
+     ],
+     "corSol": "#F2C48A",
+     "corNuvem": "#D9A98A",
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "d": "<g transform=\"translate(600 700)\"><rect x=\"0\" y=\"-60\" width=\"80\" height=\"60\" fill=\"#B89463\"/><polygon points=\"-6,-60 40,-90 86,-60\" fill=\"#7A6A5A\"/><rect x=\"30\" y=\"-36\" width=\"18\" height=\"36\" fill=\"#E7C77A\"/></g><g transform=\"translate(690 600)\"><rect x=\"0\" y=\"-60\" width=\"80\" height=\"60\" fill=\"#A88A6A\"/><polygon points=\"-6,-60 40,-90 86,-60\" fill=\"#7A6A5A\"/><rect x=\"30\" y=\"-36\" width=\"18\" height=\"36\" fill=\"#E7C77A\"/></g><g transform=\"translate(780 500)\"><rect x=\"0\" y=\"-60\" width=\"80\" height=\"60\" fill=\"#C9A97A\"/><polygon points=\"-6,-60 40,-90 86,-60\" fill=\"#7A6A5A\"/><rect x=\"30\" y=\"-36\" width=\"18\" height=\"36\" fill=\"#E7C77A\"/></g><g transform=\"translate(870 600)\"><rect x=\"0\" y=\"-60\" width=\"80\" height=\"60\" fill=\"#8A7A62\"/><polygon points=\"-6,-60 40,-90 86,-60\" fill=\"#7A6A5A\"/><rect x=\"30\" y=\"-36\" width=\"18\" height=\"36\" fill=\"#E7C77A\"/></g><g transform=\"translate(960 500)\"><rect x=\"0\" y=\"-60\" width=\"80\" height=\"60\" fill=\"#B89463\"/><polygon points=\"-6,-60 40,-90 86,-60\" fill=\"#7A6A5A\"/><rect x=\"30\" y=\"-36\" width=\"18\" height=\"36\" fill=\"#E7C77A\"/></g><g transform=\"translate(1050 600)\"><rect x=\"0\" y=\"-60\" width=\"80\" height=\"60\" fill=\"#A88A6A\"/><polygon points=\"-6,-60 40,-90 86,-60\" fill=\"#7A6A5A\"/><rect x=\"30\" y=\"-36\" width=\"18\" height=\"36\" fill=\"#E7C77A\"/></g><g transform=\"translate(1140 500)\"><rect x=\"0\" y=\"-60\" width=\"80\" height=\"60\" fill=\"#C9A97A\"/><polygon points=\"-6,-60 40,-90 86,-60\" fill=\"#7A6A5A\"/><rect x=\"30\" y=\"-36\" width=\"18\" height=\"36\" fill=\"#E7C77A\"/></g><g transform=\"translate(1230 400)\"><rect x=\"0\" y=\"-60\" width=\"80\" height=\"60\" fill=\"#8A7A62\"/><polygon points=\"-6,-60 40,-90 86,-60\" fill=\"#7A6A5A\"/><rect x=\"30\" y=\"-36\" width=\"18\" height=\"36\" fill=\"#E7C77A\"/></g><g transform=\"translate(1320 500)\"><rect x=\"0\" y=\"-60\" width=\"80\" height=\"60\" fill=\"#B89463\"/><polygon points=\"-6,-60 40,-90 86,-60\" fill=\"#7A6A5A\"/><rect x=\"30\" y=\"-36\" width=\"18\" height=\"36\" fill=\"#E7C77A\"/></g>",
+     "t": "svg"
+    },
+    {
+     "cor": "#2A2422",
+     "op": 0.14,
+     "t": "tom"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      1100,
+      500
+     ]
+    ]
+   },
+   "dur": 14.34
+  },
+  {
+   "el": [
+    {
+     "parede": "#D8CCB2",
+     "t": "fundo",
+     "nome": "interior"
+    },
+    {
+     "x": 760,
+     "y": 300,
+     "w": 400,
+     "h": 300,
+     "t": "quadro"
+    },
+    {
+     "x": 1300,
+     "y": 1150,
+     "h": 760,
+     "dir": -1,
+     "paleto": "#2F3D55",
+     "camisa": "#F0ECE4",
+     "calca": "#2F3D55",
+     "bigode": true,
+     "cabelo": "#2A1E18",
+     "braco": "costas",
+     "pele": "#D6A57C",
+     "t": "pessoa"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.04
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "placa": {
+    "nome": "Hermes da Fonseca",
+    "funcao": "Presidente, 1910 a 1914",
+    "lado": "esq"
+   },
+   "dur": 4.49
+  },
+  {
+   "el": [
+    {
+     "parede": "#D8CCB2",
+     "t": "fundo",
+     "nome": "interior"
+    },
+    {
+     "x": 760,
+     "y": 300,
+     "w": 400,
+     "h": 300,
+     "t": "quadro"
+    },
+    {
+     "x": 1300,
+     "y": 1150,
+     "h": 760,
+     "dir": -1,
+     "paleto": "#2F3D55",
+     "camisa": "#F0ECE4",
+     "calca": "#2F3D55",
+     "bigode": true,
+     "cabelo": "#2A1E18",
+     "braco": "costas",
+     "pele": "#D6A57C",
+     "t": "pessoa"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.42,
+     1.47
+    ],
+    "c": [
+     [
+      1270.0,
+      660
+     ],
+     [
+      1330.0,
+      660
+     ]
+    ]
+   },
+   "dur": 4.49
+  },
+  {
+   "el": [
+    {
+     "semente": 59,
+     "lampioes": [
+      400
+     ],
+     "t": "fundo",
+     "nome": "noite"
+    },
+    {
+     "x": 200,
+     "y": 1080,
+     "w": 900,
+     "semente": 7,
+     "esc": 1.4,
+     "t": "barricada"
+    },
+    {
+     "x": 1200,
+     "y": 1200,
+     "h": 860,
+     "dir": -1,
+     "braco": "erguido",
+     "fala": true,
+     "pele": "#6E4029",
+     "camisa": "#E4D9C2",
+     "calca": "#4A4540",
+     "cabelo": "#1D1714",
+     "suspensorio": true,
+     "chapeu": "palha",
+     "t": "pessoa"
+    },
+    {
+     "cor": "#2A2422",
+     "op": 0.14,
+     "t": "tom"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.04
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 9.53
+  },
+  {
+   "el": [
+    {
+     "semente": 59,
+     "lampioes": [
+      400
+     ],
+     "t": "fundo",
+     "nome": "noite"
+    },
+    {
+     "x": 200,
+     "y": 1080,
+     "w": 900,
+     "semente": 7,
+     "esc": 1.4,
+     "t": "barricada"
+    },
+    {
+     "x": 1200,
+     "y": 1200,
+     "h": 860,
+     "dir": -1,
+     "braco": "erguido",
+     "fala": true,
+     "pele": "#6E4029",
+     "camisa": "#E4D9C2",
+     "calca": "#4A4540",
+     "cabelo": "#1D1714",
+     "suspensorio": true,
+     "chapeu": "palha",
+     "t": "pessoa"
+    },
+    {
+     "cor": "#2A2422",
+     "op": 0.14,
+     "t": "tom"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.42,
+     1.47
+    ],
+    "c": [
+     [
+      670.0,
+      660
+     ],
+     [
+      730.0,
+      660
+     ]
+    ]
+   },
+   "dur": 9.53
   },
   {
    "el": [
@@ -13766,7 +14871,7 @@
      ]
     ]
    },
-   "dur": 6.208
+   "dur": 5.33
   },
   {
    "el": [
@@ -13815,7 +14920,467 @@
      ]
     ]
    },
-   "dur": 6.208
+   "dur": 5.33
+  },
+  {
+   "el": [
+    {
+     "semente": 35,
+     "lampioes": [],
+     "t": "fundo",
+     "nome": "noite"
+    },
+    {
+     "x": 720,
+     "y": 960,
+     "rot": -12,
+     "esc": 0.9,
+     "cor": "#4E5E4A",
+     "t": "bonde"
+    },
+    {
+     "x": 900,
+     "y": 900,
+     "esc": 0.8,
+     "t": "fogo"
+    },
+    {
+     "x": 880,
+     "y": 760,
+     "n": 7,
+     "esc": 1.3,
+     "t": "fumaca"
+    },
+    {
+     "cor": "#101318",
+     "op": 0.3,
+     "t": "tom"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.3,
+     1.38
+    ],
+    "c": [
+     [
+      900,
+      760
+     ],
+     [
+      900,
+      720
+     ]
+    ]
+   },
+   "dur": 4.77
+  },
+  {
+   "el": [
+    {
+     "semente": 35,
+     "lampioes": [],
+     "t": "fundo",
+     "nome": "noite"
+    },
+    {
+     "x": 720,
+     "y": 960,
+     "rot": -12,
+     "esc": 0.9,
+     "cor": "#4E5E4A",
+     "t": "bonde"
+    },
+    {
+     "x": 900,
+     "y": 900,
+     "esc": 0.8,
+     "t": "fogo"
+    },
+    {
+     "x": 880,
+     "y": 760,
+     "n": 7,
+     "esc": 1.3,
+     "t": "fumaca"
+    },
+    {
+     "cor": "#101318",
+     "op": 0.3,
+     "t": "tom"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.42,
+     1.47
+    ],
+    "c": [
+     [
+      690.0,
+      420
+     ],
+     [
+      750.0,
+      420
+     ]
+    ]
+   },
+   "dur": 4.77
+  },
+  {
+   "el": [
+    {
+     "semente": 64,
+     "casas": false,
+     "sol": [
+      320,
+      180,
+      56
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "y": 930,
+     "semente": 63,
+     "x0": -120,
+     "x1": 1200,
+     "h": [
+      180,
+      260
+     ],
+     "t": "casario"
+    },
+    {
+     "x": 1240,
+     "y": 930,
+     "w": 620,
+     "h": 300,
+     "cor": "#F0E5D6",
+     "t": "sobrado"
+    },
+    {
+     "x": 1550,
+     "y": 660,
+     "w": 460,
+     "h": 54,
+     "texto": "POSTO DE VACINAÇÃO",
+     "t": "letreiro"
+    },
+    {
+     "n": 14,
+     "x0": 60,
+     "x1": 1180,
+     "y": 940,
+     "h": 150,
+     "semente": 91,
+     "dir": 1,
+     "mulheres": 0.4,
+     "braco": "mix",
+     "jx": 12,
+     "yv": 8,
+     "fileiras": 2,
+     "t": "multidao"
+    },
+    {
+     "x": 1360,
+     "y": 935,
+     "h": 150,
+     "dir": -1,
+     "vestido": "#F4F1EA",
+     "chapeu": "touca",
+     "coque": true,
+     "braco": "segurar",
+     "t": "pessoa"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.04
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 6.53
+  },
+  {
+   "el": [
+    {
+     "semente": 64,
+     "casas": false,
+     "sol": [
+      320,
+      180,
+      56
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "y": 930,
+     "semente": 63,
+     "x0": -120,
+     "x1": 1200,
+     "h": [
+      180,
+      260
+     ],
+     "t": "casario"
+    },
+    {
+     "x": 1240,
+     "y": 930,
+     "w": 620,
+     "h": 300,
+     "cor": "#F0E5D6",
+     "t": "sobrado"
+    },
+    {
+     "x": 1550,
+     "y": 660,
+     "w": 460,
+     "h": 54,
+     "texto": "POSTO DE VACINAÇÃO",
+     "t": "letreiro"
+    },
+    {
+     "n": 14,
+     "x0": 60,
+     "x1": 1180,
+     "y": 940,
+     "h": 150,
+     "semente": 91,
+     "dir": 1,
+     "mulheres": 0.4,
+     "braco": "mix",
+     "jx": 12,
+     "yv": 8,
+     "fileiras": 2,
+     "t": "multidao"
+    },
+    {
+     "x": 1360,
+     "y": 935,
+     "h": 150,
+     "dir": -1,
+     "vestido": "#F4F1EA",
+     "chapeu": "touca",
+     "coque": true,
+     "braco": "segurar",
+     "t": "pessoa"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.42,
+     1.47
+    ],
+    "c": [
+     [
+      960.0,
+      660
+     ],
+     [
+      1020.0,
+      660
+     ]
+    ]
+   },
+   "dur": 6.53
+  },
+  {
+   "el": [
+    {
+     "semente": 130,
+     "sol": [
+      1500,
+      200,
+      54
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "n": 10,
+     "x0": 100,
+     "x1": 1800,
+     "y": 960,
+     "h": 160,
+     "semente": 131,
+     "anda": true,
+     "mulheres": 0.5,
+     "criancas": 0.3,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.04,
+     1.0
+    ],
+    "c": [
+     [
+      960,
+      540
+     ],
+     [
+      960,
+      540
+     ]
+    ]
+   },
+   "dur": 4.105
+  },
+  {
+   "el": [
+    {
+     "semente": 130,
+     "sol": [
+      1500,
+      200,
+      54
+     ],
+     "t": "fundo",
+     "nome": "cidade"
+    },
+    {
+     "n": 10,
+     "x0": 100,
+     "x1": 1800,
+     "y": 960,
+     "h": 160,
+     "semente": 131,
+     "anda": true,
+     "mulheres": 0.5,
+     "criancas": 0.3,
+     "t": "multidao"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.3,
+     1.35
+    ],
+    "c": [
+     [
+      920.0,
+      660
+     ],
+     [
+      980.0,
+      660
+     ]
+    ]
+   },
+   "dur": 4.105
+  },
+  {
+   "el": [
+    {
+     "semente": 135,
+     "lampioes": [
+      300,
+      960,
+      1620
+     ],
+     "acesos": true,
+     "t": "fundo",
+     "nome": "noite"
+    },
+    {
+     "n": 10,
+     "x0": 100,
+     "x1": 1800,
+     "y": 980,
+     "h": 160,
+     "semente": 136,
+     "anda": true,
+     "dir": 1,
+     "mulheres": 0.5,
+     "t": "multidao"
+    },
+    {
+     "cor": "#101318",
+     "op": 0.3,
+     "t": "tom"
+    }
+   ],
+   "cam": {
+    "z": [
+     1,
+     1.1
+    ],
+    "c": [
+     [
+      960,
+      560
+     ],
+     [
+      960,
+      480
+     ]
+    ]
+   },
+   "dur": 4.105
+  },
+  {
+   "el": [
+    {
+     "semente": 135,
+     "lampioes": [
+      300,
+      960,
+      1620
+     ],
+     "acesos": true,
+     "t": "fundo",
+     "nome": "noite"
+    },
+    {
+     "n": 10,
+     "x0": 100,
+     "x1": 1800,
+     "y": 980,
+     "h": 160,
+     "semente": 136,
+     "anda": true,
+     "dir": 1,
+     "mulheres": 0.5,
+     "t": "multidao"
+    },
+    {
+     "cor": "#101318",
+     "op": 0.3,
+     "t": "tom"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.42,
+     1.47
+    ],
+    "c": [
+     [
+      920.0,
+      660
+     ],
+     [
+      980.0,
+      660
+     ]
+    ]
+   },
+   "dur": 4.105
   }
  ]
 }
