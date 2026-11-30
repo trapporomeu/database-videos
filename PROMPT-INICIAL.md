@@ -67,7 +67,7 @@ legendas (só .srt separado, que é o padrão, ou queimadas) · se já tenho fot
 - Sem legenda corrida na tela. Textos permitidos: cartão de capítulo, local, placa de nome, papel (data), **chamadas** no canto
   superior esquerdo (0,4–0,7 por minuto) e **4–5 perguntas-gancho** só no primeiro minuto.
 - Narração no molde medido da referência (`estrutura-narrativa-medida.json`): abertura fria, perguntas, promessa + arco, 9–15 capítulos
-  de ~2–3 min que terminam em gancho, capítulo "hoje", fecho espelhado e pedidos — com os bordões do Curva de Nível, nunca os da referência.
+  de ~2–3 min que terminam em gancho, capítulo "hoje", fecho espelhado e pedidos (as frases de fórmula de abertura e fecho podem ser usadas).
 - Ritmo ~5–7 s por plano; câmera quase sempre em movimento lento e constante (zoom ~1 %/s mirando o assunto), travellings em
   panorama, mergulhos de mapa; ângulos e efeitos conforme `camera-efeitos-medidos.json`.
 - Mapas só com geografia real do **Natural Earth** (domínio público) já incluída em `motor-svg/geo-dados.js` — peça `mapaRef`.

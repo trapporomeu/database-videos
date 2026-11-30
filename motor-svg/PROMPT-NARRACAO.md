@@ -44,11 +44,10 @@ Escreva a narração de um documentário ilustrado sobre **<TEMA>**, em portugu�
       estava?); qual história contar depois (pode sugerir uma e pedir uma palavra-chave); compartilhar; inscrever-se.
 - **Plante e colha (2–3 por vídeo)**: apresente cedo uma pessoa, um lugar ou um material ("guarde esse nome", "esse metal ainda
   volta nesta história") e traga de volta nos capítulos finais.
-- **Bordões do Curva de Nível** (use estes ou crie outros; NUNCA copie as frases-assinatura da referência, listadas em
-  `estrutura-narrativa-medida.json` › `nao_copiar`):
-  promessa — "Guarde essas perguntas: a gente responde uma por uma, do… ao…" / "Tudo isso tem resposta. Vamos por partes.";
-  fecho — "Do… ao…: essa foi a curva desta história."; pedidos — "Se a viagem valeu, deixe o like e se inscreva no Curva de Nível.
-  Conta nos comentários… Manda para alguém que gosta de história. Na próxima, outra curva da nossa história."
+- **Frases de fórmula** (livres para usar ou variar; lista completa em `estrutura-narrativa-medida.json` › `frases_de_formula`):
+  promessa — "Até o fim deste vídeo, cada uma dessas perguntas vai ter resposta."; arco/fecho — "Essa foi a história de…, do… ao…";
+  pedidos — "Se você chegou até aqui, deixe o seu like… comenta qual história você quer ver… manda para alguém que gosta de
+  história… e se inscreve no canal." Toques do canal, se quiser: "Do… ao…: essa foi a curva desta história."
 - **Tom**: explicativo, calmo, frases curtas, um fato por frase, verbos concretos. Fale com o espectador ("a gente precisa voltar alguns anos").
 - Escreva números e datas **por extenso** (a voz sintética lê melhor). Na tela os números aparecem em algarismos.
 - **Palavras-chave** (`chamada`, canto superior esquerdo): marque ~15 viradas de tema num vídeo de 27 min (0,4–0,7 por minuto,
