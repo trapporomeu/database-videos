@@ -8,7 +8,7 @@ Ele liga as quatro partes do sistema:
 | **Banco de estilo** | raiz do repo: `*.json` | medidas do estilo de referência: cores, luz, proporções, câmera, cortes, movimentos, textos, chamadas |
 | **Site SVG (motor)** | `motor-svg/` (`index.html`, `motor.js`, `biblioteca.js`, `extensoes*.js`, `geo-dados.js`, `pecas-<tema>.js`, `catalogo.html`) | desenha e anima cada plano por tempo; o mesmo arquivo serve para assistir e para gravar |
 | **Prompts** | `motor-svg/PROMPT-NARRACAO.md`, `motor-svg/PROMPT-ROTEIRO.md` | pesquisa → narração → blocos/planos |
-| **Ferramentas** | `motor-svg/montar.py`, `render.py`, `analise/*.py` | voz e tempos, gravação do MP4, verificações |
+| **Ferramentas** | `motor-svg/montar.py`, `render.py`, `voz_voicebox.py`, `analise/*.py` | voz (Voicebox) e tempos, gravação do MP4, verificações |
 
 ---
 
@@ -16,7 +16,8 @@ Ele liga as quatro partes do sistema:
 Antes de produzir qualquer coisa, pergunte e espere a resposta:
 1. **Tema** e recorte (período, lugar, ponto de vista).
 2. **Duração** (10 min ≈ 1.100 palavras · 25 min ≈ 3.000 · 30 min ≈ 3.500).
-3. **Voz**: provisória (Piper, grátis) ou definitiva (ElevenLabs — quantos créditos há? uso comercial exige plano pago) ou gravação própria.
+3. **Voz**: Voicebox no computador (grátis, voz clonada da sua amostra ou voz integrada — padrão recomendado), provisória (Piper),
+   ElevenLabs (quantos créditos? uso comercial exige plano pago) ou gravação própria.
 4. **Trilha**: pad sintético provisório, faixa própria (arquivo) ou sem trilha. **Efeitos sonoros**: sim/não.
 5. **Legendas**: só `.srt` separado (padrão — a referência não usa legenda corrida na tela) ou queimadas no vídeo.
 6. Se já existem **peças sob medida** (prédios, veículos, uniformes) ou fotos de referência para elas.
@@ -30,11 +31,15 @@ Crie `motor-svg/pecas-<tema>.js` (seção 7 do `PROMPT-ROTEIRO.md`), inclua em `
 
 ## Passo 3 — planos
 Siga `motor-svg/PROMPT-ROTEIRO.md` e escreva `motor-svg/gerar_<tema>.py` no modelo de `gerar_revolta_longa.py`:
-- ~7 s por plano; mistura de cenas (27 % do tempo em exteriores de dia); mapas reais (`mapaReal`) sempre que a história mudar de lugar;
+- ~5–7 s por plano; câmera quase sempre em movimento lento e constante (zoom ~1 %/s mirando o assunto, deriva lateral), ~10 % travellings
+  em panorama, ~14 % mergulhos grandes; ângulos: frontal na maioria, de cima para inserts, três-quartos para multidões (`camera-efeitos-medidos.json`);
+- mistura de cenas (27 % do tempo em exteriores de dia); mapas Natural Earth (`mapaRef`, com mergulho mundo → país → cidade) sempre que a história mudar de lugar;
+- efeitos quando a história pedir: `chuva2`, `fogo2`, `explosao`, `fumacaCanhao`, `halo`, `sirene`, `coneLuz`, `vinheta` em inserts;
 - `chamada` 0,4–0,7/min; `pergunta` 2–4 só no 1º minuto; `cartao` por capítulo; `placa` na 1ª aparição de cada pessoa;
 - atuação (conversas, reações, joelho no passo), profundidade (`frente`, `camada`, `cam.seguir`), noites claras o bastante (tom ≤ 0,35).
 Use as medidas do banco: `especificacoes-medidas.json` (proporções, horizonte, cores), `movimentos-medidos.json` (andar, correr, câmera),
-`estatisticas-cortes-e-audio.json` (ritmo, −14 LUFS), `palavras-chave-medidas.json` (chamadas e perguntas), `biblioteca-svg.json` (peças).
+`estatisticas-cortes-e-audio.json` (ritmo, −14 LUFS), `palavras-chave-medidas.json` (chamadas e perguntas), `camera-efeitos-medidos.json`
+(câmera, ângulos, efeitos, mapas), `biblioteca-svg.json` (peças).
 
 ## Passo 4 — montar, verificar e gravar
 ```bash
@@ -47,7 +52,8 @@ python analise/mistura.py roteiro.json         # mistura de cenas e chamadas
 python render.py --workers 4 --jpg --audio narracao.wav --saida <tema>.mp4
 ```
 Antes de entregar, abra 10–15 quadros espalhados (`render.py --de X --ate Y`) e confira textos, noites, mapas e direção.
-Voz definitiva: arquivos em `narracao/b001.mp3…` e rode `montar.py` de novo (os tempos se reajustam).
+Voz definitiva: com o Voicebox aberto, `python voz_voicebox.py --perfil "<perfil>"` gera `narracao/b001.wav…`; rode `montar.py` de novo
+(os tempos se reajustam). Outra voz: salve os arquivos em `narracao/b001.mp3…` do mesmo jeito.
 
 ## Passo 5 — entregar e guardar
 - Vídeo final em `videos/` (fora do git se passar de 100 MB) e `.srt` ao lado.

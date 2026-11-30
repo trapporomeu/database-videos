@@ -39,6 +39,16 @@ python analise/verifica_direcao.py roteiro          # ninguém anda de costas (p
 python analise/mistura.py roteiro.json              # mistura de cenas e contagem de chamadas
 python render.py --workers 4 --jpg --audio narracao.wav --saida video.mp4
 ```
-**Voz definitiva:** gere cada linha de `narracao.txt` no ElevenLabs (mesma voz e configurações para todas) e salve como
-`narracao/b001.mp3`, `b002.mp3`… Rode `montar.py` de novo: os tempos dos planos se ajustam ao novo áudio. Depois grave.
+**Voz definitiva — Voicebox (grátis, roda no seu computador):**
+1. Abra o Voicebox e crie um perfil: **Clonar de áudio** com 10–30 s da SUA voz (ou de alguém que autorizou), com o texto exato no
+   campo "Texto de Referência", idioma Portuguese; ou **Voz integrada** (Kokoro: Dora, Alex, Santa falam português).
+   Nunca clone a voz de outro narrador ou canal.
+2. Em Configurações › GPU, ative a aceleração da placa NVIDIA (sem isso ele roda só no processador, bem mais lento).
+3. Na pasta `motor-svg`, com o Voicebox aberto: `python voz_voicebox.py --listar` e depois
+   `python voz_voicebox.py --perfil "Curva de Nível" --motor qwen` (gera `narracao/b001.wav`, `b002.wav`… e pula os prontos).
+4. Rode `montar.py` de novo: os tempos dos planos se ajustam ao áudio novo. Depois grave.
+Para teste rápido no Claude Code: `claude mcp add voicebox --transport http --url http://127.0.0.1:17493/mcp --header "X-Voicebox-Client-Id: claude-code"`
+dá a ferramenta `voicebox_speak`. Para gerar o vídeo inteiro use o script (mesmo perfil, motor e semente em todos os blocos).
+
+**Outra voz (ElevenLabs etc.):** gere cada linha de `narracao.txt` com a mesma voz e salve como `narracao/b001.mp3`, `b002.mp3`…
 A voz provisória fica guardada em `_tts/` pelo texto de cada bloco: mudar a ordem dos blocos não troca as falas.

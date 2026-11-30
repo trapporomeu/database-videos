@@ -1,4 +1,4 @@
-# Motor SVG v7 — documentário ilustrado 2D (1920×1080)
+# Motor SVG v8 — documentário ilustrado 2D (1920×1080)
 
 - `index.html` — player (`?render` para gravar; `&r=roteiro-demo` para trocar de roteiro)
 - `catalogo.html` — **catálogo animado de todas as peças e movimentos** (abra no navegador)
@@ -38,3 +38,12 @@ Baixe `voice-pt-br-edresson-low.tar.gz` em https://github.com/rhasspy/piper/rele
 - **Peças sob medida** por vídeo: `pecas-revolta.js` (Palácio do Catete, Escola Militar da Praia Vermelha, Avenida Central, Largo de São Francisco). Genéricas novas: `predioEcletico`, `igrejaBarroca`, `quiosque`, `bondeBurro`, `tilburi`, `barras` (gráfico que cresce).
 - `analise/mistura.py`: confere a mistura de cenas (27 % do tempo em exteriores de dia, medido) e conta chamadas/perguntas.
 - `montar.py`: cache da voz pelo texto do bloco; trilha e ducking rápidos para 30 min (antes travava).
+
+## v8 — câmera, ângulos e efeitos medidos; Voicebox
+- `camera-efeitos-medidos.json` (no banco): câmera medida em 1003 planos — quase sempre em movimento, zoom lento de ~1 %/s em
+  **velocidade constante**, mira no assunto, 10 % travellings em panorama, 14 % mergulhos grandes; ângulos e efeitos observados.
+- `motor.js`: câmera linear (sem acelerar/frear), zoom geométrico, `cam.alvo` (ponto fixo do zoom), `centralizar`, `tremor`,
+  planos mais largos que a tela (`largura`); animações `tween`, `cair`, `pulsar`, `alternar`, `faisca`.
+- `extensoes5.js`: `chuva2`, `fogo2`, `explosao`, `fumacaCanhao`, `halo`, `sirene`, `coneLuz`, `vinheta`, `plateia`, `panorama`, `mapaRef`.
+- `voz_voicebox.py`: gera a narração inteira no Voicebox local (perfil, motor e semente fixos) em `narracao/bNNN.wav`.
+- `analise/camera_planos.py` e `analise/camera_resumo.py`: refazem a medição de câmera em qualquer vídeo de referência.

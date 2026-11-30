@@ -58,3 +58,8 @@ Como e quanto aparecem as **chamadas** (palavra-chave no canto superior esquerdo
 Vídeo de 26 min (A Revolta da Vacina) gerado por `motor-svg/gerar_revolta_longa.py`; mapas com geografia real (`geo-dados.js`,
 Natural Earth, domínio público); atuação (joelho, conversa), profundidade (primeiro plano, paralaxe, câmera que acompanha),
 noites mais claras, peças sob medida por vídeo (`pecas-<tema>.js`) e verificador de mistura de cenas (`analise/mistura.py`).
+
+## camera-efeitos-medidos.json (v8)
+Câmera medida em 1003 planos dos 4 vídeos (zoom lento ~1 %/s em velocidade constante, mira no assunto, travellings em panorama,
+mergulhos de mapa), ângulos e efeitos (chuva, fogo, fumaça, halos, sirene, cone de luz, vinheta) e estilo dos mapas Natural Earth.
+Voz: `motor-svg/voz_voicebox.py` gera a narração no Voicebox local.

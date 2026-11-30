@@ -1,0 +1,92 @@
+{
+ "descricao": "Câmera, ângulos e efeitos visuais dos 4 vídeos de referência (v8). Câmera: medida automaticamente (ORB + RANSAC a 6 quadros/s, 1003 planos detectados, 836 com 3 s ou mais). Ângulos e efeitos: estimados olhando 520 quadros (1 a cada 10 s) e trechos em sequência.",
+ "camera_medida": {
+  "planos_sem_movimento_pct": {
+   "todos": 6.9,
+   "com_3s_ou_mais": 13.9
+  },
+  "zoom_de_aproximacao_pct": 57.9,
+  "zoom_de_afastamento_pct": 20.2,
+  "travelling_lateral_dominante_pct": 4.9,
+  "velocidade_zoom_pct_por_s": {
+   "p25": 0.35,
+   "mediana": 1.04,
+   "p75": 2.38
+  },
+  "zoom_total_por_plano": {
+   "aproximacao_mediana": 1.065,
+   "aproximacao_p90": 1.43,
+   "afastamento_mediana": 0.93
+  },
+  "deriva_lateral_px_por_s_1080p": {
+   "p25": 3.8,
+   "mediana": 12.7,
+   "p75": 34.9
+  },
+  "aceleracao": "nenhuma: velocidade constante do início ao fim do plano (razão bordas/meio mediana 1,00 no zoom e no pan)",
+  "ponto_fixo_do_zoom": {
+   "x_mediana": 0.58,
+   "y_mediana": 0.57,
+   "grade_3x3_pct": [
+    [
+     4,
+     4,
+     5
+    ],
+    [
+     7,
+     27,
+     21
+    ],
+    [
+     6,
+     13,
+     13
+    ]
+   ],
+   "leitura": "o zoom mira o personagem/assunto, um pouco à direita e abaixo do centro; quase nunca o céu"
+  },
+  "zoom_grande_mais_de_30pct": {
+   "pct_planos": 14.1,
+   "exemplos": [
+    "mapa-múndi → Brasil → Goiânia (~3,7×, contínuo)",
+    "porto inteiro → ponte do navio com o personagem (~4×)"
+   ]
+  },
+  "travelling_longo_mais_de_500px": {
+   "pct_planos": 10.6,
+   "maximo_px": 4454,
+   "leitura": "cenários panorâmicos de 2–3 telas: rio → acampamento; rua inteira de povoado com dezenas de pessoas"
+  },
+  "rotacao": "nenhuma (< 0,7°)",
+  "tremor": "não detectado",
+  "duracao_planos_s": {
+   "mediana_todos": 4.8,
+   "mediana_3s_ou_mais": 5.7
+  }
+ },
+ "angulos_estimados": {
+  "frontal_altura_dos_olhos": "maioria (~75–80 %): vista de lado, horizonte entre 40 % e 55 % da altura",
+  "de_cima_para_baixo": "~10–15 %: documentos, mãos escrevendo, mesas, mapas, navios/estádio vistos de cima",
+  "elevado_tres_quartos": "~5 %: multidão em fileiras que diminuem com a distância, cava/garimpo visto do alto, vale",
+  "por_cima_do_ombro_primeiro_plano": "~5 %: personagem grande cortado na borda, cena ao fundo",
+  "corte_transversal": "raro (~2 %): terreno em fatias, túnel subterrâneo",
+  "contra_plongee": "muito raro"
+ },
+ "efeitos_observados": {
+  "chuva": "riscos finos brancos semitransparentes quase verticais (~5–8°), densos, em camadas; cena acinzentada e um pouco mais escura; a câmera continua andando",
+  "fogo": "chamas laranja/amarelas com brilho no entorno e coluna de fumaça escura; à noite o fogo ilumina a cena",
+  "fumaca": "chaminés com fumaça contínua em bolas cinza; canhões soltam nuvens de bolas cinza-claras",
+  "halos": "luz forte em anéis concêntricos em faixas (lua, postes, brilho azul radioativo, sirene vermelha e azul ao fundo)",
+  "cone_de_luz": "postes e lanternas com feixe que some aos poucos; janelas acesas à noite",
+  "vinheta": "em quase todos os planos; bem mais forte em inserts de documento e objetos",
+  "noite": "céu azul-marinho, cena azulada e menos saturada, personagens ainda legíveis",
+  "explosao": "não apareceu nos quadros amostrados — usar com parcimônia (clarão curto + fumaça)",
+  "fotos_de_arquivo": "fotos reais em preto e branco aparecem como inserts em alguns vídeos (só use fotos de domínio público, com crédito)"
+ },
+ "mapas": {
+  "fonte": "Natural Earth (domínio público) — vetores de países/estados/rios; o relevo sombreado (raster 'Gray Earth with Shaded Relief') precisa ser baixado manualmente em naturalearthdata.com",
+  "estilo": "mar azul-noite com vinheta, terra cinza-azulada clara com relevo suave, fronteiras brancas finas, país em destaque laranja chapado, marcador = ponto branco com anel + nome em caixa alta; mapas regionais às vezes em cores pastel por país",
+  "movimento": "mergulho contínuo do mundo até a cidade (zoom de 3–4× em ~6 s) mirando o ponto marcado"
+ }
+}

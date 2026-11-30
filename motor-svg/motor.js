@@ -71,6 +71,16 @@ function animar(t,lt=t){
       case 'desenhar':{if(!q.len){try{q.len=el.getTotalLength()}catch(e){q.len=2000}}const d=el.dataset,k=U.ease(U.clamp((lt-(+d.de||0))/((+d.ate||3)-(+d.de||0))));
         if(el.getAttribute('stroke-dasharray')&&el.getAttribute('stroke-dasharray')!=='none'&&!q.tr){el.setAttribute('opacity',k.toFixed(3));continue}
         q.tr=1;el.setAttribute('stroke-dasharray',q.len.toFixed(1));el.setAttribute('stroke-dashoffset',(q.len*(1-k)).toFixed(1));continue}
+      /* animação genérica com início e duração (explosões, fumaça de canhão, entradas): data-de, data-dur, data-per (repete),
+         data-tx/ty (deslocamento), data-s0/s1 (escala), data-o0/o1 (opacidade), data-ox/oy (origem) */
+      case 'tween':{const d=el.dataset,de=+d.de||0,du=+d.dur||1,per=+d.per||0;let x=lt-de;if(per>0)x=((x%per)+per)%per;
+        if(x<0||(!per&&x>du&&+(d.o1??1)===0)){el.setAttribute('opacity',0);continue}
+        const k=U.clamp(x/du),q=1-Math.pow(1-k,2.2),s=+(d.s0??1)+(+(d.s1??1)-+(d.s0??1))*q,o=+(d.o0??1)+(+(d.o1??1)-+(d.o0??1))*k,ox=+d.ox||0,oy=+d.oy||0;
+        el.setAttribute('opacity',Math.max(0,o).toFixed(3));tr=`translate(${(ox+(+d.tx||0)*q).toFixed(1)} ${(oy+(+d.ty||0)*q).toFixed(1)}) scale(${s.toFixed(3)})`;break}
+      case 'cair':{const d=el.dataset,h=+d.h||1200;tr=`translate(${(-(+d.dx||0)*((t*+d.v)%h)/h).toFixed(1)} ${((t*+d.v+(+d.y0||0))%h).toFixed(1)})`;break}
+      case 'pulsar':tr=`scale(${(1+(+el.dataset.amp||.04)*S(t*TAU/(+el.dataset.per||1.6)+ph)).toFixed(3)})`;break;
+      case 'alternar':{const per=+el.dataset.per||.8;el.setAttribute('opacity',(((t/per+ph)%1)<.5?1:.15).toFixed(2));continue}
+      case 'faisca':{const k=((t/1.4+ph)%1+1)%1;tr=`translate(${(18*S(ph*7+t*3)).toFixed(1)} ${(-260*k).toFixed(1)})`;el.setAttribute('opacity',(1-k).toFixed(2));break}
       case 'surgir':el.setAttribute('opacity',U.clamp((lt-(+el.dataset.de||0))/.3).toFixed(3));continue;
       case 'crescer':{const d=el.dataset,k=U.ease(U.clamp((lt-(+d.de||0))/((+d.ate||1)-(+d.de||0)))),b=+d.base;el.setAttribute('opacity',k>0?1:0);tr=`translate(0 ${(b*(1-k)).toFixed(1)}) scale(1 ${Math.max(k,.001).toFixed(3)})`;break}
       /* atuação: virar a cabeça (olhar), concordar (aceno de cabeça), joelho que dobra no passo */
@@ -88,10 +98,17 @@ M.renderAt=function(t){
   t=U.clamp(t,0,M.total-1e-3);
   let i=M.planos.findIndex(p=>t<p.t0+p.dur);if(i<0)i=M.planos.length-1;
   const p=M.planos[i];if(M.atual!==i)construir(p);
-  const lt=t-p.t0,pr=U.clamp(lt/p.dur),e=U.ease(pr);
-  // câmera: z = zoom, c = centro (coordenadas do quadro 1920x1080)
-  const c=p.cam||{},z=U.lerp((c.z||[1,1.04])[0],(c.z||[1,1.04])[1],e),cc=c.c||[[960,540],[960,540]];
-  const cx=U.clamp(c.seguir?cc[0][0]+c.seguir*lt:U.lerp(cc[0][0],cc[1][0],e),960/z,1920-960/z),cy=U.clamp(U.lerp(cc[0][1],cc[1][1],e),540/z,1080-540/z);
+  const lt=t-p.t0,pr=U.clamp(lt/p.dur);
+  /* câmera (medida na referência v8): movimento em velocidade CONSTANTE do começo ao fim do plano (sem acelerar/frear);
+     z = zoom [início, fim] interpolado de forma geométrica (zoom grande parece uniforme); c = centro; alvo = ponto que fica parado na tela
+     durante o zoom (mergulho de mapa/cena); largura/altura = tamanho do cenário (panorama mais largo que a tela). */
+  const c=p.cam||{},e=c.ease==='suave'?U.ease(pr):pr,zz=c.z||[1,1.04],z=zz[0]*Math.pow(zz[1]/zz[0],e),cc=c.c||[[960,540],[960,540]];
+  const LW=p.largura||1920,LH=p.altura||1080;
+  let cx0=c.seguir?cc[0][0]+c.seguir*lt:U.lerp(cc[0][0],cc[1][0],e),cy0=U.lerp(cc[0][1],cc[1][1],e);
+  if(c.alvo){const [ax,ay]=c.alvo,sx=960+zz[0]*(ax-cc[0][0]),sy=540+zz[0]*(ay-cc[0][1]),k=c.centralizar?e:0;
+    cx0=ax-((sx+(960-sx)*k)-960)/z;cy0=ay-((sy+(540-sy)*k)-540)/z}
+  let cx=U.clamp(cx0,960/z,LW-960/z),cy=U.clamp(cy0,540/z,LH-540/z);
+  if(c.tremor){const a=c.tremor*Math.max(0,1-Math.abs(lt-(c.tremorEm??.3))/.8);cx+=a*Math.sin(lt*53);cy+=a*Math.sin(lt*41+1)}
   M.cam.setAttribute('transform',`translate(960 540) scale(${z.toFixed(4)}) translate(${(-cx).toFixed(1)} ${(-cy).toFixed(1)})`);
   for(const m of M.movs)m.el.setAttribute('transform',`translate(${(m.dx*pr).toFixed(1)} ${(m.dy*pr).toFixed(1)}) ${m.b}`);
   for(const m of (M.vels||[]))m.el.setAttribute('transform',`translate(${(m.v*lt).toFixed(1)} 0) ${m.b}`);

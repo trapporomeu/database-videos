@@ -26,15 +26,16 @@ const ESTILOS={escuro:{mar:'#1F2D4A',terra:'#8E98A8',borda:'#C9D0DA',grade:'#2A3
                papel:{mar:'#C9D3D0',terra:'#EFE3C8',borda:'#B8A888',grade:'#D6DCD8',texto:'#2B2420',rio:'#7FA0B8',outros:'#E4D6B8'}};
 function projetor(b){const merc=la=>Math.log(Math.tan(Math.PI/4+la*Math.PI/360));const x0=b[0],x1=b[2],y0=merc(b[1]),y1=merc(b[3]);
   const sx=1920/(x1-x0),sy=1080/((y1-y0)*180/Math.PI),s=Math.min(sx,sy),cx=(x0+x1)/2,cy=(y0+y1)/2;
-  return ([lo,la])=>[960+(lo-cx)*s,540-(merc(la)-cy)*180/Math.PI*s]}
+  return ([lo,la])=>[960+(lo-cx)*s,540-(merc(Math.max(-85,Math.min(85,la)))-cy)*180/Math.PI*s]}
 const caminho=(pr,arr,fechar=true)=>'M'+arr.map(p=>pr(p).map(v=>v.toFixed(1)).join(',')).join('L')+(fechar?'Z':'');
 ITENS.mapaReal=e=>{if(!window.GEO)return '';const st=Object.assign({},ESTILOS[e.estilo||'escuro'],e.cores||{}),b=e.bbox||[-75,-35,-33,6],pr=projetor(b);
   let s=R(-400,-300,2720,1700,st.mar);
   for(let lo=Math.ceil(b[0]/10)*10-20;lo<=b[2]+20;lo+=10)s+=`<path d="${caminho(pr,[[lo,-85],[lo,85]],false)}" stroke="${st.grade}" stroke-width="1.5" fill="none"/>`;
   for(let la=-80;la<=80;la+=10)s+=`<path d="${caminho(pr,[[b[0]-40,la],[b[2]+40,la]],false)}" stroke="${st.grade}" stroke-width="1.5" fill="none"/>`;
-  const marg=15,dentro=c=>c.g.some(an=>an.some(([lo,la])=>lo>b[0]-marg&&lo<b[2]+marg&&la>b[1]-marg&&la<b[3]+marg));
+  const marg=15,dentro=c=>c.g.some(an=>an.some(([lo,la])=>lo>b[0]-marg&&lo<b[2]+marg&&la>b[1]-marg&&la<b[3]+marg));let terras='';
   for(const [iso,c] of Object.entries(GEO.paises)){if(!dentro(c))continue;const cor=(e.destaques||{})[iso]||(e.foco&&!e.foco.includes(iso)?st.outros:st.terra);
-    s+=`<path d="${c.g.map(a=>caminho(pr,a)).join('')}" fill="${cor}" stroke="${st.borda}" stroke-width="${e.bordaLarg||2}" stroke-linejoin="round"/>`}
+    terras+=`<path d="${c.g.map(a=>caminho(pr,a)).join('')}" fill="${cor}" stroke="${st.borda}" stroke-width="${e.bordaLarg||2}" stroke-linejoin="round"/>`}
+  s+=terras;if(e._relevo)s+=`<g filter="url(#${e._relevo})" opacity="${e.relevoForca??.3}" style="mix-blend-mode:multiply">${terras.replace(/fill="[^"]*"/g,'fill="#fff"').replace(/stroke="[^"]*"/g,'stroke="none"')}</g>`;
   if(e.estados){for(const [uf,c] of Object.entries(GEO.estados)){const cor=e.estados[uf];s+=`<path d="${c.g.map(a=>caminho(pr,a)).join('')}" fill="${cor||'none'}" stroke="${st.borda}" stroke-width="1" opacity="${cor?1:.6}"/>`}}
   if(e.rios!==false){const lim=typeof e.rios==='number'?e.rios:6;for(const r of GEO.rios){if(r.r>lim)continue;for(const l of r.g)if(l.some(([lo,la])=>lo>b[0]&&lo<b[2]&&la>b[1]&&la<b[3]))s+=`<path d="${caminho(pr,l,false)}" stroke="${st.rio}" stroke-width="${Math.max(1.5,5-r.r*.5)}" fill="none" stroke-linecap="round"/>`}}
   const rot=e.rotulos===true?Object.keys(e.destaques||{}):(e.rotulos||[]);

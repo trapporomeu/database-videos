@@ -1,4 +1,4 @@
-# Prompt: narração → planos (`blocos-<tema>.json`) — motor SVG v7
+# Prompt: narração → planos (`blocos-<tema>.json`) — motor SVG v8
 
 Cole no Claude (ou no Claude Code dentro desta pasta) junto com a narração. Para 25–30 min, faça **capítulo por capítulo**
 (25–40 planos cada). Leia antes `gerar_revolta_longa.py` (exemplo completo de 27 min), `catalogo.html` (todas as peças animadas)
@@ -6,15 +6,32 @@ e o `banco/biblioteca-svg.json` do repositório.
 
 ---
 
-## 1. Ritmo e enquadramento (medido nos vídeos de referência)
-1. **Um plano a cada ~7 s** (4,5–9 s). 25–30 min ≈ 210–260 planos. Bloco longo (mais de ~19 palavras por plano) ganha
-   mais um plano — de preferência um **corte de aproximação** da mesma cena (`cortes()` em `gerar_revolta_longa.py` faz isso sozinho).
-2. **Maioria ABERTA**: pessoas pequenas (`h` 90–190), muito céu e chão, câmera quase parada (`cam.z` de 1 a 1,05; zoom medido ≈ 1,1 %/s).
-   Médios (`h` 450–650) em ~25 %. Próximos (`h` 820–950, pés fora do quadro) em ~10 %. Detalhe de objeto (`z` 1,6–2,2) às vezes.
-   22 % dos planos têm câmera parada; o resto faz zoom lento ou panorâmica lenta (mediana 14 px/s).
-3. **Mistura de cenas**: ~27 % do tempo em exteriores de dia (medido na referência). Os outros números são referência aproximada:
-   ~20 % noite/entardecer · ~20 % interiores · 10–15 % mapas e infográficos · o resto detalhes, documentos e retratos. Rode `python analise/mistura.py blocos-<tema>.json` para conferir.
-4. **Transição**: corte seco é o padrão. `"transicao":"mergulho"` (preto curto) na virada de assunto, ~1 a cada 6 planos.
+## 1. Ritmo, câmera e ângulo (medido na referência — ver `camera-efeitos-medidos.json`)
+1. **Um plano a cada ~5–7 s** (mediana medida 4,8–5,7 s). 25–30 min ≈ 230–300 planos. Bloco longo (mais de ~19 palavras por plano)
+   ganha mais um plano, de preferência um **corte de aproximação** da mesma cena (`cortes()` em `gerar_revolta_longa.py`).
+2. **A câmera quase nunca para** (só ~7–14 % dos planos). Distribuição a seguir:
+   - **~58 % zoom de aproximação lento**: `cam.z` de 1,00 → 1,06 (mediana) em ~5 s ≈ **1 %/s**; às vezes até 1,4.
+   - **~20 % zoom de afastamento**: 1,07 → 1,00.
+   - **Deriva lateral junto com o zoom**: o centro anda ~13 px/s (p75 35 px/s) — `c` muda 50–150 px no plano.
+   - **Velocidade constante do começo ao fim** (sem acelerar nem frear): o motor já faz assim; não use `ease:"suave"`.
+   - **Para onde o zoom mira**: o assunto, um pouco à direita e abaixo do centro (ponto fixo mediano x 58 %, y 57 %). Use
+     `cam.alvo:[x,y]` (o ponto fica parado na tela) em vez de mirar o céu.
+   - **~10 % travelling longo**: cenário panorâmico de 2–3 telas (`"largura":5760` no plano + `{"t":"panorama",...}`),
+     câmera percorrendo 1.500–4.500 px (rua inteira, rio → acampamento). Personagens andando no mesmo sentido.
+   - **~14 % zoom grande (mais de 30 %)**: mergulhos contínuos — mapa-múndi → país → cidade (3–4× em ~6 s, `alvo` no marcador,
+     `centralizar:true`), cena aberta → detalhe (porto → ponte do navio). Um a cada 1–2 minutos.
+   - Sem rotação, sem tremor (use `tremor` só em explosão, raro).
+3. **Ângulos** (estimado em 520 quadros):
+   - **~75–80 % frontal, na altura dos olhos** (vista de lado, horizonte 40–55 %): é o padrão.
+   - **~10–15 % de cima para baixo**: documento sobre a mesa, mãos escrevendo/assinando, mapa aberto, objetos, navios vistos de
+     cima — sempre com `vinheta` forte.
+   - **~5 % elevado em três-quartos**: multidão em fileiras que diminuem com a distância (`plateia`), cava/garimpo, vale.
+   - **~5 % por cima do ombro**: um personagem grande cortado na borda (`h` 900–1300, `x` perto de 0 ou 1920) e a cena ao fundo.
+   - **raro**: corte transversal do terreno/subsolo; contra-plongée quase nunca.
+4. **Enquadramento**: maioria ABERTA (pessoas `h` 90–190, muito céu e chão); médios (`h` 450–650) ~25 %; próximos (`h` 820–950) ~10 %.
+5. **Mistura de cenas**: ~27 % do tempo em exteriores de dia (medido). Guia aproximado para o resto: ~20 % noite/entardecer ·
+   ~20 % interiores · 10–15 % mapas e infográficos · o resto detalhes e documentos. Confira com `python analise/mistura.py`.
+6. **Transição**: corte seco é o padrão. `"transicao":"mergulho"` (preto curto) na virada de assunto, ~1 a cada 6 planos.
 
 ## 2. Textos na tela (só estes)
 | Campo | Onde fica | Quando usar |
@@ -28,8 +45,14 @@ e o `banco/biblioteca-svg.json` do repositório.
 
 Não existe legenda corrida. A cartela do canal entra sozinha antes do capítulo I (montar.py).
 
-## 3. Mapas com geografia real (`mapaReal`)
-Contornos reais do Natural Earth (domínio público) em `geo-dados.js`: 242 países (código ISO3), 27 estados (UF) e 462 rios.
+## 3. Mapas com geografia real — Natural Earth (a mesma base da referência)
+Contornos do **Natural Earth** (domínio público, naturalearthdata.com) em `geo-dados.js`: 242 países (ISO3), 27 estados (UF), 462 rios.
+**Use `mapaRef`** (estilo da referência: mar azul-noite com vinheta, terra cinza-azulada clara com relevo suave, fronteiras brancas
+finas, país em destaque laranja chapado com `destaques:{BRA:true}`); `mapaReal` continua para os estilos `claro` e `papel`.
+Mapa regional às vezes usa cores pastel por país (`destaques` com várias cores). Nunca desenhe contornos à mão.
+O relevo sombreado de verdade é um raster do Natural Earth ("Gray Earth with Shaded Relief"); o motor usa uma aproximação.
+**Mergulho de mapa**: mundo → país → cidade num plano só: `"cam":{"z":[1,3.5],"c":[[960,540],[960,540]],"alvo":[x,y],"centralizar":true}`
+onde `[x,y]` é a posição do marcador na tela (projete com a mesma `bbox`).
 ```json
 {"t":"mapaReal","bbox":[-80,-35,-30,8],"estilo":"escuro",
  "destaques":{"BRA":"#D9A441"},"estados":{"AC":"#C9573A","RJ":"#C9573A"},"rios":5,"rotulos":["BRA","PER"],
@@ -56,6 +79,24 @@ Contornos reais do Natural Earth (domínio público) em `geo-dados.js`: 242 paí
 - **Camadas**: `{"t":"camada","prof":0.7,"el":[…]}` — `prof` < 1 = longe (move menos), > 1 = perto (move mais).
 - **Câmera que acompanha**: `"cam":{"z":[1.1,1.1],"c":[[700,560],[700,560]],"seguir":60}` (px/s) para seguir quem anda.
 
+## 5b. Efeitos visuais (como aparecem na referência)
+| Efeito | Peça | Como usar |
+|---|---|---|
+| Chuva | `{"t":"chuva2","chao":960}` | riscos finos quase verticais em 3 camadas + respingos; já escurece e acinzenta a cena (`escuro`, `forca`). Céu `nublado`, `sol:false`. Câmera continua andando. |
+| Fogo | `{"t":"fogo2","x":..,"y":..,"esc":1.2}` | chamas em 3 cores, brilho pulsando, faíscas e fumaça escura. À noite, some um `halo` laranja atrás. |
+| Explosão | `{"t":"explosao","x":..,"y":..,"de":0.5}` + `cam.tremor:8,tremorEm:0.6` | clarão, anel, bolas de fumaça que crescem e sobem, estilhaços. Raro. |
+| Fumaça de canhão | `{"t":"fumacaCanhao","x":..,"y":..,"de":0.2,"per":1.6,"dir":1}` | bolas cinza-claras saindo da boca do cano (repete a cada `per`). |
+| Fumaça de chaminé | `{"t":"fumaca",...}` | contínua, bolas cinza subindo. |
+| Halo em anéis | `{"t":"halo","x":..,"y":..,"r":260,"cor":"#E8504A"}` | luz forte: lua, poste, brilho radioativo, incêndio. Faixas concêntricas. |
+| Sirene | `{"t":"sirene","x":1500,"y":600}` | anéis vermelho e azul alternando ao fundo (polícia à noite). |
+| Cone de luz | `{"t":"coneLuz","x":..,"y":..,"ang":0,"comp":560,"larg":360}` | poste, lanterna, holofote. |
+| Vinheta forte | `{"t":"vinheta","forca":0.6}` | todo insert de documento, mãos, objetos em close. |
+
+## 5c. Profundidade (mais)
+- `{"t":"plateia","horizonte":560,"yLonge":720,"yPerto":1080,"hPerto":380,"fileiras":4,"n":8}`: multidão em perspectiva, fileiras menores ao fundo.
+- Panorama: `"largura":5760` no plano + `{"t":"panorama","base":{"nome":"cidade","base":720},"partes":[{"semente":3},{"semente":5},{"semente":9}]}`
+  (mesmo tipo de fundo nas partes; uma árvore esconde cada emenda).
+
 ## 6. Noites
 `noite` (fundo) já escurece 22 % (`escuro` muda). Por cima, use **um** tom: `{"t":"tom","cor":"#101318","op":0.3}` (nunca passe de 0,35).
 Ponha `lampioes:[…]` com `acesos:true` e janelas acesas para a cena não virar um borrão escuro. Entardecer: `ceu:"poente"` + tom `#2A2422` a 0,14.
@@ -69,6 +110,7 @@ Cada tema ganha um arquivo **`pecas-<tema>.js`** com os lugares, prédios, veíc
 4. Veículos e animais: frente para +x (o motor espelha quando `vel` é negativo). Rode `analise/verifica_direcao.py`.
 Peças genéricas novas da v7 (servem a qualquer tema): `predioEcletico` (mansarda, `cupula`), `igrejaBarroca`, `quiosque`,
 `bondeBurro`, `tilburi` (`passageiro`), `barras` (gráfico de barras que cresce: `dados:[[rótulo,valor]…]`, `destaque`).
+Peças v8: `chuva2`, `fogo2`, `explosao`, `fumacaCanhao`, `halo`, `sirene`, `coneLuz`, `vinheta`, `plateia`, `panorama`, `mapaRef`.
 
 ## 8. Formato
 Cada bloco = `texto` (a fala) + `planos` (1–4, com peso `p`). O `montar.py` mede o áudio e divide o tempo pelos pesos.
