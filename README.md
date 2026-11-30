@@ -63,3 +63,7 @@ noites mais claras, peças sob medida por vídeo (`pecas-<tema>.js`) e verificad
 Câmera medida em 1003 planos dos 4 vídeos (zoom lento ~1 %/s em velocidade constante, mira no assunto, travellings em panorama,
 mergulhos de mapa), ângulos e efeitos (chuva, fogo, fumaça, halos, sirene, cone de luz, vinheta) e estilo dos mapas Natural Earth.
 Voz: `motor-svg/voz_voicebox.py` gera a narração no Voicebox local.
+
+## instaladores/
+`instalar-mcp-voicebox.bat` (+ `.ps1`): dois cliques no Windows instalam o MCP do Voicebox no Claude Code e, se você quiser, no app
+Claude para desktop. O Voicebox em si se baixa em voicebox.sh.

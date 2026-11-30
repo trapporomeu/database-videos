@@ -39,16 +39,28 @@ python analise/verifica_direcao.py roteiro          # ninguém anda de costas (p
 python analise/mistura.py roteiro.json              # mistura de cenas e contagem de chamadas
 python render.py --workers 4 --jpg --audio narracao.wav --saida video.mp4
 ```
-**Voz definitiva — Voicebox (grátis, roda no seu computador):**
-1. Abra o Voicebox e crie um perfil: **Clonar de áudio** com 10–30 s da SUA voz (ou de alguém que autorizou), com o texto exato no
-   campo "Texto de Referência", idioma Portuguese; ou **Voz integrada** (Kokoro: Dora, Alex, Santa falam português).
-   Nunca clone a voz de outro narrador ou canal.
-2. Em Configurações › GPU, ative a aceleração da placa NVIDIA (sem isso ele roda só no processador, bem mais lento).
-3. Na pasta `motor-svg`, com o Voicebox aberto: `python voz_voicebox.py --listar` e depois
-   `python voz_voicebox.py --perfil "Curva de Nível" --motor qwen` (gera `narracao/b001.wav`, `b002.wav`… e pula os prontos).
-4. Rode `montar.py` de novo: os tempos dos planos se ajustam ao áudio novo. Depois grave.
-Para teste rápido no Claude Code: `claude mcp add voicebox --transport http --url http://127.0.0.1:17493/mcp --header "X-Voicebox-Client-Id: claude-code"`
-dá a ferramenta `voicebox_speak`. Para gerar o vídeo inteiro use o script (mesmo perfil, motor e semente em todos os blocos).
+**Voz definitiva — Voicebox (grátis, roda no seu computador)**
+
+*Instalação (uma vez):* Voicebox 0.6.1 do site oficial (voicebox.sh) já instalado em `C:\Program Files\Voicebox`. Para o Claude Code
+usar o Voicebox, rode `instaladores\instalar-mcp-voicebox.bat` (faz o `claude mcp add voicebox --transport http --url
+http://127.0.0.1:17493/mcp --header "X-Voicebox-Client-Id: claude-code"` e, se você quiser, adiciona no app Claude para desktop).
+Em Configurações › GPU, ative a placa NVIDIA (sem isso roda só no processador, bem mais lento). Se o servidor aparecer "Offline",
+feche TODAS as janelas do Voicebox e abra uma só (duas janelas brigam pela porta 17493).
+
+*Voz (regra do canal):* só clonar a SUA voz ou a de alguém que gravou uma amostra nova para isso e autorizou por escrito.
+Nunca clonar voz tirada de vídeo de outro canal ou narrador (nem do Cartógrafo). Alternativas sem clonagem: vozes integradas
+(Kokoro: Dora, Alex, Santa em português; Qwen CustomVoice com instrução de estilo, ex.: "narrador de documentário, calmo, grave").
+
+*Criar o perfil (clonagem):* Criar Voz › Clonar de áudio › Enviar (10–30 s, sem música, sem eco) › **Texto de Referência** com
+exatamente o que é falado, EM PORTUGUÊS. O botão Transcrever pode devolver o texto traduzido para inglês: confira e corrija sempre.
+Idioma do perfil: Portuguese. Motor recomendado: Qwen3-TTS 1.7B (melhor para clonagem); semente fixa.
+
+*Gerar a narração do vídeo:* na pasta `motor-svg`, com o Voicebox aberto:
+`python voz_voicebox.py --listar` → `python voz_voicebox.py --perfil "<nome do perfil>" --motor qwen` (gera `narracao/b001.wav`,
+`b002.wav`… e pula os prontos; `--de 10 --ate 20 --refazer` refaz só um trecho). Ouça 3–4 blocos espalhados antes de seguir.
+Depois rode `montar.py` de novo: os tempos dos planos se ajustam ao áudio novo. Depois grave.
+No Claude Code com o MCP instalado, a ferramenta `voicebox_speak` serve para testar frases soltas; para o vídeo inteiro use o script
+(mesmo perfil, motor e semente em todos os blocos).
 
 **Outra voz (ElevenLabs etc.):** gere cada linha de `narracao.txt` com a mesma voz e salve como `narracao/b001.mp3`, `b002.mp3`…
 A voz provisória fica guardada em `_tts/` pelo texto de cada bloco: mudar a ordem dos blocos não troca as falas.

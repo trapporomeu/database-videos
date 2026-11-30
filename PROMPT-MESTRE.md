@@ -16,8 +16,9 @@ Ele liga as quatro partes do sistema:
 Antes de produzir qualquer coisa, pergunte e espere a resposta:
 1. **Tema** e recorte (período, lugar, ponto de vista).
 2. **Duração** (10 min ≈ 1.100 palavras · 25 min ≈ 3.000 · 30 min ≈ 3.500).
-3. **Voz**: Voicebox no computador (grátis, voz clonada da sua amostra ou voz integrada — padrão recomendado), provisória (Piper),
-   ElevenLabs (quantos créditos? uso comercial exige plano pago) ou gravação própria.
+3. **Voz**: Voicebox no computador (grátis; qual perfil? voz clonada só da SUA voz ou de quem autorizou com amostra nova — nunca
+   voz tirada de vídeo de outro canal; ou voz integrada), provisória (Piper), ElevenLabs (créditos? uso comercial exige plano pago)
+   ou gravação própria. Detalhes em `PROMPT-NARRACAO.md` › Voz definitiva.
 4. **Trilha**: pad sintético provisório, faixa própria (arquivo) ou sem trilha. **Efeitos sonoros**: sim/não.
 5. **Legendas**: só `.srt` separado (padrão — a referência não usa legenda corrida na tela) ou queimadas no vídeo.
 6. Se já existem **peças sob medida** (prédios, veículos, uniformes) ou fotos de referência para elas.
@@ -59,8 +60,13 @@ Voz definitiva: com o Voicebox aberto, `python voz_voicebox.py --perfil "<perfil
 - Vídeo final em `videos/` (fora do git se passar de 100 MB) e `.srt` ao lado.
 - Commit no repositório: `pecas-<tema>.js`, `gerar_<tema>.py`, `blocos-<tema>.json`, peças genéricas novas e atualização de `biblioteca-svg.json`.
 
+## Instalação do computador (uma vez)
+- Python 3, ffmpeg e Playwright (`pip install playwright` e `playwright install chromium`) para `montar.py` e `render.py`.
+- Voicebox (voicebox.sh) + `instaladores/instalar-mcp-voicebox.bat` (MCP no Claude Code; opcional no app Claude).
+
 ## Limites honestos
 - O objetivo é **fidelidade de estilo** (proporções, cores, ritmo, movimentos medidos), não copiar desenhos específicos de outro canal.
   O vídeo é do Curva de Nível e não deve ser apresentado como de outro criador.
 - Quadros de referência foram vistos a cada 10 s; movimentos finos foram medidos em trechos, não no vídeo inteiro.
-- A voz provisória é robótica; para publicar, use voz definitiva.
+- A voz provisória é robótica; para publicar, use voz definitiva (Voicebox).
+- Não clonar vozes de terceiros nem copiar desenhos, textos ou vinhetas de outros canais.
