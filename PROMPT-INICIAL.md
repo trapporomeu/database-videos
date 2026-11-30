@@ -42,7 +42,7 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
         "Server startup failed", renomeie `%APPDATA%\sh.voicebox.app\backends\cuda` para `cuda-quebrado`, reabra e baixe de novo
         (ou atualize o driver NVIDIA); sem placa, fica no processador.
    d. **Importe a minha voz:** se `GET http://127.0.0.1:17493/profiles` não listar **"Adam Narrador"**, me peça o arquivo
-      **`Adam-Narrador.zip`** (eu te passo; ele NÃO fica no repositório público). Importe pela API se o servidor tiver rota de importação
+      **`profile-adam-narrador.voicebox.zip`** (fica no meu PC em `database-videos\vozes\`; se não estiver lá, eu te passo. Ele NÃO vai para o repositório público). Importe pela API se o servidor tiver rota de importação
       (veja `http://127.0.0.1:17493/docs`); senão, no Voicebox, clique em **Vozes › Importar voz** e escolha o zip. Sem controle do
       computador, me diga exatamente onde clicar. Confira: idioma Portuguese, motor Qwen3-TTS 1.7B.
    e. **Teste:** gere uma frase curta com o perfil "Adam Narrador" (`voicebox_speak` ou `python motor-svg/voz_voicebox.py`) e me mande
@@ -92,7 +92,7 @@ Tema: <TEMA>
 ## Observações para mim (Romeu)
 - O repositório é **público**: qualquer Claude consegue ler. Para ele **enviar** mudanças, precisa de acesso de escrita
   (no Claude Code: `gh auth login` com a sua conta, ou deixe ele gerar o .zip e suba você).
-- **`Adam-Narrador.zip`** (sua voz exportada do Voicebox) é seu: guarde fora deste repositório público e entregue só a um Claude
+- **`profile-adam-narrador.voicebox.zip`** (sua voz exportada do Voicebox) é seu: guarde fora deste repositório público e entregue só a um Claude
   rodando no seu PC. Quem tiver o zip consegue falar com a sua voz.
 - O Voicebox roda no seu computador (`127.0.0.1:17493`): só um Claude rodando no seu PC (Claude Code, ou o app Claude com o MCP
   instalado por `instaladores/instalar-mcp-voicebox.bat`) consegue usá-lo. Um Claude na nuvem usa a voz provisória.

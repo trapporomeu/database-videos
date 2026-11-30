@@ -48,7 +48,7 @@ Em Configurações › GPU, ative a placa NVIDIA (sem isso roda só no processad
 feche TODAS as janelas do Voicebox e abra uma só (duas janelas brigam pela porta 17493).
 
 *Computador novo:* se não houver Voicebox, instale do site oficial, baixe Qwen3-TTS 1.7B, Kokoro 82M, Whisper e (com NVIDIA) a
-aceleração CUDA, e importe o perfil em Vozes › Importar voz com o `Adam-Narrador.zip` que o Romeu fornece (passo 4 do `PROMPT-INICIAL.md`).
+aceleração CUDA, e importe o perfil em Vozes › Importar voz com o `profile-adam-narrador.voicebox.zip` que o Romeu fornece (passo 4 do `PROMPT-INICIAL.md`).
 O zip nunca vai para o repositório.
 
 *Perfil padrão do canal:* **"Adam Narrador"** (voz do Romeu), motor `qwen` (Qwen3-TTS 1.7B), idioma pt:
