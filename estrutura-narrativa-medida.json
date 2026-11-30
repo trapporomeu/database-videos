@@ -1,0 +1,40 @@
+{
+  "_sobre": "Estrutura da NARRAÇÃO dos 4 vídeos de referência (canal Cartógrafo: Serra Pelada 26:34, Guerra do Paraguai 33:32, Fordlândia 28:40, Césio-137 27:55), medida em transcrições automáticas (Whisper small, 30/11/2026). As transcrições NÃO estão no repositório (direitos do canal); aqui só ficam medidas, funções e exemplos curtos parafraseados. Use como molde de estrutura, nunca como texto: as frases-assinatura da referência não devem ser copiadas (ver 'nao_copiar').",
+  "medidas": {
+    "palavras_por_video": {"SP": 3520, "GP": 4451, "FO": 3815, "CE": 3791},
+    "palavras_por_minuto_de_video": {"SP": 132, "GP": 133, "FO": 133, "CE": 136, "media": 133},
+    "palavras_por_minuto_de_fala": {"SP": 147, "GP": 144, "FO": 145, "CE": 154},
+    "pct_do_tempo_com_voz": "88 a 92 %",
+    "capitulos": {"SP": 11, "GP": 15, "FO": 9, "CE": 11, "duracao_media_min": 2.4, "faixa_min": "2,1 a 3,0"},
+    "inicio_do_capitulo_I": {"SP": "1:03", "GP": "1:18", "FO": "1:16", "CE": "1:20"},
+    "perguntas_gancho_na_abertura": {"SP": 4, "GP": 5, "FO": 5, "CE": 5},
+    "pedidos_de_comentario_no_meio": {"SP": 2, "GP": 3, "FO": 0, "CE": 1},
+    "plante_e_colha": "2 a 3 por vídeo (uma pessoa, um lugar ou um material apresentado cedo e retomado no fim)",
+    "encerramento_duracao_s": "50 a 90 s (capítulo 'hoje' + fecho espelhado + pedidos)"
+  },
+  "molde": [
+    {"parte": "1. Abertura fria", "tempo": "0:00–0:25", "frases": "4 a 6 curtas",
+     "funcao": "Jogar o espectador no meio da história com uma imagem forte e números grandes.",
+     "formas_medidas": ["Lugar + data seca na primeira frase (SP)", "Um elo com o cotidiano: nome de rua que todo mundo conhece (GP)", "Um paradoxo: 'uma cidade americana na Amazônia, e o dono nunca foi lá' (FO)", "Uma imagem sensorial: o pó azul que brilhava (CE)"],
+     "regras": ["Escala com número e incerteza honesta ('80 mil, talvez 100 mil')", "Um contraste antes/depois ('quatro anos antes, aqui era só uma fazenda')"]},
+    {"parte": "2. Perguntas-gancho", "tempo": "0:25–1:00", "quantidade": "4 a 5",
+     "funcao": "Promessas concretas que seguram até o fim; cada uma é respondida no vídeo.",
+     "tipos_medidos": ["Quem? (uma pessoa pouco conhecida ligada ao fato)", "Como? (um detalhe absurdo ou inesperado)", "É verdade que…? (mito que a escola ensinou)", "Quanto/quantos? (custo, mortos, toneladas)", "O que isso tem a ver com…? (ligação com um fato maior ou com hoje)"],
+     "regras": ["A última pergunta costuma ser sobre o fim ou o presente", "Quando a resposta é incerta, avisar que uma delas ainda está em debate"]},
+    {"parte": "3. Promessa e arco", "tempo": "≈10–15 s",
+     "funcao": "Prometer as respostas e resumir o percurso em uma linha 'da imagem inicial à imagem final'. Essa linha volta igual no fim."},
+    {"parte": "4. Capítulo I", "tempo": "≈1:05–1:20",
+     "funcao": "Título 'LUGAR, ANO'. Primeira frase: 'Lugar, data.' Começa numa cena pequena e concreta (um trabalhador, um navio, um ferro-velho), não no personagem famoso."},
+    {"parte": "5. Capítulos II…", "quantidade": "9 a 15, ~2–3 min cada",
+     "titulos_medidos": ["um número com unidade (60 KG, 6 M², 100 ÔNIBUS, 700 KG, 300 ANOS)", "um apelido ou cargo (O MAJOR)", "um lugar/objeto-símbolo (O LAGO, O ESTÁDIO, A SACOLA NO ÔNIBUS)", "uma pergunta curta (QUEM FICOU?)"],
+     "regras": ["Cada capítulo termina com gancho: uma pergunta ou uma frase-teaser que o título seguinte responde", "Dentro do capítulo: um fato por frase, datas e lugares precisos, citações curtas de testemunhas ('ele diria depois:')"]},
+    {"parte": "6. Respostas às perguntas", "funcao": "Quando chega a resposta, a pergunta da abertura é repetida quase igual ('Afinal, …?') e respondida com número e comparação (ex.: o ouro valeu ~1 % da dívida)."},
+    {"parte": "7. Mito × fato", "quantidade": "1 a 2", "funcao": "'Muita gente aprendeu que…' / 'todo mundo repete…' → o que as fontes mostram, com as versões divergentes e seus números (oficial × imprensa × associações)."},
+    {"parte": "8. Digressão comparativa", "quantidade": "0 a 1", "funcao": "Um capítulo que salta no tempo para comparar (Minas Gerais no século 18 × Serra Pelada) e responder uma pergunta-gancho."},
+    {"parte": "9. Pedidos no meio", "quantidade": "1 a 3 (≈25 %, 50 %, 80 % do vídeo)", "funcao": "Ao tocar numa história paralela: 'isso dava um vídeo inteiro; se quiser, comente'. Às vezes uma linha pessoal: 'se a sua família morava lá…'."},
+    {"parte": "10. Capítulo 'hoje'", "tempo": "últimos 2–3 min", "funcao": "Como está o lugar hoje, o que sobrou, o destino de cada personagem (ano em que morreu, onde vive), um fato bem recente."},
+    {"parte": "11. Fecho espelhado", "tempo": "20–40 s", "funcao": "Volta à cena da abertura com as mesmas palavras de lugar e data, fecha com uma frase em três tempos (o segredo durou X, o garimpo Y, e no lugar ficou Z) e repete a linha do arco."},
+    {"parte": "12. Pedidos finais", "tempo": "20–35 s", "funcao": "Like, comentário com pergunta ligada ao tema (de que cidade veio o seu parente? onde vocês estavam?), qual história contar depois (às vezes sugere uma e pede uma palavra-chave), compartilhar, inscrever-se. A ordem entre fecho e pedidos varia."}
+  ],
+  "nao_copiar": "Fidelidade de estrutura, não de texto. Não use as frases-assinatura da referência (a promessa de que cada pergunta terá resposta até o fim, 'Essa foi a história de…, do… ao…', 'Se você chegou até aqui…', 'A próxima história completa já está a caminho'). O Curva de Nível tem as suas: ver PROMPT-NARRACAO.md, seção 'Bordões do Curva de Nível'."
+}

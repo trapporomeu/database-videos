@@ -52,6 +52,12 @@ Medidas de andar, correr e câmera tiradas dos vídeos de referência (ver arqui
 `motor-svg/PROMPT-NARRACAO.md` → `blocos-<tema>.json` → `python montar.py` → `python render.py --audio narracao.wav`.
 Exemplo pronto: `motor-svg/blocos-revolta.json` (A Revolta da Vacina, ~10 min).
 
+## estrutura-narrativa-medida.json
+Molde da narração medido em transcrições dos 4 vídeos de referência: 133 palavras por minuto de vídeo, abertura fria de ~25 s,
+4–5 perguntas-gancho, capítulo I em ~1:05–1:20, 9–15 capítulos de ~2,4 min que terminam em gancho, mito × fato, plante e colha,
+pedidos de comentário no meio, capítulo "hoje", fecho espelhado e pedidos finais. Só medidas e funções (as transcrições não ficam
+no repositório). Usado pelo `motor-svg/PROMPT-NARRACAO.md`.
+
 ## palavras-chave-medidas.json (v7)
 Como e quanto aparecem as **chamadas** (palavra-chave no canto superior esquerdo: 0,4–0,7 por minuto, média 0,42) e as
 **perguntas-gancho** da abertura (2–4 no primeiro minuto, palavra por palavra). Campos `chamada` e `pergunta` do motor.

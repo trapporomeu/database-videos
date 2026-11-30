@@ -36,12 +36,12 @@ e o `banco/biblioteca-svg.json` do repositório.
 ## 2. Textos na tela (só estes)
 | Campo | Onde fica | Quando usar |
 |---|---|---|
-| `cartao:{num,titulo}` (no bloco) | centro, numeral dourado + título | abre cada capítulo (8–10 capítulos em 25–30 min) |
+| `cartao:{num,titulo}` (no bloco) | centro, numeral dourado + título | abre cada capítulo (9–15 capítulos em 25–33 min, ~2,4 min cada) |
 | `local:{titulo,sub}` | canto inferior esquerdo, barra dourada | 1ª vez que a história chega a um lugar/data |
 | `placa:{nome,funcao,lado}` | canto inferior | 1ª aparição de uma pessoa histórica, em plano médio/próximo |
 | `papel:{sup,titulo}` | cartão creme no alto | datas e decisões importantes — no máx. 1 a cada 8 planos |
 | **`chamada:{titulo,sub,de,ate}`** | **canto superior esquerdo** — palavra-chave branca e dourada, fio dourado curto, subtítulo pequeno | **0,4–0,7 por minuto depois da abertura** (média medida 0,42/min; ~15 em 27 min), 5–6 s cada, na virada de tema. `titulo` em 1–2 linhas separadas por `\|`, palavra dourada entre `<b>` `</b>`: `"O CANHÃO\|DE <b>MENTIRA</b>"` |
-| **`pergunta:{texto,de,ritmo}`** | **centro superior**, aparece palavra por palavra | **só na abertura: 2–4 perguntas no 1º minuto** (ganchos). Palavras-chave em `<b>` ficam douradas: `"UMA GUERRA POR CAUSA DE <b>UMA VACINA</b>?"` |
+| **`pergunta:{texto,de,ritmo}`** | **centro superior**, aparece palavra por palavra | **só na abertura: 4–5 perguntas entre 0:25 e 1:00** (ganchos). Palavras-chave em `<b>` ficam douradas: `"UMA GUERRA POR CAUSA DE <b>UMA VACINA</b>?"` |
 
 Não existe legenda corrida. A cartela do canal entra sozinha antes do capítulo I (montar.py).
 

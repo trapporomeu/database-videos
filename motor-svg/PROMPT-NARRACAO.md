@@ -11,14 +11,44 @@ Use depois das perguntas iniciais do `PROMPT-MESTRE.md` (tema, duração, voz, t
 
 ## Etapa 2 — narração
 Escreva a narração de um documentário ilustrado sobre **<TEMA>**, em português do Brasil.
-- **Tamanho**: ~3.000 palavras ≈ 25 min de vídeo; ~3.500 ≈ 30 min (a voz provisória lê ~130 palavras/min, mais cartões e pausas).
-  10 min ≈ 1.100 palavras.
-- **Estrutura**:
-  1. **Abertura (45–60 s)**: cena forte no meio da ação + **2 a 4 perguntas-gancho** que o vídeo vai responder
-     ("Uma guerra por causa de uma vacina?"). Elas viram o texto `pergunta` na tela.
-  2. **8 a 10 capítulos** numerados (I, II, III…) com título curto de 1–3 palavras. Cada capítulo = 2–4 min.
-  3. **Epílogo**: o que veio depois + uma ideia que fecha o vídeo.
-- **Plante e colha**: apresente um nome cedo ("guarde esse nome") e traga de volta mais tarde.
+- **Tamanho** (medido na referência: 133 palavras por minuto de vídeo, voz em ~90 % do tempo; 3.500–4.450 palavras em 26–33 min).
+  Com a voz **Adam Narrador** (fala ~170 palavras/min, medido num teste de 26 s) conte **~155 palavras por minuto de vídeo**:
+  10 min ≈ 1.550 · 25 min ≈ 3.900 · 30 min ≈ 4.600. Gere o capítulo I com a voz, meça a duração e ajuste o resto.
+- **Estrutura** (molde medido nos 4 vídeos de referência — detalhes e números em `estrutura-narrativa-medida.json`):
+  1. **Abertura fria (0:00–0:25, 4–6 frases curtas)**: jogue o espectador no meio da história. Comece por lugar + data secos, por
+     um elo com o cotidiano (um nome de rua, um objeto que todo mundo conhece), por um paradoxo ou por uma imagem sensorial.
+     Dê a escala com número e incerteza honesta ("oitenta mil, talvez cem mil") e um contraste antes/depois.
+  2. **4–5 perguntas-gancho (0:25–1:00)**, cada uma respondida no vídeo, de tipos diferentes: *quem?* (uma pessoa pouco conhecida),
+     *como?* (um detalhe absurdo), *é verdade que…?* (um mito de escola), *quanto/quantos?* (custo, mortos, toneladas),
+     *o que isso tem a ver com…?* (ligação com um fato maior ou com hoje). A última aponta para o fim ou para o presente.
+     Elas viram o texto `pergunta` na tela. Se uma resposta for incerta, avise que ela ainda está em debate.
+  3. **Promessa + arco (10–15 s)**: prometa as respostas com um bordão do Curva de Nível (abaixo) e resuma o percurso em uma
+     linha "do/da [imagem inicial] ao/à [imagem final]". Essa linha volta igual no fim.
+  4. **Capítulo I (entra ~1:05–1:20)**: título "LUGAR, ANO"; primeira frase "Lugar, data."; comece numa cena pequena e concreta
+     (um trabalhador, um navio, um ferro-velho), não no personagem famoso.
+  5. **Capítulos II em diante: 9 a 15 no total, ~2–3 min cada** (média medida 2,4 min). Títulos de 1–3 palavras: número com
+     unidade ("60 KG", "100 ÔNIBUS", "300 ANOS"), apelido ou cargo ("O MAJOR"), lugar/objeto-símbolo ("O ESTÁDIO"), pergunta
+     curta ("QUEM FICOU?"). **Todo capítulo termina com gancho**: uma pergunta ou frase-teaser que o título seguinte responde
+     ("Quem chega para mandar não é engenheiro. É um major…" → "O MAJOR").
+  6. **Respostas**: ao responder uma pergunta-gancho, repita-a quase igual ("Afinal, …?") e responda com número e comparação
+     (ex.: "valeu pouco mais de um por cento da dívida").
+  7. **Mito × fato (1–2 por vídeo)**: "muita gente aprendeu que…" → o que as fontes mostram, com as versões divergentes e seus
+     números (oficial × imprensa × associações). **Digressão comparativa (0–1)**: um capítulo que salta no tempo para comparar.
+  8. **Vozes**: citações curtas de testemunhas e personagens reais tiradas das fontes ("ele diria depois: …").
+  9. **Pedidos no meio (1–3, por volta de 25 %, 50 % e 80 %)**: ao tocar numa história paralela, diga que ela daria um vídeo
+     inteiro e peça para comentar; ou uma linha pessoal ("se a sua família morava lá…").
+  10. **Capítulo "hoje" (últimos 2–3 min)**: como está o lugar, o que sobrou, o destino de cada personagem, um fato recente.
+  11. **Fecho espelhado (20–40 s)**: volte à cena da abertura com as mesmas palavras de lugar e data, feche com uma frase em três
+      tempos ("o segredo durou dois meses, o garimpo doze anos, e no lugar do ouro ficou um lago") e repita a linha do arco.
+  12. **Pedidos finais (20–35 s)**: like; comentário com pergunta ligada ao tema (de que cidade veio o seu parente? onde você
+      estava?); qual história contar depois (pode sugerir uma e pedir uma palavra-chave); compartilhar; inscrever-se.
+- **Plante e colha (2–3 por vídeo)**: apresente cedo uma pessoa, um lugar ou um material ("guarde esse nome", "esse metal ainda
+  volta nesta história") e traga de volta nos capítulos finais.
+- **Bordões do Curva de Nível** (use estes ou crie outros; NUNCA copie as frases-assinatura da referência, listadas em
+  `estrutura-narrativa-medida.json` › `nao_copiar`):
+  promessa — "Guarde essas perguntas: a gente responde uma por uma, do… ao…" / "Tudo isso tem resposta. Vamos por partes.";
+  fecho — "Do… ao…: essa foi a curva desta história."; pedidos — "Se a viagem valeu, deixe o like e se inscreva no Curva de Nível.
+  Conta nos comentários… Manda para alguém que gosta de história. Na próxima, outra curva da nossa história."
 - **Tom**: explicativo, calmo, frases curtas, um fato por frase, verbos concretos. Fale com o espectador ("a gente precisa voltar alguns anos").
 - Escreva números e datas **por extenso** (a voz sintética lê melhor). Na tela os números aparecem em algarismos.
 - **Palavras-chave** (`chamada`, canto superior esquerdo): marque ~15 viradas de tema num vídeo de 27 min (0,4–0,7 por minuto,

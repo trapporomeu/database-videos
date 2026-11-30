@@ -15,7 +15,7 @@ Ele liga as quatro partes do sistema:
 ## Passo 0 — perguntas antes de começar (sempre)
 Antes de produzir qualquer coisa, pergunte e espere a resposta:
 1. **Tema** e recorte (período, lugar, ponto de vista).
-2. **Duração** (10 min ≈ 1.100 palavras · 25 min ≈ 3.000 · 30 min ≈ 3.500).
+2. **Duração** (com a voz Adam Narrador: 10 min ≈ 1.550 palavras · 25 min ≈ 3.900 · 30 min ≈ 4.600).
 3. **Voz**: padrão = **"Adam Narrador"** (a voz do Romeu no Voicebox, motor Qwen3-TTS 1.7B). Outras opções: Voicebox no computador (grátis; qual perfil? voz clonada só da SUA voz ou de quem autorizou com amostra nova — nunca
    voz tirada de vídeo de outro canal; ou voz integrada), provisória (Piper), ElevenLabs (créditos? uso comercial exige plano pago)
    ou gravação própria. Detalhes em `PROMPT-NARRACAO.md` › Voz definitiva.
@@ -25,8 +25,10 @@ Antes de produzir qualquer coisa, pergunte e espere a resposta:
 6. Se já existem **peças sob medida** (prédios, veículos, uniformes) ou fotos de referência para elas.
 
 ## Passo 1 — pesquisa e narração
-Siga `motor-svg/PROMPT-NARRACAO.md`. Entregue: narração em blocos, fontes de cada fato, lista de 2–4 perguntas-gancho, ~15 chamadas
+Siga `motor-svg/PROMPT-NARRACAO.md`. Entregue: narração em blocos, fontes de cada fato, lista de 4–5 perguntas-gancho (e onde cada uma é respondida), ~15 chamadas
 (palavras-chave), lista de capítulos e lista de peças sob medida.
+Antes de seguir, confira a narração contra o molde de `estrutura-narrativa-medida.json` (abertura fria ≤25 s, capítulo I até ~1:20,
+todo capítulo fecha com gancho, toda pergunta-gancho respondida, 2–3 "plante e colha", capítulo "hoje", fecho espelhado).
 
 ## Passo 2 — peças sob medida
 Crie `motor-svg/pecas-<tema>.js` (seção 7 do `PROMPT-ROTEIRO.md`), inclua em `index.html` e confira em `catalogo.html`.

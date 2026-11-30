@@ -19,7 +19,8 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
    - `motor-svg/PROMPT-NARRACAO.md` (pesquisa → narração → voz) e `motor-svg/PROMPT-ROTEIRO.md` (narração → planos, câmera, efeitos, mapas);
    - os JSONs da raiz (banco de estilo medido): `especificacoes-medidas.json`, `movimentos-medidos.json`, `camera-efeitos-medidos.json`,
      `palavras-chave-medidas.json`, `estatisticas-cortes-e-audio.json`, `paleta-e-luz.json`, `personagens.json`, `cenarios.json`,
-     `objetos.json`, `textos-e-placas.json`, `transicoes-capitulos.json`, `biblioteca-svg.json`;
+     `objetos.json`, `textos-e-placas.json`, `transicoes-capitulos.json`, `biblioteca-svg.json`,
+     `estrutura-narrativa-medida.json` (molde da narração: abertura, perguntas, capítulos, fecho);
    - o exemplo completo de 26 min: `motor-svg/gerar_revolta_longa.py` (modelo de como escrever os planos);
    - `EFEITOS-SONOROS.md` (efeitos sonoros por categoria, quando usar, volume e licenças).
 3. Prepare o ambiente: Python 3, ffmpeg, Node, `pip install playwright piper-tts numpy` e `playwright install chromium` (para refazer medições de câmera: `pip install opencv-python-headless`).
@@ -54,7 +55,7 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
    e como ficou o Voicebox (achou, instalou, modelos, perfil importado ou não).
 
 ## 2. Antes de produzir, me pergunte (e espere a resposta)
-Tema e recorte · duração (10 min ≈ 1.100 palavras; 25 min ≈ 3.000; 30 min ≈ 3.500) · voz (padrão: **minha voz "Adam Narrador" no
+Tema e recorte · duração (com a voz Adam Narrador: 10 min ≈ 1.550 palavras; 25 min ≈ 3.900; 30 min ≈ 4.600) · voz (padrão: **minha voz "Adam Narrador" no
 Voicebox**, motor Qwen3-TTS 1.7B; ou provisória Piper se não houver Voicebox) · trilha (pad provisório, faixa minha ou nenhuma) ·
 efeitos sonoros (sim/não — lista em `EFEITOS-SONOROS.md`) ·
 legendas (só .srt separado, que é o padrão, ou queimadas) · se já tenho fotos/referências para as peças sob medida.
@@ -64,7 +65,9 @@ legendas (só .srt separado, que é o padrão, ou queimadas) · se já tenho fot
   não cópia**: não reproduza desenhos, personagens, textos, vinhetas ou vozes de outro canal. O vídeo é do **Curva de Nível**
   (a cartela do canal entra sozinha) e nunca deve ser apresentado como de outro criador.
 - Sem legenda corrida na tela. Textos permitidos: cartão de capítulo, local, placa de nome, papel (data), **chamadas** no canto
-  superior esquerdo (0,4–0,7 por minuto) e **2–4 perguntas-gancho** só no primeiro minuto.
+  superior esquerdo (0,4–0,7 por minuto) e **4–5 perguntas-gancho** só no primeiro minuto.
+- Narração no molde medido da referência (`estrutura-narrativa-medida.json`): abertura fria, perguntas, promessa + arco, 9–15 capítulos
+  de ~2–3 min que terminam em gancho, capítulo "hoje", fecho espelhado e pedidos — com os bordões do Curva de Nível, nunca os da referência.
 - Ritmo ~5–7 s por plano; câmera quase sempre em movimento lento e constante (zoom ~1 %/s mirando o assunto), travellings em
   panorama, mergulhos de mapa; ângulos e efeitos conforme `camera-efeitos-medidos.json`.
 - Mapas só com geografia real do **Natural Earth** (domínio público) já incluída em `motor-svg/geo-dados.js` — peça `mapaRef`.
