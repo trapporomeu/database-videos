@@ -1,5 +1,7 @@
 # Banco de dados de estilo + motor SVG — canal Curva de Nível
 
+> **Claude novo, sem memória? Cole o [`PROMPT-INICIAL.md`](PROMPT-INICIAL.md).** Ele conecta o Claude a este repositório.
+>
 > **Comece por [`PROMPT-MESTRE.md`](PROMPT-MESTRE.md)**: o passo a passo do tema ao vídeo pronto, ligando este banco, o site SVG (`motor-svg/`), os prompts e as ferramentas.
 
 Referência de estilo medida: Cartógrafo (@cartografohistoria).
