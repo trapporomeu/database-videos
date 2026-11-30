@@ -44,7 +44,9 @@ python render.py --workers 4 --jpg --audio narracao.wav --saida video.mp4
 *Instalação (uma vez):* Voicebox 0.6.1 do site oficial (voicebox.sh) já instalado em `C:\Program Files\Voicebox`. Para o Claude Code
 usar o Voicebox, rode `instaladores\instalar-mcp-voicebox.bat` (faz o `claude mcp add voicebox --transport http --url
 http://127.0.0.1:17493/mcp --header "X-Voicebox-Client-Id: claude-code"` e, se você quiser, adiciona no app Claude para desktop).
-Em Configurações › GPU, ative a placa NVIDIA (sem isso roda só no processador, bem mais lento). Se o servidor aparecer "Offline",
+Em Configurações › GPU, ative a placa NVIDIA (sem isso roda só no processador, bem mais lento). Só serve para RTX 20 em diante:
+GTX 10xx (como a GTX 1060 do PC do Romeu) dá "sm_61 is not compatible" no log, então fica no processador (~11× o tempo real com
+Qwen 1.7B: 25 min de narração ≈ 4–5 h; gere por capítulo com `--de/--ate` ou deixe rodando à noite). Se o servidor aparecer "Offline",
 feche TODAS as janelas do Voicebox e abra uma só (duas janelas brigam pela porta 17493).
 
 *Computador novo:* se não houver Voicebox, instale do site oficial, baixe Qwen3-TTS 1.7B, Kokoro 82M, Whisper e (com NVIDIA) a

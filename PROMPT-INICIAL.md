@@ -41,6 +41,9 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
       - **aceleração NVIDIA (CUDA)** em Configurações › GPU, se o PC tiver placa NVIDIA (~3 GB). Se depois disso o servidor mostrar
         "Server startup failed", renomeie `%APPDATA%\sh.voicebox.app\backends\cuda` para `cuda-quebrado`, reabra e baixe de novo
         (ou atualize o driver NVIDIA); sem placa, fica no processador.
+        **Placas GTX 10xx ou mais antigas (ex.: a GTX 1060 do Romeu) não funcionam**: o log diz "sm_61 is not compatible" (o pacote só
+        aceita sm_75+, RTX 20 em diante). Nesse caso não baixe o CUDA: use Configurações › GPU › Mudar para CPU. No processador, o
+        Qwen 1.7B leva ~5 min para 26 s de fala (~11× o tempo real): gere a narração por capítulo ou deixe rodando enquanto faz os planos.
    d. **Importe a minha voz:** se `GET http://127.0.0.1:17493/profiles` não listar **"Adam Narrador"**, me peça o arquivo
       **`profile-adam-narrador.voicebox.zip`** (fica no meu PC em `database-videos\vozes\`; se não estiver lá, eu te passo. Ele NÃO vai para o repositório público). Importe pela API se o servidor tiver rota de importação
       (veja `http://127.0.0.1:17493/docs`); senão, no Voicebox, clique em **Vozes › Importar voz** e escolha o zip. Sem controle do
