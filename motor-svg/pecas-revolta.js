@@ -33,4 +33,13 @@ FUNDOS.avenidaCentral=o=>{const B=o.base??760;let s=ITENS.fundo({nome:'cidade',c
 FUNDOS.largoSaoFrancisco=o=>{const B=o.base??760;let s=ITENS.fundo({nome:'cidade',ceu:o.ceu,sol:o.sol,semente:o.semente||5,base:B,escCasas:.85,chao:'#B4A486'});
   s+=ITENS.igrejaBarroca({x:o.igrejaX??960,y:B,esc:o.igrejaEsc??1.1});return s};
 BIB.CATALOGO.pecasRevolta=['palacioCatete','escolaMilitar'];BIB.CATALOGO.fundosRevolta=['avenidaCentral','largoSaoFrancisco'];
+/* Pavilhão Mourisco (castelo da Fiocruz, Manguinhos): corpo rosado com arcos, duas torres com cúpulas e minaretes */
+ITENS.casteloMourisco=e=>{const c=e.cor||'#E3B9A0',sh=S(c,-.14),es=S(c,-.3),k=e.esc||1;
+  let s=R(-420,-360,840,360,c)+R(-420,-40,840,40,sh);
+  for(let i=0;i<7;i++){const x=-370+i*115;s+=`<path d="M${x},-200 l0,-70 q35,-40 70,0 l0,70z" fill="#5A3F38"/>`+`<path d="M${x},-60 l0,-80 q35,-45 70,0 l0,80z" fill="#5A3F38"/>`}
+  s+=R(-440,-372,880,14,es);
+  for(const tx of [-470,350]){s+=R(tx,-520,120,520,c)+R(tx,-520,120,10,es)+`<path d="M${tx+10},-520 q50,-110 100,0z" fill="#B97A4E"/>`+R(tx+55,-650,10,30,'#8A5A3A')+
+    `<path d="M${tx+40},-300 l0,-60 q20,-30 40,0 l0,60z" fill="#5A3F38"/>`+`<path d="M${tx+40},-150 l0,-60 q20,-30 40,0 l0,60z" fill="#5A3F38"/>`}
+  s+=R(-60,-470,120,110,c)+`<path d="M-60,-470 q60,-90 120,0z" fill="#B97A4E"/>`;
+  return `<g transform="translate(${e.x||0} ${e.y||0}) scale(${k})">${s}</g>`};
 })();
