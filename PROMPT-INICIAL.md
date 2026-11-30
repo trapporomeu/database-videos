@@ -92,7 +92,7 @@ Tema: <TEMA>
 ## Observações para mim (Romeu)
 - O repositório é **público**: qualquer Claude consegue ler. Para ele **enviar** mudanças, precisa de acesso de escrita
   (no Claude Code: `gh auth login` com a sua conta, ou deixe ele gerar o .zip e suba você).
-- **`profile-adam-narrador.voicebox.zip`** (sua voz exportada do Voicebox) é seu: guarde fora deste repositório público e entregue só a um Claude
+- **`profile-adam-narrador.voicebox.zip`** (sua voz exportada do Voicebox) é seu: fica em `database-videos\vozes\` (o Git ignora arquivos .zip, então não sobe), e só entregue a um Claude
   rodando no seu PC. Quem tiver o zip consegue falar com a sua voz.
 - O Voicebox roda no seu computador (`127.0.0.1:17493`): só um Claude rodando no seu PC (Claude Code, ou o app Claude com o MCP
   instalado por `instaladores/instalar-mcp-voicebox.bat`) consegue usá-lo. Um Claude na nuvem usa a voz provisória.
