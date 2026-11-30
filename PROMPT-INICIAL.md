@@ -16,11 +16,13 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
 2. Leia, nesta ordem, antes de responder qualquer coisa sobre o vídeo:
    - `PROMPT-MESTRE.md` (o passo a passo completo — ele manda em tudo);
    - `README.md` e `motor-svg/README.md` (o que existe e o que cada arquivo faz);
-   - `motor-svg/PROMPT-NARRACAO.md` (pesquisa → narração → voz) e `motor-svg/PROMPT-ROTEIRO.md` (narração → planos, câmera, efeitos, mapas);
+   - `motor-svg/PROMPT-NARRACAO.md` (pesquisa → narração → voz), `motor-svg/PROMPT-ROTEIRO.md` (narração → planos, câmera, efeitos, mapas)
+     e `motor-svg/PROMPT-THUMBNAIL.md` (thumbnail e títulos);
    - os JSONs da raiz (banco de estilo medido): `especificacoes-medidas.json`, `movimentos-medidos.json`, `camera-efeitos-medidos.json`,
      `palavras-chave-medidas.json`, `estatisticas-cortes-e-audio.json`, `paleta-e-luz.json`, `personagens.json`, `cenarios.json`,
      `objetos.json`, `textos-e-placas.json`, `transicoes-capitulos.json`, `biblioteca-svg.json`,
-     `estrutura-narrativa-medida.json` (molde da narração: abertura, perguntas, capítulos, fecho);
+     `estrutura-narrativa-medida.json` (molde da narração: abertura, perguntas, capítulos, fecho), `thumbnails-referencia.json`
+     (as thumbnails da referência: links, medidas do texto, composições);
    - o exemplo completo de 26 min: `motor-svg/gerar_revolta_longa.py` (modelo de como escrever os planos);
    - `EFEITOS-SONOROS.md` (efeitos sonoros por categoria, quando usar, volume e licenças).
 3. Prepare o ambiente: Python 3, ffmpeg, Node, `pip install playwright piper-tts numpy` e `playwright install chromium` (para refazer medições de câmera: `pip install opencv-python-headless`).
@@ -79,6 +81,7 @@ legendas (só .srt separado, que é o padrão, ou queimadas) · se já tenho fot
 
 ## 4. Pipeline (detalhes no PROMPT-MESTRE)
 pesquisa + narração em blocos → `pecas-<tema>.js` → `gerar_<tema>.py` → `python montar.py blocos-<tema>.json` →
+`thumb-<tema>.json` → `python thumbnail.py thumb-<tema>.json` (3 thumbnails + mosaico) →
 servidor local (`python -m http.server 8765` em `motor-svg`) → `verifica_direcao.py` e `analise/mistura.py` →
 confira 10–15 quadros → `python render.py --workers 4 --jpg --audio narracao.wav --saida <tema>.mp4`.
 Voz definitiva no meu PC: com o Voicebox aberto, `python voz_voicebox.py --perfil "Adam Narrador" --motor qwen` e rode `montar.py`
@@ -86,8 +89,9 @@ de novo antes de gravar. Efeitos sonoros: escolha na `EFEITOS-SONOROS.md` (cada 
 Vídeos longos: gere a narração e os planos capítulo por capítulo; mostre-me a narração antes de montar os planos.
 
 ## 5. Entrega
-- O MP4 e o `.srt`, mais um resumo curto: duração, nº de planos, chamadas, fontes usadas.
-- Tudo o que for novo (pecas, gerar_<tema>.py, blocos, peças genéricas, atualização de `biblioteca-svg.json`) num commit no repositório.
+- O MP4 e o `.srt`, as **3 thumbnails** (1280×720) com o mosaico, **3 opções de título**, e um resumo curto: duração, nº de planos,
+  chamadas, fontes usadas.
+- Tudo o que for novo (pecas, gerar_<tema>.py, blocos, thumb-<tema>.json, peças genéricas, atualização de `biblioteca-svg.json`) num commit no repositório.
   Se você não tiver permissão de push, me entregue um .zip com esses arquivos e o comando `git` para eu subir.
 - Se descobrir uma melhoria de estilo ou de ferramenta, atualize também os prompts do repositório e me diga o que mudou.
 

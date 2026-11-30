@@ -1,0 +1,187 @@
+{
+  "roteiro": "roteiro.json",
+  "variantes": [
+    {
+      "layout": "titulo",
+      "linha1": "REVOLTA DA",
+      "linha2": "VACINA",
+      "destaque": 2,
+      "t": 0.5,
+      "plano": {
+        "el": [
+          {
+            "t": "fundo",
+            "nome": "noite",
+            "semente": 35,
+            "lampioes": [
+              300,
+              1650
+            ],
+            "acesos": true
+          },
+          {
+            "t": "bonde",
+            "x": 1300,
+            "y": 930,
+            "rot": -12,
+            "esc": 1.5,
+            "cor": "#4E5E4A"
+          },
+          {
+            "t": "fogo2",
+            "x": 1480,
+            "y": 900,
+            "esc": 1.9
+          },
+          {
+            "t": "fumaca",
+            "x": 1420,
+            "y": 620,
+            "n": 7,
+            "esc": 1.6
+          },
+          {
+            "t": "multidao",
+            "n": 7,
+            "x0": 80,
+            "x1": 1850,
+            "y": 1010,
+            "h": 230,
+            "semente": 12,
+            "braco": "erguido",
+            "sujo": 0.3
+          },
+          {
+            "t": "pessoa",
+            "x": 760,
+            "y": 1190,
+            "h": 640,
+            "expressao": "grito",
+            "braco": "apontar",
+            "chapeu": "palha",
+            "pele": "#8A5A3C",
+            "camisa": "#E4D9C2",
+            "suspensorio": true,
+            "bigode": true
+          },
+          {
+            "t": "pessoa",
+            "x": 330,
+            "y": 1200,
+            "h": 600,
+            "dir": 1,
+            "expressao": "raiva",
+            "chapeu": "coco",
+            "paleto": "#3B3A45",
+            "pele": "#E1B38A",
+            "braco": "gesto"
+          }
+        ],
+        "cam": {
+          "z": [
+            1.12,
+            1.12
+          ],
+          "c": [
+            [
+              960,
+              600
+            ],
+            [
+              960,
+              600
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "layout": "titulo",
+      "linha1": "RIO, 1904",
+      "t": 0.5,
+      "plano": {
+        "el": [
+          {
+            "t": "fundo",
+            "nome": "noite",
+            "semente": 37,
+            "lampioes": [
+              300
+            ],
+            "acesos": true
+          },
+          {
+            "t": "barricada",
+            "x": 960,
+            "y": 960,
+            "w": 900,
+            "semente": 4
+          },
+          {
+            "t": "fogo2",
+            "x": 1500,
+            "y": 920,
+            "esc": 1.0
+          },
+          {
+            "t": "pessoa",
+            "x": 470,
+            "y": 1220,
+            "h": 820,
+            "dir": 1,
+            "expressao": "raiva",
+            "fuzil": true,
+            "chapeu": "kepi",
+            "paleto": "#2F3D55",
+            "calca": "#E9E4D8",
+            "bigode": true
+          },
+          {
+            "t": "pessoa",
+            "x": 1460,
+            "y": 1220,
+            "h": 800,
+            "dir": -1,
+            "expressao": "susto",
+            "braco": "gesto",
+            "chapeu": "palha",
+            "pele": "#6E4029",
+            "camisa": "#E4D9C2",
+            "suspensorio": true,
+            "cabelo": "#1D1714"
+          }
+        ],
+        "cam": {
+          "z": [
+            1.1,
+            1.1
+          ],
+          "c": [
+            [
+              960,
+              600
+            ],
+            [
+              960,
+              600
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "layout": "antes_depois",
+      "linha1": "RIO DE",
+      "linha2": "JANEIRO",
+      "destaque": 2,
+      "plano": 69,
+      "t": 0.5,
+      "planoB": 2,
+      "tB": 0.6,
+      "rotulos": [
+        "ANTES",
+        "DEPOIS"
+      ]
+    }
+  ]
+}

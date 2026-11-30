@@ -39,7 +39,7 @@ const PAL={
 function pessoa(o){
   const {x=0,y=0,h=120,dir=1,pele='#E1B38A',camisa='#F0ECE4',paleto=null,calca='#3A3632',cabelo='#402D21',chapeu=null,braco='baixo',anda=false,
     vestido=null,mv=null,bigode=false,barba=false,careca=false,cls=null,item='',fuzil=false,sapato='#3B2A22',fase=0,coque=false,suspensorio=false,
-    semcamisa=false,sujo=0,sombra=.22,faixa=null,crianca=false,sentado=false,fala=false,mochila=false,saco=false,bengala=false,vel=null}=o;
+    semcamisa=false,sujo=0,sombra=.22,faixa=null,crianca=false,sentado=false,fala=false,mochila=false,saco=false,bengala=false,vel=null,expressao=null}=o;
   const u=h/100,f=n=>(n*u).toFixed(2);
   const corre=anda==='correr';
   // quem anda olha sempre para onde vai: o sentido vem do movimento, e a velocidade é a medida (0,3×altura/s; correr 0,85)
@@ -95,8 +95,18 @@ function pessoa(o){
   // nariz-bola saindo do perfil
   s+=`<circle cx="${f(9.4)}" cy="${f(-89.6)}" r="${f(2.15)}" fill="${U.shade(pele,-.05)}"/>`;
   // olho, sobrancelha, bochecha
-  s+=`<ellipse cx="${f(5.2)}" cy="${f(-92.3)}" rx="${f(.95)}" ry="${f(1.2)}" fill="#201B1A"/>`;
-  s+=`<path d="M${f(3)},${f(-95.6)} L${f(7.6)},${f(-96.2)} L${f(7.6)},${f(-94.9)} L${f(3)},${f(-94.5)}Z" fill="${cabelo==='#B7AFA6'?'#8A8178':U.shade(cabelo,.05)}"/>`;
+  // expressão (thumbnails e closes): susto, raiva, triste, grito, sorriso — null = neutro (padrão do vídeo)
+  const corSob=cabelo==='#B7AFA6'?'#8A8178':U.shade(cabelo,.05),ex=expressao;
+  if(ex==='susto'||ex==='grito'){s+=`<ellipse cx="${f(5.3)}" cy="${f(-92.2)}" rx="${f(1.75)}" ry="${f(2.05)}" fill="#FBF7EE"/><circle cx="${f(5.9)}" cy="${f(-92.1)}" r="${f(.85)}" fill="#201B1A"/>`;
+    s+=`<path d="M${f(2.8)},${f(-96.9)} Q${f(5.3)},${f(-98.9)} ${f(7.8)},${f(-97.4)} L${f(7.8)},${f(-96.3)} Q${f(5.3)},${f(-97.6)} ${f(2.8)},${f(-95.8)}Z" fill="${corSob}"/>`}
+  else{s+=`<ellipse cx="${f(5.2)}" cy="${f(-92.3)}" rx="${f(.95)}" ry="${f(1.2)}" fill="#201B1A"/>`;
+    if(ex==='raiva')s+=`<path d="M${f(2.8)},${f(-96.6)} L${f(7.8)},${f(-94.2)} L${f(7.8)},${f(-93)} L${f(2.8)},${f(-95.3)}Z" fill="${corSob}"/>`;
+    else if(ex==='triste')s+=`<path d="M${f(2.8)},${f(-94.4)} L${f(7.8)},${f(-96.8)} L${f(7.8)},${f(-95.5)} L${f(2.8)},${f(-93.2)}Z" fill="${corSob}"/>`;
+    else s+=`<path d="M${f(3)},${f(-95.6)} L${f(7.6)},${f(-96.2)} L${f(7.6)},${f(-94.9)} L${f(3)},${f(-94.5)}Z" fill="${corSob}"/>`}
+  if(ex==='susto')s+=`<ellipse cx="${f(8.1)}" cy="${f(-83.6)}" rx="${f(1.1)}" ry="${f(1.6)}" fill="#5A2622"/>`;
+  else if(ex==='grito')s+=`<path d="M${f(6.2)},${f(-85.6)} Q${f(9.6)},${f(-86.4)} ${f(10)},${f(-84.4)} Q${f(9.4)},${f(-80.4)} ${f(6.8)},${f(-81.4)}Z" fill="#5A2622"/><path d="M${f(6.6)},${f(-85.3)} Q${f(9)},${f(-85.9)} ${f(9.6)},${f(-84.7)} L${f(6.8)},${f(-84.5)}Z" fill="#F4EEE4"/>`;
+  else if(ex==='raiva'||ex==='triste')s+=`<path d="M${f(5.6)},${f(-83.2)} Q${f(7.6)},${f(-84.8)} ${f(9.4)},${f(-83.6)}" stroke="#5A2622" stroke-width="${f(.75)}" fill="none" stroke-linecap="round"/>`;
+  else if(ex==='sorriso')s+=`<path d="M${f(5.8)},${f(-84.6)} Q${f(7.8)},${f(-82.6)} ${f(9.6)},${f(-84.6)}" stroke="#5A2622" stroke-width="${f(.75)}" fill="none" stroke-linecap="round"/>`;
   s+=`<circle cx="${f(4.6)}" cy="${f(-87.8)}" r="${f(2.3)}" fill="#E0806E" opacity=".42"/>`;
   if(bigode)s+=`<path d="M${f(5.6)},${f(-86.8)} q${f(2.2)},${f(-1.8)} ${f(5)},${f(-.2)} q${f(1.6)},${f(.8)} ${f(1.6)},${f(2.4)} q${f(-1.4)},${f(-1.8)} ${f(-3.4)},${f(-.6)} q${f(-1.8)},${f(.8)} ${f(-3.2)},${f(-1.6)}Z" fill="${cabelo}"/>`;
   if(barba)s+=`<path d="M${f(-5)},${f(-88)} Q${f(-3)},${f(-79.6)} ${f(4)},${f(-80.6)} Q${f(8.6)},${f(-81.4)} ${f(8.4)},${f(-86)} Q${f(4)},${f(-84.6)} ${f(1)},${f(-86.4)} Q${f(-2)},${f(-88)} ${f(-5)},${f(-88)}Z" fill="${cabelo}"/>`;

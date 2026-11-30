@@ -7,6 +7,8 @@
 - `roteiro.json` (A Revolta da Vacina) e `roteiro-demo.json` (demonstração dos movimentos) — rode `python json_para_js.py` após editar
 - `render.py` — `python render.py --workers 4 --jpg [--roteiro roteiro-demo] [--audio narracao.mp3]`
 - `PROMPT-ROTEIRO.md` — como escrever planos (inclui a lista completa de peças)
+- `thumbnail.py` + `thumbnail.html` + `PROMPT-THUMBNAIL.md` — thumbnails 1280×720 (3 variantes + mosaico) a partir de `thumb-<tema>.json`;
+  fonte Poppins 800 em `fontes/` (licença OFL em `fontes/POPPINS-OFL.txt`); pessoa ganhou `expressao` (susto, raiva, triste, grito, sorriso)
 - `analise/` — scripts de medição e relatório (cor, luz, câmera, céu)
 
 ## Movimento (v4) — medido nos vídeos de referência

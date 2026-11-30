@@ -52,6 +52,12 @@ Medidas de andar, correr e câmera tiradas dos vídeos de referência (ver arqui
 `motor-svg/PROMPT-NARRACAO.md` → `blocos-<tema>.json` → `python montar.py` → `python render.py --audio narracao.wav`.
 Exemplo pronto: `motor-svg/blocos-revolta.json` (A Revolta da Vacina, ~10 min).
 
+## thumbnails-referencia.json + motor-svg/PROMPT-THUMBNAIL.md + motor-svg/thumbnail.py
+As 4 thumbnails da referência (links, títulos, composições) medidas pixel a pixel: texto no alto em sans pesada (Poppins 800),
+1ª linha branca ~62 px, 2ª linha dourada #E8AE4C ~108 px, contorno #29241E de ~15 px; fórmulas antes × depois, confronto,
+paradoxo e rosto com emoção. `thumbnail.py thumb-<tema>.json` gera 3 variantes 1280×720 com as peças do motor e um mosaico
+em tamanho de celular. Exemplo: `motor-svg/thumb-revolta.json` → `thumbnail-revolta-1..3.jpg`.
+
 ## estrutura-narrativa-medida.json
 Molde da narração medido em transcrições dos 4 vídeos de referência: 133 palavras por minuto de vídeo, abertura fria de ~25 s,
 4–5 perguntas-gancho, capítulo I em ~1:05–1:20, 9–15 capítulos de ~2,4 min que terminam em gancho, mito × fato, plante e colha,

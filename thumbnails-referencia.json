@@ -1,0 +1,44 @@
+{
+  "_sobre": "Thumbnails dos 4 vídeos longos do canal de referência (Cartógrafo, @cartografohistoria), vistas em 1280x720 e medidas pixel a pixel em 30/11/2026. As imagens não ficam no repositório (são do canal); veja-as pelos links. Os títulos mudam com o tempo (o canal testa títulos): ficam aqui o título original e o atual.",
+  "thumbnails": [
+    {"id": "SP", "link_imagem": "https://i.ytimg.com/vi/rLJqeAjxuHg/maxresdefault.jpg", "video": "https://www.youtube.com/watch?v=rLJqeAjxuHg",
+     "titulo_atual": "SERRA PELADA: a cava que virou um lago", "views_30_11_2026": "434 mil",
+     "texto": ["SERRA (branco)", "PELADA (dourado)"], "rotulos": ["1983 (canto inferior esquerdo)", "HOJE (canto inferior direito)"],
+     "composicao": "Antes × depois: metade esquerda a cava lotada de garimpeiros em 1983 (laranja/ocre), metade direita o lago verde-azulado de hoje; divisa branca levemente inclinada; pôr do sol dourado ao fundo."},
+    {"id": "GP", "link_imagem": "https://i.ytimg.com/vi/1VFUgrHrfGE/maxresdefault.jpg", "video": "https://www.youtube.com/watch?v=1VFUgrHrfGE",
+     "titulo_atual": "GUERRA DO PARAGUAI: a história completa", "views_30_11_2026": "3,6 mil",
+     "texto": ["GUERRA DO (branco)", "PARAGUAI (dourado)"],
+     "composicao": "Confronto simétrico: dois cavaleiros (oficial brasileiro × paraguaio de vermelho) avançando um contra o outro no centro, tropas atrás de cada um, bandeira de cada país nas pontas, sol se pondo exatamente no meio, poeira e fumaça."},
+    {"id": "FO", "link_imagem": "https://i.ytimg.com/vi/48SCE6uoCJM/maxresdefault.jpg", "video": "https://www.youtube.com/watch?v=48SCE6uoCJM",
+     "titulo_original": "HENRY FORD: o homem que levou os Estados Unidos para a Amazônia", "titulo_atual": "FORDLÂNDIA: o plano secreto de Henry Ford no Brasil", "views_30_11_2026": "600",
+     "texto": ["CIDADE (branco)", "AMERICANA (branco)"],
+     "composicao": "Paradoxo visual: casas americanas brancas com cerca de madeira e bandeira dos EUA no meio da mata tropical; o protagonista (velho de chapéu e terno) de meio corpo na borda direita, olhando a cena."},
+    {"id": "CE", "link_imagem": "https://i.ytimg.com/vi/yfDKfP2mbas/maxresdefault.jpg", "video": "https://www.youtube.com/watch?v=yfDKfP2mbas",
+     "titulo_original": "CÉSIO-137: o maior acidente radiológico do mundo foi no Brasil", "titulo_atual": "O PIOR ACIDENTE RADIOLÓGICO DA HISTÓRIA FOI NO BRASIL", "views_30_11_2026": "291",
+     "texto": ["GOIÂNIA, 1987 (branco, uma linha)"],
+     "composicao": "Ação com emoção: técnico de roupa branca e máscara passando o detector num homem assustado (sobrancelhas para cima, suor), fila de pessoas no estádio ao fundo, barracas, bandeira do Brasil."}
+  ],
+  "medidas_do_texto_1280x720": {
+    "fonte": "sans geométrica pesada (parecida com Poppins ExtraBold 800), tudo em maiúsculas",
+    "posicao": "centralizado no alto; nada de texto no meio da imagem",
+    "linha_1": "branca #FDF8EC, altura das maiúsculas ~62 px (8,6 % da altura), topo em y≈35",
+    "linha_2": "dourada #E8AE4C (ou branca), altura das maiúsculas ~108 px (15 % da altura), de y≈139 a y≈250; ocupa até ~84 % da largura",
+    "linha_unica": "branca, maiúsculas ~75 px, topo em y≈37",
+    "contorno": "grosso, marrom-quase-preto #29241E, ~15 px para fora da letra, com sombra suave embaixo",
+    "rotulos_de_canto": "brancos com o mesmo contorno, maiúsculas ~48 px, a ~35 px das bordas inferiores",
+    "palavras": "1 a 3 palavras no total (nunca uma frase); o texto NÃO repete o título do vídeo, complementa: nome do lugar/tema, 'LUGAR, ANO' ou um paradoxo ('CIDADE AMERICANA')"
+  },
+  "padroes_de_imagem": [
+    "Uma única ideia legível no tamanho de celular: antes×depois, confronto, paradoxo ou um rosto com emoção",
+    "Personagens grandes (cabeça e tronco ocupando 40–70 % da altura), no terço de baixo e nas laterais; rosto visível e com expressão (susto, tensão, raiva)",
+    "Terço de cima livre (céu) para o título",
+    "Bandeiras como identificação de país (3 das 4 têm a do Brasil)",
+    "Luz quente (pôr do sol dourado) ou céu azul limpo; cores saturadas e contraste alto, mais que nos quadros do vídeo",
+    "Sem setas, círculos vermelhos, logotipo do canal ou molduras",
+    "Arte mais detalhada que a do vídeo (parece pintada à parte), mas no mesmo estilo de personagens"
+  ],
+  "titulos_do_video": {
+    "formas": ["TEMA EM MAIÚSCULAS: complemento em minúsculas (SERRA PELADA: a cava que virou um lago)", "frase-afirmação toda em maiúsculas (O PIOR ACIDENTE RADIOLÓGICO DA HISTÓRIA FOI NO BRASIL)", "promessa de completude (GUERRA DO PARAGUAI: a história completa)"],
+    "observacao": "O canal troca títulos depois de publicar (teste A/B): Fordlândia e Césio-137 já mudaram de título."
+  }
+}

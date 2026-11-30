@@ -67,6 +67,7 @@ onde `[x,y]` é a posição do marcador na tela (projete com a mesma `bbox`).
 ## 4. Atuação dos personagens
 - Andar medido: passo 0,63 s, pernas ±19°, **joelho dobra na fase de balanço** (automático em `anda:true`), cabeça sobe/desce 1,2 %.
   Correr: `anda:"correr"` (ciclo 0,62 s, pernas ±40°). Quem anda **sempre olha para onde vai** — o motor vira a pessoa pelo sinal de `vel`/`mv`.
+- Rosto (`expressao`): susto, raiva, triste, grito, sorriso (padrão: neutro). Use em closes e nas thumbnails.
 - Poses (`braco`): baixo, cruzado, segurar, apontar, erguido, cabeca, costas, picareta, pa, ombro (+`saco`), aperto, gesto,
   arremessar, discursar, mirar (fuzil), cartaz (+`texto`). `fala:true` mexe a cabeça. `cls:"balanco"` (respira) ou `"pular"` (protesto).
 - **Conversa**: `{"t":"conversa","x":960,"y":990,"h":330,"a":{…pessoa},"b":{…pessoa}}` — duas pessoas sentadas a uma mesa de bar, falando e gesticulando.

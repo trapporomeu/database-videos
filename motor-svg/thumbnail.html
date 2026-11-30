@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Thumbnail — Curva de Nível</title>
+<!-- Gera a thumbnail (1280x720) com as mesmas peças do vídeo. Usado por thumbnail.py; também abre no navegador:
+     thumbnail.html?s=thumb-revolta&v=0&p=pecas-revolta  (s = arquivo de especificação sem .json, v = variante, p = pecas extras) -->
+<style>
+@font-face{font-family:'Poppins';font-weight:800;src:url(fontes/poppins-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:700;src:url(fontes/poppins-latin-700-normal.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0}
+html,body{background:#111;width:1280px;height:720px;overflow:hidden}
+#thumb{position:relative;width:1280px;height:720px;overflow:hidden;background:#000}
+.camada{position:absolute;inset:0}
+.camada svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#stage svg,#copiaA svg{filter:var(--grade,saturate(1.35) contrast(1.08) brightness(1.03))}
+.ov,#plate,#chamada,#pergunta,#papel{display:none}
+#copiaA{clip-path:polygon(0 0,var(--cx0,51.5%) 0,var(--cx1,47%) 100%,0 100%)}
+#divisa{position:absolute;inset:0;pointer-events:none}
+/* texto: medido nas 4 thumbnails da referência (1280x720) */
+#titulo{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;text-align:center;
+  font-family:'Poppins',sans-serif;font-weight:800;text-transform:uppercase;line-height:1;pointer-events:none}
+.ln{white-space:nowrap;color:#FDF8EC;-webkit-text-stroke:var(--tr,30px) #29241E;paint-order:stroke fill;
+  text-shadow:0 8px 22px rgba(0,0,0,.45);letter-spacing:.005em}
+.ln.ouro{color:#E8AE4C}
+.rot{position:absolute;bottom:34px;font:800 68px/1 'Poppins',sans-serif;color:#FDF8EC;-webkit-text-stroke:22px #29241E;paint-order:stroke fill;
+  text-shadow:0 6px 16px rgba(0,0,0,.45);text-transform:uppercase}
+.rot.e{left:40px}.rot.d{right:40px}
+</style>
+</head>
+<body>
+<div id="thumb">
+  <div class="camada" id="copiaB"></div>
+  <div class="camada" id="copiaA"></div>
+  <div class="camada" id="vivo">
+    <div class="stage" id="stage" style="position:absolute;inset:0">
+      <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="vig" cx="50%" cy="42%" r="80%"><stop offset=".38" stop-color="#000" stop-opacity="0"/><stop offset=".75" stop-color="#1A1208" stop-opacity=".22"/><stop offset="1" stop-color="#1A1208" stop-opacity=".55"/></radialGradient>
+          <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".8"/><stop offset="1" stop-color="#FFE7A8" stop-opacity="0"/></radialGradient>
+          <radialGradient id="fireglow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FF9A3C" stop-opacity=".75"/><stop offset="1" stop-color="#FF9A3C" stop-opacity="0"/></radialGradient>
+        </defs>
+        <g id="cam"></g>
+        <rect width="1920" height="1080" fill="url(#vig)" pointer-events="none"/>
+      </svg>
+      <div class="ov" id="dim"></div>
+      <div class="ov" id="card"><div class="n" id="cn"></div><div class="l"></div><div class="t" id="ct"></div></div>
+      <div id="plate"><div class="tx"><div class="nm" id="pn"></div><div class="rl" id="pr"></div></div><div class="bar"></div></div>
+      <div id="chamada"><div class="k" id="kt"></div><div class="l"></div><div class="s" id="ks"></div></div>
+      <div id="pergunta"></div>
+      <div id="papel"><div class="s" id="ps"></div><div class="t" id="pt"></div></div>
+      <div class="ov" id="fade"></div>
+    </div>
+  </div>
+  <svg id="divisa" viewBox="0 0 1280 720"></svg>
+  <div id="titulo"></div>
+</div>
+<script src="biblioteca.js"></script>
+<script src="extensoes.js"></script>
+<script src="extensoes2.js"></script><script src="extensoes3.js"></script><script src="geo-dados.js"></script><script src="extensoes4.js"></script><script src="extensoes5.js"></script>
+<script>
+const Q=new URLSearchParams(location.search);
+const carregar=src=>new Promise((ok,erro)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=erro;document.body.appendChild(s)});
+(async function(){
+  for(const p of (Q.get('p')||'').split(',').filter(Boolean))await carregar(p.endsWith('.js')?p:p+'.js');
+  await carregar('motor.js');
+  const spec=await (await fetch((Q.get('s')||'thumb')+'.json',{cache:'no-store'})).json();
+  const variantes=Array.isArray(spec.variantes)?spec.variantes:[spec];
+  const v=Object.assign({},spec,variantes[+Q.get('v')||0]);delete v.variantes;
+  let rot=null;
+  const pegaPlano=async x=>{if(typeof x!=='number')return x;
+    if(!rot)rot=await (await fetch(v.roteiro||'roteiro.json',{cache:'no-store'})).json();
+    return JSON.parse(JSON.stringify(rot.planos[x]))};
+  const desenha=async(pl,frac)=>{pl=await pegaPlano(pl);const dur=pl.dur||5;
+    ['cartao','placa','papel','local','chamada','pergunta','transicao'].forEach(k=>delete pl[k]);
+    if(v.cam&&!v.camB)pl.cam=Object.assign({},pl.cam||{},v.cam);
+    const M=MOTOR.init({planos:[Object.assign({},pl,{dur})]});M.atual=-1;M.renderAt(dur*(frac??0.5));};
+  if(v.grade)document.documentElement.style.setProperty('--grade',v.grade);
+  try{await Promise.all(['800 40px Poppins','700 40px Poppins'].map(f=>document.fonts.load(f)))}catch(e){}
+  const $=id=>document.getElementById(id);
+  const copia=()=>{const c=$('stage').querySelector('svg').cloneNode(true);c.querySelectorAll('#cam').forEach(e=>e.removeAttribute('id'));return c};
+  if(v.layout==='antes_depois'){
+    // lado esquerdo = plano A (antes), lado direito = plano B (depois), divisa branca levemente inclinada
+    if(v.camA){v.cam=v.camA}await desenha(v.plano,v.t);$('copiaA').appendChild(copia());
+    v.cam=v.camB||null;await desenha(v.planoB,v.tB);$('copiaB').appendChild(copia());
+    $('vivo').style.display='none';
+    const [a,b]=v.divisa||[0.515,0.47];document.documentElement.style.setProperty('--cx0',a*100+'%');document.documentElement.style.setProperty('--cx1',b*100+'%');
+    $('divisa').innerHTML=`<line x1="${a*1280}" y1="-5" x2="${b*1280}" y2="725" stroke="#FDF8EC" stroke-width="5"/>`;
+  }else{await desenha(v.plano,v.t)}
+  // título: 1 linha (branca, média) ou 2 linhas (1ª branca menor, 2ª grande; destaque dourado)
+  const linhas=[v.linha1,v.linha2].filter(Boolean),T=$('titulo');
+  const tam=linhas.length===2?[88,155]:[107];
+  const topo=linhas.length===2?[14,0]:[16];
+  linhas.forEach((tx,i)=>{const d=document.createElement('div');d.className='ln'+((v.destaque??2)===i+1?' ouro':'');d.textContent=tx;
+    d.style.fontSize=tam[i]+'px';d.style.marginTop=(i===0?topo[0]:-2)+'px';d.style.setProperty('--tr',Math.round(tam[i]*(i===0&&linhas.length===2?.34:.2))+'px');T.appendChild(d);
+    let f=tam[i];while(d.scrollWidth>1180&&f>40){f-=4;d.style.fontSize=f+'px'}});
+  (v.rotulos||[]).forEach((tx,i)=>{if(!tx)return;const d=document.createElement('div');d.className='rot '+(i?'d':'e');d.textContent=tx;$('thumb').appendChild(d)});
+  window.PRONTO=true;
+})();
+</script>
+</body>
+</html>
