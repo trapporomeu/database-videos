@@ -47,6 +47,10 @@ http://127.0.0.1:17493/mcp --header "X-Voicebox-Client-Id: claude-code"` e, se v
 Em Configurações › GPU, ative a placa NVIDIA (sem isso roda só no processador, bem mais lento). Se o servidor aparecer "Offline",
 feche TODAS as janelas do Voicebox e abra uma só (duas janelas brigam pela porta 17493).
 
+*Computador novo:* se não houver Voicebox, instale do site oficial, baixe Qwen3-TTS 1.7B, Kokoro 82M, Whisper e (com NVIDIA) a
+aceleração CUDA, e importe o perfil em Vozes › Importar voz com o `Adam-Narrador.zip` que o Romeu fornece (passo 4 do `PROMPT-INICIAL.md`).
+O zip nunca vai para o repositório.
+
 *Perfil padrão do canal:* **"Adam Narrador"** (voz do Romeu), motor `qwen` (Qwen3-TTS 1.7B), idioma pt:
 `python voz_voicebox.py --perfil "Adam Narrador" --motor qwen`.
 

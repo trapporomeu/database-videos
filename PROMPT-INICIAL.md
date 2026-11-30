@@ -25,7 +25,30 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
 3. Prepare o ambiente: Python 3, ffmpeg, Node, `pip install playwright piper-tts numpy` e `playwright install chromium` (para refazer medições de câmera: `pip install opencv-python-headless`).
    Voz provisória (Piper, licença CC BY 4.0): baixe `https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-pt-br-edresson-low.tar.gz`,
    extraia e coloque `pt-br-edresson-low.onnx` e `pt-br-edresson-low.onnx.json` em `motor-svg/vozes/`.
-4. Confirme para mim em 2–3 linhas que leu o repositório (diga quantas peças tem a biblioteca e quais são as etapas do PROMPT-MESTRE).
+4. **Voicebox (a voz do canal).** Só se você estiver rodando no meu computador (Windows, Claude Code ou app Claude com controle do
+   computador). Um Claude na nuvem pula este passo e usa a voz provisória.
+   a. **Procure o Voicebox:** existe `C:\Program Files\Voicebox\` (ou `%LOCALAPPDATA%\Programs\Voicebox\`)? Se ele já estiver aberto,
+      `curl http://127.0.0.1:17493/health` responde. Se já estiver instalado e aberto, use essa janela: **nunca abra uma segunda janela
+      do Voicebox** (duas brigam pela porta 17493 e quebram downloads em andamento). Se estiver fechado, peça para eu abrir.
+   b. **Se não encontrar, instale:** baixe o instalador para Windows **só do site oficial `https://voicebox.sh`** (versão 0.6.1 ou mais
+      nova), me diga o nome e o tamanho do arquivo e espere meu "ok" antes de rodar. Depois rode `instaladores\instalar-mcp-voicebox.bat`
+      (liga o MCP do Voicebox ao Claude).
+   c. **Baixe os mesmos modelos de IA do meu PC** (Configurações › Modelos, ou pela API do servidor; não feche o Voicebox até cada um
+      chegar a 100 %):
+      - **Qwen3-TTS 1.7B** — o motor da minha voz clonada (obrigatório);
+      - **Kokoro 82M** — vozes prontas em português (Dora, Alex, Santa), reserva sem clonagem;
+      - **Whisper** (transcrição) — usado pelo botão Transcrever;
+      - **aceleração NVIDIA (CUDA)** em Configurações › GPU, se o PC tiver placa NVIDIA (~3 GB). Se depois disso o servidor mostrar
+        "Server startup failed", renomeie `%APPDATA%\sh.voicebox.app\backends\cuda` para `cuda-quebrado`, reabra e baixe de novo
+        (ou atualize o driver NVIDIA); sem placa, fica no processador.
+   d. **Importe a minha voz:** se `GET http://127.0.0.1:17493/profiles` não listar **"Adam Narrador"**, me peça o arquivo
+      **`Adam-Narrador.zip`** (eu te passo; ele NÃO fica no repositório público). Importe pela API se o servidor tiver rota de importação
+      (veja `http://127.0.0.1:17493/docs`); senão, no Voicebox, clique em **Vozes › Importar voz** e escolha o zip. Sem controle do
+      computador, me diga exatamente onde clicar. Confira: idioma Portuguese, motor Qwen3-TTS 1.7B.
+   e. **Teste:** gere uma frase curta com o perfil "Adam Narrador" (`voicebox_speak` ou `python motor-svg/voz_voicebox.py`) e me mande
+      para eu ouvir antes de narrar o vídeo inteiro.
+5. Confirme para mim em 2–3 linhas que leu o repositório (diga quantas peças tem a biblioteca e quais são as etapas do PROMPT-MESTRE)
+   e como ficou o Voicebox (achou, instalou, modelos, perfil importado ou não).
 
 ## 2. Antes de produzir, me pergunte (e espere a resposta)
 Tema e recorte · duração (10 min ≈ 1.100 palavras; 25 min ≈ 3.000; 30 min ≈ 3.500) · voz (padrão: **minha voz "Adam Narrador" no
@@ -69,6 +92,8 @@ Tema: <TEMA>
 ## Observações para mim (Romeu)
 - O repositório é **público**: qualquer Claude consegue ler. Para ele **enviar** mudanças, precisa de acesso de escrita
   (no Claude Code: `gh auth login` com a sua conta, ou deixe ele gerar o .zip e suba você).
+- **`Adam-Narrador.zip`** (sua voz exportada do Voicebox) é seu: guarde fora deste repositório público e entregue só a um Claude
+  rodando no seu PC. Quem tiver o zip consegue falar com a sua voz.
 - O Voicebox roda no seu computador (`127.0.0.1:17493`): só um Claude rodando no seu PC (Claude Code, ou o app Claude com o MCP
   instalado por `instaladores/instalar-mcp-voicebox.bat`) consegue usá-lo. Um Claude na nuvem usa a voz provisória.
 - Não coloque senhas, tokens ou chaves no repositório.
