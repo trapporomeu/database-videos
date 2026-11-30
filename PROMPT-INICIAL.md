@@ -22,7 +22,8 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
      `palavras-chave-medidas.json`, `estatisticas-cortes-e-audio.json`, `paleta-e-luz.json`, `personagens.json`, `cenarios.json`,
      `objetos.json`, `textos-e-placas.json`, `transicoes-capitulos.json`, `biblioteca-svg.json`,
      `estrutura-narrativa-medida.json` (molde da narração: abertura, perguntas, capítulos, fecho), `thumbnails-referencia.json`
-     (as thumbnails da referência: links, medidas do texto, composições);
+     (as thumbnails da referência: links, medidas do texto, composições), `fogo-medido.json` (como é o fogo) e
+     `fontes-e-tipografia.json` (fontes de cada texto);
    - o exemplo completo de 26 min: `motor-svg/gerar_revolta_longa.py` (modelo de como escrever os planos);
    - `EFEITOS-SONOROS.md` (efeitos sonoros por categoria, quando usar, volume e licenças).
 3. Prepare o ambiente: Python 3, ffmpeg, Node, `pip install playwright piper-tts numpy` e `playwright install chromium` (para refazer medições de câmera: `pip install opencv-python-headless`).
@@ -72,6 +73,9 @@ legendas (só .srt separado, que é o padrão, ou queimadas) · se já tenho fot
   de ~2–3 min que terminam em gancho, capítulo "hoje", fecho espelhado e pedidos (as frases de fórmula de abertura e fecho podem ser usadas).
 - Ritmo ~5–7 s por plano; câmera quase sempre em movimento lento e constante (zoom ~1 %/s mirando o assunto), travellings em
   panorama, mergulhos de mapa; ângulos e efeitos conforme `camera-efeitos-medidos.json`.
+- Fonte dos títulos: **Bricolage Grotesque 800** (já no motor) nas chamadas, perguntas e thumbnails; cartões de capítulo em Fraunces;
+  nomes nos rodapés em Barlow Condensed. Não troque as fontes.
+- Fogo só com as peças `fogo`, `fogo2` (fileira sobre toras) e `fogueira`, no padrão medido em `fogo-medido.json`.
 - Mapas só com geografia real do **Natural Earth** (domínio público) já incluída em `motor-svg/geo-dados.js` — peça `mapaRef`.
 - Cada vídeo ganha um arquivo `motor-svg/pecas-<tema>.js` com os lugares, prédios, veículos e objetos únicos daquela história.
 - Ninguém anda de costas (`analise/verifica_direcao.py` tem que dar 0 problemas).
