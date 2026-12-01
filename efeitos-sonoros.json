@@ -43,7 +43,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−18 dB",
    "duracao": "0,5–1 s",
-   "buscar_como": "whoosh, swoosh, swish"
+   "buscar_como": "whoosh, swoosh, swish",
+   "epidemic_sound": {
+    "titulo": "Swooshes, Whoosh, Wind",
+    "duracao_s": 1.6,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/a951b5b5-4deb-454c-952b-560193d79b99/",
+    "alternativa": "Swooshes, Whoosh, Designed, Swoosh, Light",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/c52cf22f-9ad0-4e26-b841-f5951a4f7526/",
+    "obs": null
+   }
   },
   {
    "categoria": "Transição e edição",
@@ -53,7 +61,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−14 dB",
    "duracao": "1–3 s",
-   "buscar_como": "cinematic boom, impact hit, sub drop"
+   "buscar_como": "cinematic boom, impact hit, sub drop",
+   "epidemic_sound": {
+    "titulo": "Designed, Boom, Cinematic, Deep, Boom, Impact",
+    "duracao_s": 2.8,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/2f0a40ab-f23a-4927-a911-1d70459d52e7/",
+    "alternativa": "Designed, Boom, Low Hit",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/6d82b75c-2d2f-40b3-9e1b-4d822c1173d5/",
+    "obs": null
+   }
   },
   {
    "categoria": "Transição e edição",
@@ -63,7 +79,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "2–6 s",
-   "buscar_como": "riser, tension build, swell"
+   "buscar_como": "riser, tension build, swell",
+   "epidemic_sound": {
+    "titulo": "Designed, Riser, Transition, Fast, Short, Suspense",
+    "duracao_s": 4.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/06fbc2c4-c0bc-4041-b985-eb375a6066b0/",
+    "alternativa": "Designed, Riser, Low Risers",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/e705e6f7-6b2b-4083-99de-2ef6327a6771/",
+    "obs": null
+   }
   },
   {
    "categoria": "Transição e edição",
@@ -73,7 +97,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−18 dB",
    "duracao": "0,5–1 s",
-   "buscar_como": "page turn, paper slide, paper rustle"
+   "buscar_como": "page turn, paper slide, paper rustle",
+   "epidemic_sound": {
+    "titulo": "Page Turn 03",
+    "duracao_s": 1.0,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/4cc96f50-79bf-403b-ac67-384d1947a81e/",
+    "alternativa": "Paper, Friction, Sheet, Laminated, Slide On Wooden Table",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/6a2298cb-c05a-44c7-9bc2-8759eba61d89/",
+    "obs": null
+   }
   },
   {
    "categoria": "Transição e edição",
@@ -83,7 +115,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "0,2 s",
-   "buscar_como": "pop, bubble pop, ui pop"
+   "buscar_como": "pop, bubble pop, ui pop",
+   "epidemic_sound": {
+    "titulo": "Cartoon, Pop, Small Lid",
+    "duracao_s": 0.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/5c5c3085-0e0b-4c29-bba3-c8779dc6daa9/",
+    "alternativa": "Water, Bubbles, Bubble, Single Pop 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/b359f164-2fc5-4d46-9442-6b155977b8ac/",
+    "obs": null
+   }
   },
   {
    "categoria": "Transição e edição",
@@ -93,7 +133,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "0,1 s cada",
-   "buscar_como": "tick, click, counter"
+   "buscar_como": "tick, click, counter",
+   "epidemic_sound": {
+    "titulo": "Clocks, Tick, Ticking 02",
+    "duracao_s": 6.7,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/bc11a1d0-c5ec-46bc-a0d2-9b7944f94216/",
+    "alternativa": "Mechanical, Click, Metal Click, Close, Variations 01",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/d3de2d34-82a2-4095-acc9-176a2f0b2500/",
+    "obs": "Cortar 1 tique do arquivo."
+   }
   },
   {
    "categoria": "Transição e edição",
@@ -103,7 +151,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "0,5–1 s",
-   "buscar_como": "sparkle, chime, shimmer"
+   "buscar_como": "sparkle, chime, shimmer",
+   "epidemic_sound": {
+    "titulo": "Magic, Shimmer, Spell, Cast, Heal, Holy, Cleanse, Positive, Twinkle, Glimmer 03",
+    "duracao_s": 4.1,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/459b6689-8c98-494c-8db7-5e55fc2977d7/",
+    "alternativa": "Musical, Chime, Wind Chimes, Short, Hit",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/c37f491b-819b-4c8e-9949-facd00cbe394/",
+    "obs": null
+   }
   },
   {
    "categoria": "Transição e edição",
@@ -113,7 +169,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "1–2 s",
-   "buscar_como": "typewriter typing, typewriter bell"
+   "buscar_como": "typewriter typing, typewriter bell",
+   "epidemic_sound": {
+    "titulo": "Communications, Typewriter, Old, Typewriter, Hermes, Typing 02",
+    "duracao_s": 2.5,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/1b299974-5308-46a4-8b60-b4b97285efd2/",
+    "alternativa": "Bells, Misc, Ding, Typewriter, Brailler Perkins",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/3dbdd803-afe1-4da5-a398-5b0f297629c5/",
+    "obs": null
+   }
   },
   {
    "categoria": "Transição e edição",
@@ -123,7 +187,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−18 dB",
    "duracao": "0,3 s",
-   "buscar_como": "camera shutter, old camera flash"
+   "buscar_como": "camera shutter, old camera flash",
+   "epidemic_sound": {
+    "titulo": "Communications, Camera, Take Photo, Designed, Flash, Shutter Click, Old Camera",
+    "duracao_s": 0.8,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/ecb8f6df-d2a6-4f6f-b286-869f367a6e10/",
+    "alternativa": "Communications, Camera, KMZ Zenit 12XP Camera, Shutter 01",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/075b129e-49ec-4155-b840-1f167fefa6c8/",
+    "obs": null
+   }
   },
   {
    "categoria": "Transição e edição",
@@ -133,7 +205,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "em loop",
-   "buscar_como": "film projector, 16mm projector"
+   "buscar_como": "film projector, 16mm projector",
+   "epidemic_sound": {
+    "titulo": "Communications, Audio Visual, Analog Film, Movie Projector, Loop",
+    "duracao_s": 7.0,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/6f4d59cf-da38-4457-a743-daa61310bf31/",
+    "alternativa": "Communications, Audio Visual, 8mm Projector, Bauer P8TS Universal, 24fps Playback",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/6d7bc362-0ff4-46eb-b840-bf5987dc5669/",
+    "obs": null
+   }
   },
   {
    "categoria": "Transição e edição",
@@ -143,7 +223,10 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "—",
    "duracao": "0,5–1 s",
-   "buscar_como": "(edição: cortar ambiente)"
+   "buscar_como": "(edição: cortar ambiente)",
+   "epidemic_sound": {
+    "obs": "Não precisa baixar: é corte de som na edição."
+   }
   },
   {
    "categoria": "Mapa e infográfico",
@@ -153,7 +236,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "1–3 s",
-   "buscar_como": "zoom whoosh, map zoom, swoosh long"
+   "buscar_como": "zoom whoosh, map zoom, swoosh long",
+   "epidemic_sound": {
+    "titulo": "Swooshes, Whoosh, Fast, Close, Airy, Zoom 01",
+    "duracao_s": 2.7,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/ef3da4c3-b32a-4d99-a58a-8c167e50c4f9/",
+    "alternativa": "Swooshes, Whoosh, Whoosh, Spinning, Dopplers",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/3f37e214-af9f-433b-9a1c-bfd550069890/",
+    "obs": null
+   }
   },
   {
    "categoria": "Mapa e infográfico",
@@ -163,7 +254,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "1–4 s",
-   "buscar_como": "pen scribble, marker drawing, pencil writing"
+   "buscar_como": "pen scribble, marker drawing, pencil writing",
+   "epidemic_sound": {
+    "titulo": "Objects, Writing, Pen On Paper, Scribble",
+    "duracao_s": 16.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/226ada7e-87db-4eaa-99d3-88bd5c6bca71/",
+    "alternativa": "Marker Pen, Draw Line On Cardboard Sheet 03",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/6795270a-9313-4856-8aef-da788ce2780b/",
+    "obs": "Usar só 1–4 s."
+   }
   },
   {
    "categoria": "Mapa e infográfico",
@@ -173,7 +272,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "1 s",
-   "buscar_como": "map unfold, paper unfold"
+   "buscar_como": "map unfold, paper unfold",
+   "epidemic_sound": {
+    "titulo": "Paper, Handle, Poster, Map, Paper, Rolled Up, Unravel",
+    "duracao_s": 4.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/18289d72-c373-41a2-8809-1b414c353539/",
+    "alternativa": "Paper, Handle, Paper Sheet, Thick, Fold 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/1c3dfeb9-a943-4928-9518-7da923fb8f69/",
+    "obs": null
+   }
   },
   {
    "categoria": "Mapa e infográfico",
@@ -183,7 +290,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "1–2 s",
-   "buscar_como": "globe spin, swoosh"
+   "buscar_como": "globe spin, swoosh",
+   "epidemic_sound": {
+    "titulo": "Swooshes, Whoosh, Whoosh, Spinning, Dopplers",
+    "duracao_s": 2.2,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/3f37e214-af9f-433b-9a1c-bfd550069890/",
+    "alternativa": "Swooshes, Whoosh, Designed, Swoosh, Wide",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/72d49db7-34bc-4f3c-b73d-00db66e7ce08/",
+    "obs": "Não há som de globo; whoosh girando faz o papel."
+   }
   },
   {
    "categoria": "Mapa e infográfico",
@@ -193,7 +308,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "0,2 s",
-   "buscar_como": "pin drop, ui click soft"
+   "buscar_como": "pin drop, ui click soft",
+   "epidemic_sound": {
+    "titulo": "Objects, Misc, Pin, Needle, Drop On Table 01",
+    "duracao_s": 0.5,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/a66226e0-00b4-4807-96de-3f46f3075501/",
+    "alternativa": "User Interface, Click, UI Buttons, Confirm, Dull",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/46216b97-17a4-48ec-a7ec-999132ef096a/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -203,7 +326,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−26 dB",
    "duracao": "loop",
-   "buscar_como": "light rain, rain ambience"
+   "buscar_como": "light rain, rain ambience",
+   "epidemic_sound": {
+    "titulo": "Rain, General, Light Rain, Rainfall 01",
+    "duracao_s": 159.8,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/4c80cdd3-ffdd-4956-82a5-957a3a7f7a48/",
+    "alternativa": "Rain, Vegetation, Light, Drizzle, Dripping On Leaves, Calm 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/7bc31989-d29e-4fb4-8c45-cdcf5df13bbd/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -213,7 +344,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "loop",
-   "buscar_como": "heavy rain, rainstorm"
+   "buscar_como": "heavy rain, rainstorm",
+   "epidemic_sound": {
+    "titulo": "Rain, General, Heavy Rain, Rainfall 01",
+    "duracao_s": 167.2,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/05fa0191-4732-469e-90cf-92b54503c271/",
+    "alternativa": "Rain, General, Tropical, Heavy Monsoon Rain, Porch 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/8541da97-f5fc-4cca-9cc0-28b624860da7/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -223,7 +362,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−16 dB",
    "duracao": "2–5 s",
-   "buscar_como": "thunder clap, thunder rumble"
+   "buscar_como": "thunder clap, thunder rumble",
+   "epidemic_sound": {
+    "titulo": "Weather, Thunder, Thunder Clap, Heavy Impact, Gritty 04",
+    "duracao_s": 5.2,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/b4b396cf-7590-4a81-9e64-191a9840e291/",
+    "alternativa": "Weather, Thunder, Tropical, Distant Thunder, Deep Thunder Boom 01",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/cecd5f2b-a47e-4f38-a03f-22a790b5ace7/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -233,7 +380,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "wind howling, wind ambience"
+   "buscar_como": "wind howling, wind ambience",
+   "epidemic_sound": {
+    "titulo": "Wind, General, Desert, Light Whistling, Wind Gusts",
+    "duracao_s": 212.9,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/3d1f749d-9818-4116-98e5-f8c7cf00cded/",
+    "alternativa": "Wind, Designed, Cold Wind",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/44307e3c-3c36-4bdc-aef7-b9d145f76bcc/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -243,7 +398,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−26 dB",
    "duracao": "loop",
-   "buscar_como": "ocean waves, sea shore"
+   "buscar_como": "ocean waves, sea shore",
+   "epidemic_sound": {
+    "titulo": "Water, Wave, Ocean, Waves On Shore, Beach, Medium Distant",
+    "duracao_s": 90.1,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/7f34964b-507d-4828-9277-c7c0f0a9dc13/",
+    "alternativa": "Water, Wave, Ocean, Medium Waves, Wind",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/3d49f79f-73c8-4e2a-b59a-cfef1429d686/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -253,7 +416,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "river stream, rapids"
+   "buscar_como": "river stream, rapids",
+   "epidemic_sound": {
+    "titulo": "Water, Flow, River, Small Stream, From Bank",
+    "duracao_s": 152,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/7f8ffd32-556f-45f2-81a2-4fdac21cce9f/",
+    "alternativa": "Water, Turbulent, River, Rapid, Close",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/7d71dcaa-af06-4e69-8fef-0c96eb0f0765/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -263,7 +434,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "rainforest ambience, jungle birds"
+   "buscar_como": "rainforest ambience, jungle birds",
+   "epidemic_sound": {
+    "titulo": "Ambience, Tropical, Dawn, Amazonian Rainforest 01",
+    "duracao_s": 180,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/e50a997c-dcbf-4f80-9950-dd5e8a367b43/",
+    "alternativa": "Ambience, Tropical, Rainforest, Dayscape, Low Activity, Crickets 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/44f4da30-b79c-4c55-b6c3-af9a8ca9be39/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -273,7 +452,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−30 dB",
    "duracao": "loop",
-   "buscar_como": "crickets night, frogs night"
+   "buscar_como": "crickets night, frogs night",
+   "epidemic_sound": {
+    "titulo": "Ambience, Insect, Cicadas, Brazil, Night Chorus, Crickets, Frog, Distant, Tonal",
+    "duracao_s": 180,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/187a8ee5-89ae-4567-8fd3-3710ff5fff78/",
+    "alternativa": "Ambience, Insect, Crickets Ambience, Night, Meadow 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/9081ec50-f487-4e0a-9432-27b6ccdcd0b8/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -283,7 +470,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−30 dB",
    "duracao": "loop",
-   "buscar_como": "birds morning, countryside ambience"
+   "buscar_como": "birds morning, countryside ambience",
+   "epidemic_sound": {
+    "titulo": "Ambience, Birdsong, Singing Birds, Early Morning",
+    "duracao_s": 100.6,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/a2ea52b5-5346-4225-8668-1503b9fbb7b8/",
+    "alternativa": "Ambience, Rural, Countryside, Crickets, Insects, Birds, Summer",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/83929550-3f60-479e-a8fd-98bac175d041/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -293,7 +488,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−26 dB",
    "duracao": "loop",
-   "buscar_como": "campfire crackling"
+   "buscar_como": "campfire crackling",
+   "epidemic_sound": {
+    "titulo": "Fire, Crackle, Campfire, Close, Moderate Size",
+    "duracao_s": 177,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/951f2f06-5caa-4635-9c22-fec7c0d612e5/",
+    "alternativa": "Fire, Burning, Campfire, Night, Wood Burning Medium, Crackling, Crickets In Background",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/fa82d1a8-3fcc-4125-b793-a35ef14dd1eb/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -303,7 +506,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "loop",
-   "buscar_como": "fire roaring, building fire"
+   "buscar_como": "fire roaring, building fire",
+   "epidemic_sound": {
+    "titulo": "Fire, Turbulent, Textures, Large Fire, Inferno, Winds, Continuously On Fire",
+    "duracao_s": 21.9,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/922718e6-8175-4547-9951-a404bc5345c7/",
+    "alternativa": "Fire, Burning, Roaring Fire, Metal Pipe Stove, Logs Burning 01",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/84926087-91ca-4efe-9b87-ec4eaf305706/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -313,7 +524,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−16 dB",
    "duracao": "3–6 s",
-   "buscar_como": "earthquake rumble, ground rumble"
+   "buscar_como": "earthquake rumble, ground rumble",
+   "epidemic_sound": {
+    "titulo": "Natural Disaster, Earthquake, Tremor, Rumble",
+    "duracao_s": 17.8,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/7963f0f3-77fc-4cea-b89b-5bbe8e0ccf33/",
+    "alternativa": "Designed, Rumble, Low Sub",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/d5a34416-fc8e-413e-acd8-1575316c4313/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -323,7 +542,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−16 dB",
    "duracao": "3–5 s",
-   "buscar_como": "debris collapse, rockslide"
+   "buscar_como": "debris collapse, rockslide",
+   "epidemic_sound": {
+    "titulo": "Destruction, Collapse, Stone Wall Collapsing, Rumble, Heavy Debris, Cracking, Stones Rolling 01",
+    "duracao_s": 24,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/6358c177-1c13-45d5-89fb-1c10baad8244/",
+    "alternativa": "Rocks, Movement, Stones, Landslide, Fall, Slide",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/99517114-3b6b-4063-9d93-452f9991630a/",
+    "obs": null
+   }
   },
   {
    "categoria": "Clima e natureza",
@@ -333,7 +560,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "loop",
-   "buscar_como": "water flooding, water rushing"
+   "buscar_como": "water flooding, water rushing",
+   "epidemic_sound": {
+    "titulo": "Water, Turbulent, Dam, Huge, Water Crashing 03",
+    "duracao_s": 120,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/aad3044a-b7ce-424e-a93c-9ad0961e5b58/",
+    "alternativa": "Water, Flow, Cave, Water, Splashing, Rushing 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/5c373f09-2d9d-4112-a055-e6c5c237d4db/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -343,7 +578,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "crowd murmur, walla, street crowd"
+   "buscar_como": "crowd murmur, walla, street crowd",
+   "epidemic_sound": {
+    "titulo": "Crowds, Walla, 100 People Crowd, Neutral Mood",
+    "duracao_s": 297.8,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/f3b457e7-9d05-45f0-929f-478f6b07878a/",
+    "alternativa": "Crowds, Walla, Huge Hall, Interior, Several Thousand People Talking Quietly, Palexpo, Geneva",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/e6e1c018-2dc8-4693-9b89-9098a6c9255d/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -353,7 +596,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "market ambience, bazaar"
+   "buscar_como": "market ambience, bazaar",
+   "epidemic_sound": {
+    "titulo": "Market, Farmers Market, Walla, Merchants Shouting, Athens 02",
+    "duracao_s": 131.7,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/2aaaa15b-772d-4b9b-8991-a19abcc5ccec/",
+    "alternativa": "Market, Food Outdoor City Market",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/6538abc6-cc98-49b5-9df8-ecd4707621a4/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -363,7 +614,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "3–8 s",
-   "buscar_como": "church bells"
+   "buscar_como": "church bells",
+   "epidemic_sound": {
+    "titulo": "Bells, Large, Church Bells, Ringing, Outdoor 01",
+    "duracao_s": 48.1,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/a12cdff8-2372-4026-b195-7de2d60be89d/",
+    "alternativa": "Bells, Large, Church Bells, Distant 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/eef4038e-85f4-45cb-82f6-aab1fdd973f1/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -373,7 +632,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "loop curto",
-   "buscar_como": "horse trot cobblestone, carriage wheels"
+   "buscar_como": "horse trot cobblestone, carriage wheels",
+   "epidemic_sound": {
+    "titulo": "Wagon, Carriage, Horses, Footsteps, Wheels, Rattle, Stones",
+    "duracao_s": 30.5,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/c41188c5-cbdd-4b97-a393-98d2723e686e/",
+    "alternativa": "Horse, Foley Stage, Horse Trotting Cobblestones",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/c3ec0d2c-cf33-4d4a-a7e2-53101efcd3ca/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -383,7 +650,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "1 s",
-   "buscar_como": "tram bell, trolley bell"
+   "buscar_como": "tram bell, trolley bell",
+   "epidemic_sound": {
+    "titulo": "Bells, Misc, Tram Bell, Very Old, Sanken",
+    "duracao_s": 50.9,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/8873f41b-70c5-4bf6-9a75-710371924848/",
+    "alternativa": "Misc, Vehicle, Tram, Old, Hit, Repeated",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/8d390e5f-2451-4007-97c0-4228bfe69210/",
+    "obs": "Cortar 1 toque (~1 s)."
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -393,7 +668,15 @@
    "camada": "Ambiente + pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "loop",
-   "buscar_como": "steam train, steam whistle"
+   "buscar_como": "steam train, steam whistle",
+   "epidemic_sound": {
+    "titulo": "Trains, Steam, Locomotive, Departure",
+    "duracao_s": 115,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/36b390ab-5509-43b7-b9c8-54b50e026297/",
+    "alternativa": "Trains, Steam, Pass By, Close, With Whistle",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/959a7cd9-c229-4c33-b96e-52a80dfb0cfe/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -403,7 +686,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−18 dB",
    "duracao": "2–4 s",
-   "buscar_como": "ship horn, steamship whistle"
+   "buscar_como": "ship horn, steamship whistle",
+   "epidemic_sound": {
+    "titulo": "Horn, Boats Steam Whistle",
+    "duracao_s": 10.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/beee08bd-30ac-4b00-9994-ff45c618ec74/",
+    "alternativa": "Horn, Distant, Big Transatlantic Ship",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/463af07a-e0b5-41be-9019-008d70e379e2/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -413,7 +704,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "harbor ambience, seagulls, dock"
+   "buscar_como": "harbor ambience, seagulls, dock",
+   "epidemic_sound": {
+    "titulo": "Nautical, Harbor, Pier, Windy, Flagpole Dings, Squeaky Dock 01",
+    "duracao_s": 146.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/6bbd8e31-6dc4-40db-aa53-72e3c6fa89cd/",
+    "alternativa": "Sea, Seagulls, Large Flock, Pier 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/859f7d07-74db-4c24-b084-4692f6855051/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -423,7 +722,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−26 dB",
    "duracao": "loop",
-   "buscar_como": "factory machinery, industrial ambience"
+   "buscar_como": "factory machinery, industrial ambience",
+   "epidemic_sound": {
+    "titulo": "Industrial, Factory, Machinery, Production, Hum, Machines, Work, Mechanical 01",
+    "duracao_s": 184.6,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/b0e4b4e9-f5c1-423c-8fcb-5c6336244ab6/",
+    "alternativa": "Industrial, Factory, Drone, Click, Clunk Of Machinery",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/1db7c388-bfbd-4e66-945d-35e9fed5e291/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -433,7 +740,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "loop",
-   "buscar_como": "pickaxe digging, construction hammer"
+   "buscar_como": "pickaxe digging, construction hammer",
+   "epidemic_sound": {
+    "titulo": "Hand, Pickaxe, Grab, Handle, Dig, Mine, Scrape, Impact, Earth, Debris 02",
+    "duracao_s": 47.3,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/2d4cdad6-0c75-4140-9601-dc3bcf63aac4/",
+    "alternativa": "Garden, Large Shovel, On Dirt, Digging",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/aa60611d-7393-4a24-8b85-3418b4e9c378/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -443,7 +758,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "0,5–1 s",
-   "buscar_como": "old car horn, vintage car horn, ahooga"
+   "buscar_como": "old car horn, vintage car horn, ahooga",
+   "epidemic_sound": {
+    "titulo": "Vehicles, Horn, Car, Horn Beep, Medium Blast 01",
+    "duracao_s": 1.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/5d2a6984-6fa8-434a-bff6-12435de771c0/",
+    "alternativa": "Horn, Fiat Panda 1980, City Car, Horn, Long, Outside",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/81b10b77-967f-4685-97e7-107d7ff587d0/",
+    "obs": "Não há buzina antiga (fom-fom) no Epidemic; esta é a mais próxima."
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -453,7 +776,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "loop",
-   "buscar_como": "old car engine, truck passing"
+   "buscar_como": "old car engine, truck passing",
+   "epidemic_sound": {
+    "titulo": "Antique, Car, Drive, Accelerate, Engine, Old, Rattle",
+    "duracao_s": 78.2,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/9377b272-d50c-4eb4-90c7-e4831c92841e/",
+    "alternativa": "Antique, Car, Ford, 1950 Mercury, 255 CI, Flathead Engine, Idle 01",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/7f58d014-36ce-43bf-89a1-8c103c260bfb/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -463,7 +794,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "city traffic ambience, car horns"
+   "buscar_como": "city traffic ambience, car horns",
+   "epidemic_sound": {
+    "titulo": "Traffic, City, Busy Traffic At Crossing",
+    "duracao_s": 90.1,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/bd65d224-9230-41e9-82dd-b91f3997f400/",
+    "alternativa": "Urban, City, Heavy Traffic, Walla",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/86f954a4-d8a5-4077-bb94-5ff9ef102524/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -473,7 +812,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "2–5 s",
-   "buscar_como": "police siren, ambulance siren"
+   "buscar_como": "police siren, ambulance siren",
+   "epidemic_sound": {
+    "titulo": "Siren, Police Siren, Approach",
+    "duracao_s": 18,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/cdfc14f9-cb81-43a4-87ca-06c925680af0/",
+    "alternativa": "Siren, Police Siren, Distant",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/3ee522b6-0203-4fcb-9596-72f34b22b21a/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -483,7 +830,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "2 s",
-   "buscar_como": "old telephone ring, rotary phone"
+   "buscar_como": "old telephone ring, rotary phone",
+   "epidemic_sound": {
+    "titulo": "Telephone, Old, Bell Ring 02",
+    "duracao_s": 10.7,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/917c6c36-23dc-43f0-ac3d-e818a648c62d/",
+    "alternativa": "Telephone, Antique, Ring, Calling, Incoming Call",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/fb14d6de-5703-4297-bf83-6ffe42a13693/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -493,7 +848,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−26 dB",
    "duracao": "loop",
-   "buscar_como": "clock ticking"
+   "buscar_como": "clock ticking",
+   "epidemic_sound": {
+    "titulo": "Clocks, Tick, Old Wall Clock, Ticking",
+    "duracao_s": 58.3,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/c1e782d0-8246-4e5a-bf20-8708c522e095/",
+    "alternativa": "Clocks, Tick, Shield Clock, 1920, Ticking",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/bc2cc8ff-543b-4383-9c47-01826e59e4b0/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -503,7 +866,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "loop",
-   "buscar_como": "radio static, old radio tuning"
+   "buscar_como": "radio static, old radio tuning",
+   "epidemic_sound": {
+    "titulo": "Static, Radio, Tuning, AM, Noise",
+    "duracao_s": 19.9,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/d49d5dcf-0c24-482d-a676-a8bff4c5668d/",
+    "alternativa": "Radio, Tuning Between Stations, Static 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/a25f7789-9184-4284-a5e0-9a55910adc0c/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -513,7 +884,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "1–3 s",
-   "buscar_como": "telegraph morse code"
+   "buscar_como": "telegraph morse code",
+   "epidemic_sound": {
+    "titulo": "Telemetry, Telegraph Key, Transmitter, Electromagnet Clicking",
+    "duracao_s": 52.5,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/ad165986-ba7e-4504-8f88-58b22f4d7a27/",
+    "alternativa": "Telemetry, Telegraph, Tone, Morse",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/01dcfda6-9ca9-4797-8a9a-be07719f1117/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -523,7 +902,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "vinyl crackle, gramophone"
+   "buscar_como": "vinyl crackle, gramophone",
+   "epidemic_sound": {
+    "titulo": "Phonograph, Vinyl, Crackle, Authentic",
+    "duracao_s": 11.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/e78474e1-a1f8-4136-9842-d2679409eac5/",
+    "alternativa": "Phonograph, Vinyl Noise, Crackle, Turntable 01",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/408c4ead-7e0e-49c5-866b-36d0f0412376/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -533,7 +920,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "1 s",
-   "buscar_como": "door open close, wooden door creak"
+   "buscar_como": "door open close, wooden door creak",
+   "epidemic_sound": {
+    "titulo": "Doors, Creak, Wood, Hinge",
+    "duracao_s": 7.7,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/bbdeb4e9-56bc-4fb7-8842-8cc0e031e11e/",
+    "alternativa": "Doors, Creak, Wooden Door, Creaks 04",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/60d8292f-38f4-4036-9ea5-8d0339859849/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -543,7 +938,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−18 dB",
    "duracao": "1 s",
-   "buscar_como": "door knock"
+   "buscar_como": "door knock",
+   "epidemic_sound": {
+    "titulo": "Knock, Knocking On Wooden Door 02",
+    "duracao_s": 1.9,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/a601d40c-a902-47d1-93c5-bf80f98d7181/",
+    "alternativa": "Knock, Knocking On Door",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/9a513f69-6cfb-4a76-be19-f24b0c4428ce/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -553,7 +956,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−26 dB",
    "duracao": "loop",
-   "buscar_como": "footsteps cobblestone, footsteps wood"
+   "buscar_como": "footsteps cobblestone, footsteps wood",
+   "epidemic_sound": {
+    "titulo": "Footsteps, Human, Boots, Cobblestone, Walk, Close",
+    "duracao_s": 18.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/f0521c99-f605-4f69-a8da-2e87d2267b40/",
+    "alternativa": "Footsteps, Human, Dress Shoes, Cobblestone, Walk, Distant",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/789a58d1-0b49-4b2d-9bd6-8d6bdcfca03c/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -563,7 +974,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "0,5–1 s",
-   "buscar_como": "coins drop, cash register old"
+   "buscar_como": "coins drop, cash register old",
+   "epidemic_sound": {
+    "titulo": "Coin, Money, Coins, Handful, Drop Onto Wood",
+    "duracao_s": 2.9,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/528e259c-0839-4835-8fc8-f829cbbe1c0b/",
+    "alternativa": "Misc, Cash Register, Vintage 1912, Transaction, Mechanism, Bell",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/2c3fec8f-f862-4165-82aa-603d1e8d2ec5/",
+    "obs": null
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -573,7 +992,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "0,3 s",
-   "buscar_como": "rubber stamp, pen signing"
+   "buscar_como": "rubber stamp, pen signing",
+   "epidemic_sound": {
+    "titulo": "Office Supplies, Rubber Stamp, Document 01",
+    "duracao_s": 0.2,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/d530c5b9-3047-42fe-a06a-7c479d637b60/",
+    "alternativa": "Writing, Signing, Pen 01",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/1c2bfad0-2f6d-404b-8178-c6358a22447f/",
+    "obs": "Carimbo; a alternativa é assinatura com caneta."
+   }
   },
   {
    "categoria": "Cidade e época",
@@ -583,7 +1010,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "school bell, schoolyard ambience"
+   "buscar_como": "school bell, schoolyard ambience",
+   "epidemic_sound": {
+    "titulo": "Ambience, School, Kids Playground, 150 Kids, Noisy, High Activity 02",
+    "duracao_s": 182.5,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/7c730907-eaf8-4ae1-8e44-82f19bfcbfe8/",
+    "alternativa": "Bells, Handbell, Hand Bell, Government School",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/85e9eb1b-0ffa-44eb-a654-e3c85d0041f3/",
+    "obs": "Recreio com crianças; sino de mão como alternativa."
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -593,7 +1028,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−14 dB",
    "duracao": "0,5–1 s",
-   "buscar_como": "old rifle shot, musket shot"
+   "buscar_como": "old rifle shot, musket shot",
+   "epidemic_sound": {
+    "titulo": "Guns, Rifle, Shoot, Gunfire, Bolt Action",
+    "duracao_s": 17.2,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/25eb5760-a0f5-42eb-9ce1-62143fcd863d/",
+    "alternativa": "Guns, Rifle, Rifle Gunshot, Single Shots",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/025d2e18-4f1a-4c24-a77d-35e85d53716c/",
+    "obs": "Não há tiro de mosquete; fuzil de ferrolho é o mais próximo."
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -603,7 +1046,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "loop",
-   "buscar_como": "distant gunfire, battle ambience"
+   "buscar_como": "distant gunfire, battle ambience",
+   "epidemic_sound": {
+    "titulo": "Guns, Pistol, Shooting Range, Outdoor, Distant Shots",
+    "duracao_s": 106,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/1d228a67-384a-4da1-8cd0-f3c7dce42d4b/",
+    "alternativa": "Guns, Misc, Distant Gunshot, Heavy Fire 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/444fb7b6-e11e-45e7-ad4a-2fbac3f8829c/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -613,7 +1064,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−16 dB",
    "duracao": "1–3 s",
-   "buscar_como": "machine gun burst"
+   "buscar_como": "machine gun burst",
+   "epidemic_sound": {
+    "titulo": "Guns, Machine Gun, Burst 03",
+    "duracao_s": 2.0,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/90f66482-3aef-433e-aaab-77d27d744826/",
+    "alternativa": "Guns, Machine Gun, Burst 11",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/2c75d013-cb29-4eb0-8a5d-f443a96c53df/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -623,7 +1082,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−14 dB",
    "duracao": "1–2 s",
-   "buscar_como": "cannon fire, artillery"
+   "buscar_como": "cannon fire, artillery",
+   "epidemic_sound": {
+    "titulo": "Artillery, Cannon, Fire, Close",
+    "duracao_s": 6.8,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/3cfa4fb7-793b-4a29-9b4e-20288fefd178/",
+    "alternativa": "Artillery, Cannon, Fire, Distant",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/3d428ea9-17af-4da1-aa9d-9f90782ad969/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -633,7 +1100,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−12 dB",
    "duracao": "2–4 s",
-   "buscar_como": "explosion close, bomb blast"
+   "buscar_como": "explosion close, bomb blast",
+   "epidemic_sound": {
+    "titulo": "Explosions, Designed, Explosion, No Fragments",
+    "duracao_s": 5.3,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/572866e7-0fdf-45b4-ba83-00066e59a07f/",
+    "alternativa": "Explosions, Misc, Bomb, Explosion, Small, Bang, Detonation 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/d855f778-e584-4b1d-8201-ab31dcea9700/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -643,7 +1118,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "2–4 s",
-   "buscar_como": "distant explosion, far bomb"
+   "buscar_como": "distant explosion, far bomb",
+   "epidemic_sound": {
+    "titulo": "Explosions, Real, Explosion, Distant 03",
+    "duracao_s": 6.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/5ff5dfec-b285-4126-96d3-fcf2be4926fe/",
+    "alternativa": "Explosions, Real, Boom, Distant Explosion 03",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/4e3da17e-0ca6-471f-a05f-a0fcef395e66/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -653,7 +1136,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "2–3 s",
-   "buscar_como": "ear ringing, tinnitus"
+   "buscar_como": "ear ringing, tinnitus",
+   "epidemic_sound": {
+    "titulo": "Synthetic, Ringing In Ears, Tinnitus, Delay",
+    "duracao_s": 5.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/628f7eb7-2f4a-4890-adb3-7b609ac1581a/",
+    "alternativa": "Tonal, Ear Ringing, High Tone 01",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/9c28cc3b-422f-4a06-ba29-b5fec248a0c5/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -663,7 +1154,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−18 dB",
    "duracao": "3–5 s",
-   "buscar_como": "plane flyby, ww2 plane"
+   "buscar_como": "plane flyby, ww2 plane",
+   "epidemic_sound": {
+    "titulo": "Airplanes, Military, WW2, Douglas A-26 Invader, Approach, Pass Overhead 02",
+    "duracao_s": 17.9,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/71cdcdda-ef2e-4d5b-8055-5d404f7f4143/",
+    "alternativa": "Airplanes, Military, WW2, Curtiss P-40 Warhawk, Approach, Pass Overhead",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/5da47fe6-1ce1-4027-8eb1-79e3b89ef622/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -673,7 +1172,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "5–10 s",
-   "buscar_como": "air raid siren"
+   "buscar_como": "air raid siren",
+   "epidemic_sound": {
+    "titulo": "Siren, Air, Raid, Siren, Holland, Netherlands",
+    "duracao_s": 92.8,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/c95bb405-1c66-4547-a361-88fec7fe3bcf/",
+    "alternativa": "Siren, Air Raid Siren, Designed, Singular Sequence",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/07870fdf-3505-4bc0-8d85-b2f98dd99dd4/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -683,7 +1190,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "loop",
-   "buscar_como": "marching soldiers, army march"
+   "buscar_como": "marching soldiers, army march",
+   "epidemic_sound": {
+    "titulo": "Weapons, Armor, Medieveal Knights, Marching, Pass By, MKH8040 02",
+    "duracao_s": 33.7,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/ea0ca79f-5edb-4e43-ae8b-55cb71de5f65/",
+    "alternativa": "Footsteps, Human, Military Boots, On Dirt",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/1a75c066-7240-4093-8d30-75cbb10efcdc/",
+    "obs": "Marcha em grupo (armaduras); botas militares como alternativa."
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -693,7 +1208,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−18 dB",
    "duracao": "3–5 s",
-   "buscar_como": "cavalry charge, horses galloping"
+   "buscar_como": "cavalry charge, horses galloping",
+   "epidemic_sound": {
+    "titulo": "Horse, Gallop Passby",
+    "duracao_s": 16,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/7293148d-b307-47a0-934c-d3eb6d6076c0/",
+    "alternativa": "Horse, Horse Galloping And Neighing, Passby",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/a20aa435-974c-4e0b-814a-1dd40c40dbde/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -703,7 +1226,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "0,5 s",
-   "buscar_como": "sword clash"
+   "buscar_como": "sword clash",
+   "epidemic_sound": {
+    "titulo": "Sword, Small Sword, Single Clash, Impact",
+    "duracao_s": 4.6,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/b19e5aaf-5e16-4b74-aa88-b3c5ec97dd8b/",
+    "alternativa": "Sword, Sword Hits, Metallic Clash, Impact",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/18264b95-9428-4770-937d-806fa78967c7/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -713,7 +1244,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "2–4 s",
-   "buscar_como": "bugle call, military trumpet"
+   "buscar_como": "bugle call, military trumpet",
+   "epidemic_sound": {
+    "titulo": "Horns, Traditional, Bugle, Medieval, Ancient, High",
+    "duracao_s": 12,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/6473f4d7-6c0f-48c5-938f-34d6cede2ad9/",
+    "alternativa": "Horns, Misc, Fanfare, Horse Race Start",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/f456ee3f-0c47-41d2-99ca-6140ce311645/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -723,7 +1262,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "loop",
-   "buscar_como": "war drums, snare march"
+   "buscar_como": "war drums, snare march",
+   "epidemic_sound": {
+    "titulo": "Musical, Percussion, Snare Drum, Rolls, Tight, Long",
+    "duracao_s": 5,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/736e0c27-3c51-485a-9390-fc687cfcdac1/",
+    "alternativa": "Percussion, Ethnic Drum, Big",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/c3725b35-284c-4af1-ae9e-197a3d764911/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -733,7 +1280,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "loop",
-   "buscar_como": "angry crowd, protest crowd"
+   "buscar_como": "angry crowd, protest crowd",
+   "epidemic_sound": {
+    "titulo": "Protest, Riot, Screams, Shouts, Panic, Angry, Battle Chants, Chaos, Many People",
+    "duracao_s": 240,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/c435e27f-c075-4f6f-91b5-3358093f3ce5/",
+    "alternativa": "Crowds, Angry, Teens, Large, Riot, Protest 01",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/4c485bef-8d50-4bc4-a860-716913285f09/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -743,7 +1298,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−18 dB",
    "duracao": "1 s",
-   "buscar_como": "glass break, window smash"
+   "buscar_como": "glass break, window smash",
+   "epidemic_sound": {
+    "titulo": "Glass, Break, Window, Large, Smash",
+    "duracao_s": 3.3,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/0c9ff9cb-e7fe-401d-85dd-cfa8c7579a9e/",
+    "alternativa": "Glass, Break, Smash Window Or Large Object",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/730863bd-9653-4603-9d96-54b97a97e8be/",
+    "obs": null
+   }
   },
   {
    "categoria": "Conflito e guerra",
@@ -753,7 +1316,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "0,5 s",
-   "buscar_como": "rock impact, stones thrown"
+   "buscar_como": "rock impact, stones thrown",
+   "epidemic_sound": {
+    "titulo": "Rocks, Impact, Throw Rock",
+    "duracao_s": 4.7,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/709b7de2-8cb2-40c6-a9f5-ee6e1fd9e832/",
+    "alternativa": "Rocks, Impact, Stone, Hit, Small Rubble 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/7e56b0f4-e75e-484f-8969-c36b92fe5559/",
+    "obs": null
+   }
   },
   {
    "categoria": "Ciência, saúde e tecnologia",
@@ -763,7 +1334,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−22 dB",
    "duracao": "loop",
-   "buscar_como": "geiger counter"
+   "buscar_como": "geiger counter",
+   "epidemic_sound": {
+    "titulo": "Communications, Misc, Device, Radiation, Geiger Counter, Click",
+    "duracao_s": 13.2,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/d90e98a8-637e-4b75-8051-6ade14a1c06d/",
+    "alternativa": "Beeps, Medical, Dosimeter, Prypiat Close To Chernobyl, Nuclear Power Plant 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/1716d148-dfd5-4aa0-b035-355a129cfce2/",
+    "obs": null
+   }
   },
   {
    "categoria": "Ciência, saúde e tecnologia",
@@ -773,7 +1352,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "electric hum, power hum"
+   "buscar_como": "electric hum, power hum",
+   "epidemic_sound": {
+    "titulo": "Buzz & Hum, Fluorescent Light, Neon Tube, Buzz & Electrical Hum",
+    "duracao_s": 50.5,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/47babeaf-619e-4570-9358-cf4c1501b9a5/",
+    "alternativa": "Buzz & Hum, Lights, Electrical Hum",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/db72319a-e0ff-4582-a0fb-e4b6c5fc4cb5/",
+    "obs": null
+   }
   },
   {
    "categoria": "Ciência, saúde e tecnologia",
@@ -783,7 +1370,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−20 dB",
    "duracao": "0,5 s",
-   "buscar_como": "electric spark"
+   "buscar_como": "electric spark",
+   "epidemic_sound": {
+    "titulo": "Electricity, Sparks, Electric Spark, Surge 02",
+    "duracao_s": 4.9,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/967b7e34-2bc7-4bac-a5cb-801d3e6d09be/",
+    "alternativa": "Electricity, Sparks, Small Electric Sparks 01",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/69460758-fd86-435d-a5df-d78c53628b8b/",
+    "obs": null
+   }
   },
   {
    "categoria": "Ciência, saúde e tecnologia",
@@ -793,7 +1388,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "laboratory ambience, glass clink"
+   "buscar_como": "laboratory ambience, glass clink",
+   "epidemic_sound": {
+    "titulo": "Room Tone, Laboratory Hallway 01",
+    "duracao_s": 120,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/47f883a0-fb5f-48ec-9ac4-0878dbfdce80/",
+    "alternativa": "Industrial, Hum, Tic Tac, Clicky",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/c4869be6-2c85-45d6-8066-ae14fa592723/",
+    "obs": null
+   }
   },
   {
    "categoria": "Ciência, saúde e tecnologia",
@@ -803,7 +1406,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "loop",
-   "buscar_como": "heartbeat slow"
+   "buscar_como": "heartbeat slow",
+   "epidemic_sound": {
+    "titulo": "Heartbeat, Cinematic, 54 BPM",
+    "duracao_s": 64,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/c805d6d8-b28b-4982-b407-c6233190e4de/",
+    "alternativa": "Heartbeat, Eerie Heartbeat, Muffled",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/7bfb9248-a575-4c40-af00-72057b697340/",
+    "obs": null
+   }
   },
   {
    "categoria": "Ciência, saúde e tecnologia",
@@ -813,7 +1424,15 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−26 dB",
    "duracao": "1 s",
-   "buscar_como": "cough"
+   "buscar_como": "cough",
+   "epidemic_sound": {
+    "titulo": "Human, Cough, Man Coughing",
+    "duracao_s": 2.6,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/3020c887-5743-45cf-8445-a615711b521f/",
+    "alternativa": "Human, Cough, Female, Sick, Hacking Cough, Variations 02",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/2fd05917-1af5-4bb1-b205-84ae864db69e/",
+    "obs": null
+   }
   },
   {
    "categoria": "Ciência, saúde e tecnologia",
@@ -823,7 +1442,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−26 dB",
    "duracao": "loop",
-   "buscar_como": "hospital monitor beep"
+   "buscar_como": "hospital monitor beep",
+   "epidemic_sound": {
+    "titulo": "Medical, Heart Rate Monitor 01",
+    "duracao_s": 20.4,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/509f6716-e479-46b2-a787-76cf7f3b30b2/",
+    "alternativa": "Medical, Heart Monitor, Hospital, Alarm, Distant",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/4991f510-bd34-4ba2-bc47-1f50bf7bed6d/",
+    "obs": null
+   }
   },
   {
    "categoria": "Ciência, saúde e tecnologia",
@@ -833,7 +1460,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "loop",
-   "buscar_como": "metal detector beep, shovel digging"
+   "buscar_como": "metal detector beep, shovel digging",
+   "epidemic_sound": {
+    "titulo": "Garden, Large Shovel, On Dirt, Digging, Foot On Shovel",
+    "duracao_s": 64.8,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/bf198930-b204-414c-b417-a92d958b3355/",
+    "alternativa": "Alarms, Electronic, Beeps, Metal Detector, Toy",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/6379aeb4-ebb8-472e-93b2-61911985bc70/",
+    "obs": "Detector de metais só há de brinquedo (alternativa)."
+   }
   },
   {
    "categoria": "Atmosfera e tensão (design de som)",
@@ -843,7 +1478,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−30 dB",
    "duracao": "loop",
-   "buscar_como": "dark drone, ambient drone"
+   "buscar_como": "dark drone, ambient drone",
+   "epidemic_sound": {
+    "titulo": "Drone, Dark, Ominous Swells",
+    "duracao_s": 104.6,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/1b7e6cb3-4814-4225-9b10-4723c02a397b/",
+    "alternativa": "Drone, Dark, Big Darkness, Loop",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/c5d0a4db-1a27-4d46-83c6-d0400d1eeb7f/",
+    "obs": null
+   }
   },
   {
    "categoria": "Atmosfera e tensão (design de som)",
@@ -853,7 +1496,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−28 dB",
    "duracao": "loop",
-   "buscar_como": "tension pulse, suspense pulse"
+   "buscar_como": "tension pulse, suspense pulse",
+   "epidemic_sound": {
+    "titulo": "Drone, Musical, Classic Tension Bass, Harmonics 02",
+    "duracao_s": 32,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/766d661c-ba0f-4e62-ad8a-5a3670752538/",
+    "alternativa": "Misc, Alert, Pulse, Dark Synth, Reverb",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/a0532fb2-b11c-40c6-af50-90647ba0d57b/",
+    "obs": null
+   }
   },
   {
    "categoria": "Atmosfera e tensão (design de som)",
@@ -863,7 +1514,15 @@
    "camada": "Ambiente",
    "volume_em_relacao_a_voz": "−30 dB",
    "duracao": "loop",
-   "buscar_como": "ghost town ambience"
+   "buscar_como": "ghost town ambience",
+   "epidemic_sound": {
+    "titulo": "Drone, Tropical, Eerie, Low Mid, Ghost Gusts",
+    "duracao_s": 150,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/69ddb55d-2309-4d01-a568-9f2678bec95a/",
+    "alternativa": "Wind, Designed, Spooky Wind, Haunted House, Howling, Abandoned Building",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/e31f8b59-e7c0-4956-ba34-06d4e27cbe7d/",
+    "obs": null
+   }
   },
   {
    "categoria": "Atmosfera e tensão (design de som)",
@@ -873,7 +1532,16 @@
    "camada": "Pontual",
    "volume_em_relacao_a_voz": "−24 dB",
    "duracao": "2–4 s",
-   "buscar_como": "ethereal choir hit"
+   "buscar_como": "ethereal choir hit",
+   "epidemic_sound": {
+    "titulo": "Musical, Heavenly Choir 02",
+    "duracao_s": 11.9,
+    "url": "https://www.epidemicsound.com/sound-effects/tracks/ce291468-6577-447b-83dc-5478fb71c6e5/",
+    "alternativa": "Stinger, Choir Riser, Impact",
+    "url_alternativa": "https://www.epidemicsound.com/sound-effects/tracks/bf28de33-75f1-44eb-b224-00815473b0e3/",
+    "obs": null
+   }
   }
- ]
+ ],
+ "epidemic_sound_licenca": "Assinatura (Creator ou acima), canal conectado. Publicado com assinatura ativa = liberado para sempre; publicado depois de cancelar = monetizado pelo Epidemic, mesmo com som baixado antes. Escolhas feitas em 01/12/2026 pela busca do site."
 }
