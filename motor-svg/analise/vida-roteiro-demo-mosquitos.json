@@ -1,0 +1,444 @@
+{
+ "planos": [
+  {
+   "plano": 1,
+   "t": 0,
+   "dur": 4.6,
+   "area": 0.82,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "janela",
+    "relogio",
+    "quadro",
+    "mesa",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 2,
+   "t": 4.6,
+   "dur": 4.1,
+   "area": 0.77,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "janela",
+    "relogio",
+    "quadro",
+    "mesa",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 3,
+   "t": 8.7,
+   "dur": 4.1,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "estante",
+    "bancadaLab",
+    "pessoa",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 4,
+   "t": 12.8,
+   "dur": 3.0,
+   "area": 11.43,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "quadro",
+    "estante",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 5,
+   "t": 15.8,
+   "dur": 4.5,
+   "area": 0.21,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 6,
+   "t": 20.2,
+   "dur": 4.5,
+   "area": 3.07,
+   "fundo": "campo",
+   "tipos": [
+    "fundo",
+    "galpao",
+    "fumaca",
+    "arvore",
+    "arvore",
+    "multidao",
+    "cavalo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 7,
+   "t": 24.7,
+   "dur": 4.5,
+   "area": 4.57,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "janela",
+    "bancadaLab",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 8,
+   "t": 29.2,
+   "dur": 3.6,
+   "area": 2.21,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 9,
+   "t": 32.8,
+   "dur": 3.6,
+   "area": 4.46,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "svg",
+    "pessoa",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 10,
+   "t": 36.4,
+   "dur": 3.8,
+   "area": 1.41,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "janela",
+    "pacienteCama",
+    "pessoa",
+    "pessoa",
+    "enxame"
+   ]
+  },
+  {
+   "plano": 11,
+   "t": 40.1,
+   "dur": 3.8,
+   "area": 0.37,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "miasma",
+    "multidao",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 12,
+   "t": 43.9,
+   "dur": 4.5,
+   "area": 8.56,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "mosquito",
+    "enxame",
+    "vinheta"
+   ]
+  },
+  {
+   "plano": 13,
+   "t": 48.4,
+   "dur": 3.4,
+   "area": 0.6,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "janela",
+    "bancadaLab",
+    "pessoa",
+    "enxame"
+   ]
+  },
+  {
+   "plano": 14,
+   "t": 51.8,
+   "dur": 3.1,
+   "area": 0.0,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 15,
+   "t": 54.9,
+   "dur": 3.4,
+   "area": 1.42,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casaMadeira",
+    "barril",
+    "pessoa",
+    "jato",
+    "barril",
+    "pessoa",
+    "enxame"
+   ]
+  },
+  {
+   "plano": 16,
+   "t": 58.4,
+   "dur": 3.4,
+   "area": 1.96,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 17,
+   "t": 61.7,
+   "dur": 3.4,
+   "area": 3.07,
+   "fundo": "fachada",
+   "tipos": [
+    "fachada",
+    "porta",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 18,
+   "t": 65.1,
+   "dur": 3.4,
+   "area": 2.78,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casaMadeira",
+    "caixaDagua",
+    "escada",
+    "pessoa",
+    "jato",
+    "balde",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 19,
+   "t": 68.5,
+   "dur": 3.4,
+   "area": 2.74,
+   "fundo": "fachada",
+   "tipos": [
+    "fachada",
+    "letreiro",
+    "pessoa",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 20,
+   "t": 71.8,
+   "dur": 4.4,
+   "area": 2.44,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casaMadeira",
+    "barril",
+    "vaso",
+    "svg",
+    "balde",
+    "enxame",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 21,
+   "t": 76.2,
+   "dur": 4.4,
+   "area": 9.87,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "caixaDagua",
+    "jato",
+    "pessoa",
+    "enxame",
+    "vinheta"
+   ]
+  },
+  {
+   "plano": 22,
+   "t": 80.6,
+   "dur": 4.4,
+   "area": 4.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "janela",
+    "cama",
+    "fumaca",
+    "fumaca",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 23,
+   "t": 85.0,
+   "dur": 4.4,
+   "area": 1.76,
+   "fundo": "hospital",
+   "tipos": [
+    "fundo",
+    "pacienteCama",
+    "telaMosquiteiro",
+    "pacienteCama",
+    "telaMosquiteiro",
+    "pacienteCama",
+    "telaMosquiteiro",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 24,
+   "t": 89.4,
+   "dur": 7.5,
+   "area": 3.21,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "svg",
+    "svg",
+    "pessoa",
+    "vassouraMarcha",
+    "vassouraMarcha",
+    "vassouraMarcha",
+    "vassouraMarcha",
+    "vassouraMarcha",
+    "vassouraMarcha",
+    "vassouraMarcha",
+    "vassouraMarcha",
+    "vassouraMarcha",
+    "enxame",
+    "tom"
+   ]
+  },
+  {
+   "plano": 25,
+   "t": 96.9,
+   "dur": 4.3,
+   "area": 0.99,
+   "fundo": "fachada",
+   "tipos": [
+    "fachada",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 26,
+   "t": 101.3,
+   "dur": 4.3,
+   "area": 27.07,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 27,
+   "t": 105.6,
+   "dur": 12.7,
+   "area": 5.03,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "vinheta",
+    "pictograma",
+    "svg"
+   ]
+  },
+  {
+   "plano": 28,
+   "t": 118.2,
+   "dur": 5.1,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "svg",
+    "rato",
+    "rato",
+    "rato",
+    "rato",
+    "rato",
+    "rato",
+    "enxame",
+    "tom"
+   ]
+  }
+ ],
+ "repetidos": [
+  [
+   3,
+   12
+  ],
+  [
+   3,
+   13
+  ],
+  [
+   3,
+   22
+  ],
+  [
+   3,
+   25
+  ],
+  [
+   10,
+   25
+  ],
+  [
+   11,
+   20
+  ],
+  [
+   12,
+   25
+  ]
+ ]
+}

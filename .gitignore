@@ -5,3 +5,7 @@ Adam-Narrador*
 
 # respostas guardadas pelo Claude quando ele não tem memória (pessoal)
 respostas-do-romeu.md
+
+# áudio e vídeo gerados (grandes)
+motor-svg/*.wav
+motor-svg/*.mp4

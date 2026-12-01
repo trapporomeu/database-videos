@@ -57,6 +57,7 @@ python gerar_<tema>.py
 python montar.py blocos-<tema>.json            # voz, tempos, roteiro.json/.js, narracao.wav, legendas.srt, narracao.txt
 python -m http.server 8765 &                   # para os verificadores e para assistir em http://127.0.0.1:8765
 python analise/verifica_direcao.py roteiro     # 0 problemas = ninguém anda de costas
+python analise/vida.py roteiro                 # movimento por plano: mediana >= 2 %, tempo parado <= 10 %, cenário <= 20 %
 python analise/mistura.py roteiro.json         # mistura de cenas e chamadas
 python render.py --workers 4 --jpg --audio narracao.wav --saida <tema>.mp4
 ```

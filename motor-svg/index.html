@@ -32,7 +32,7 @@ header span{font-size:15px;opacity:.65;letter-spacing:.5px;text-transform:upperc
 #plate.esq{left:3.2cqw;flex-direction:row-reverse;text-align:left}
 #plate.dir{right:3.2cqw;text-align:right}
 #plate.alto{bottom:11cqw}
-#plate .tx{text-transform:uppercase;-webkit-text-stroke:.36cqw #2B2018;paint-order:stroke fill;text-shadow:0 .15cqw .4cqw #0006}
+#plate .tx{text-transform:uppercase;--r:.18cqw;--c:#2B2018}
 #plate .nm{font:800 3.5cqw/1.02 'Barlow Condensed',sans-serif;color:#FBF7EE;letter-spacing:.02cqw}
 #plate .rl{font:600 1.75cqw/1.3 'Barlow Condensed',sans-serif;color:#FBF7EE;letter-spacing:.12cqw;margin-top:.2cqw}
 #plate .rl:empty{display:none}
@@ -40,13 +40,16 @@ header span{font-size:15px;opacity:.65;letter-spacing:.5px;text-transform:upperc
 #papel{position:absolute;left:50%;top:9cqw;width:56cqw;transform:translate(-50%,0);background:#EFE4CB;box-shadow:0 .3cqw 1.2cqw #0005;padding:1.4cqw 2cqw 1.6cqw;text-align:center;opacity:0;pointer-events:none;border-radius:.15cqw}
 #papel .s{font:600 1.45cqw/1 'Barlow Condensed',sans-serif;letter-spacing:.18cqw;color:#5E5348;text-transform:uppercase;margin-bottom:.9cqw}
 #papel .s:empty{display:none}
+/* contorno de cantos redondos (como o do canal de referência): anel de sombras em vez de -webkit-text-stroke, que faz quinas pontudas.
+   --r = largura do contorno por fora da letra; --c = cor */
+.contorno{-webkit-text-stroke:0!important;text-shadow:calc(var(--r)*1.000) calc(var(--r)*0.000) 0 var(--c),calc(var(--r)*0.988) calc(var(--r)*0.156) 0 var(--c),calc(var(--r)*0.951) calc(var(--r)*0.309) 0 var(--c),calc(var(--r)*0.891) calc(var(--r)*0.454) 0 var(--c),calc(var(--r)*0.809) calc(var(--r)*0.588) 0 var(--c),calc(var(--r)*0.707) calc(var(--r)*0.707) 0 var(--c),calc(var(--r)*0.588) calc(var(--r)*0.809) 0 var(--c),calc(var(--r)*0.454) calc(var(--r)*0.891) 0 var(--c),calc(var(--r)*0.309) calc(var(--r)*0.951) 0 var(--c),calc(var(--r)*0.156) calc(var(--r)*0.988) 0 var(--c),calc(var(--r)*0.000) calc(var(--r)*1.000) 0 var(--c),calc(var(--r)*-0.156) calc(var(--r)*0.988) 0 var(--c),calc(var(--r)*-0.309) calc(var(--r)*0.951) 0 var(--c),calc(var(--r)*-0.454) calc(var(--r)*0.891) 0 var(--c),calc(var(--r)*-0.588) calc(var(--r)*0.809) 0 var(--c),calc(var(--r)*-0.707) calc(var(--r)*0.707) 0 var(--c),calc(var(--r)*-0.809) calc(var(--r)*0.588) 0 var(--c),calc(var(--r)*-0.891) calc(var(--r)*0.454) 0 var(--c),calc(var(--r)*-0.951) calc(var(--r)*0.309) 0 var(--c),calc(var(--r)*-0.988) calc(var(--r)*0.156) 0 var(--c),calc(var(--r)*-1.000) calc(var(--r)*0.000) 0 var(--c),calc(var(--r)*-0.988) calc(var(--r)*-0.156) 0 var(--c),calc(var(--r)*-0.951) calc(var(--r)*-0.309) 0 var(--c),calc(var(--r)*-0.891) calc(var(--r)*-0.454) 0 var(--c),calc(var(--r)*-0.809) calc(var(--r)*-0.588) 0 var(--c),calc(var(--r)*-0.707) calc(var(--r)*-0.707) 0 var(--c),calc(var(--r)*-0.588) calc(var(--r)*-0.809) 0 var(--c),calc(var(--r)*-0.454) calc(var(--r)*-0.891) 0 var(--c),calc(var(--r)*-0.309) calc(var(--r)*-0.951) 0 var(--c),calc(var(--r)*-0.156) calc(var(--r)*-0.988) 0 var(--c),calc(var(--r)*-0.000) calc(var(--r)*-1.000) 0 var(--c),calc(var(--r)*0.156) calc(var(--r)*-0.988) 0 var(--c),calc(var(--r)*0.309) calc(var(--r)*-0.951) 0 var(--c),calc(var(--r)*0.454) calc(var(--r)*-0.891) 0 var(--c),calc(var(--r)*0.588) calc(var(--r)*-0.809) 0 var(--c),calc(var(--r)*0.707) calc(var(--r)*-0.707) 0 var(--c),calc(var(--r)*0.809) calc(var(--r)*-0.588) 0 var(--c),calc(var(--r)*0.891) calc(var(--r)*-0.454) 0 var(--c),calc(var(--r)*0.951) calc(var(--r)*-0.309) 0 var(--c),calc(var(--r)*0.988) calc(var(--r)*-0.156) 0 var(--c),calc(var(--r)*0.550) calc(var(--r)*0.000) 0 var(--c),calc(var(--r)*0.523) calc(var(--r)*0.170) 0 var(--c),calc(var(--r)*0.445) calc(var(--r)*0.323) 0 var(--c),calc(var(--r)*0.323) calc(var(--r)*0.445) 0 var(--c),calc(var(--r)*0.170) calc(var(--r)*0.523) 0 var(--c),calc(var(--r)*0.000) calc(var(--r)*0.550) 0 var(--c),calc(var(--r)*-0.170) calc(var(--r)*0.523) 0 var(--c),calc(var(--r)*-0.323) calc(var(--r)*0.445) 0 var(--c),calc(var(--r)*-0.445) calc(var(--r)*0.323) 0 var(--c),calc(var(--r)*-0.523) calc(var(--r)*0.170) 0 var(--c),calc(var(--r)*-0.550) calc(var(--r)*0.000) 0 var(--c),calc(var(--r)*-0.523) calc(var(--r)*-0.170) 0 var(--c),calc(var(--r)*-0.445) calc(var(--r)*-0.323) 0 var(--c),calc(var(--r)*-0.323) calc(var(--r)*-0.445) 0 var(--c),calc(var(--r)*-0.170) calc(var(--r)*-0.523) 0 var(--c),calc(var(--r)*-0.000) calc(var(--r)*-0.550) 0 var(--c),calc(var(--r)*0.170) calc(var(--r)*-0.523) 0 var(--c),calc(var(--r)*0.323) calc(var(--r)*-0.445) 0 var(--c),calc(var(--r)*0.445) calc(var(--r)*-0.323) 0 var(--c),calc(var(--r)*0.523) calc(var(--r)*-0.170) 0 var(--c),0 calc(var(--r)*.45) calc(var(--r)*1.5) rgba(0,0,0,.42)!important}
 #chamada{position:absolute;left:3.4cqw;top:3.2cqw;opacity:0;pointer-events:none;text-align:left}
-#chamada .k{font:800 4.4cqw/1.0 'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 96,'wdth' 100;color:#FBF7EE;text-transform:uppercase;letter-spacing:.03cqw;-webkit-text-stroke:1.15cqw #2B2018;paint-order:stroke fill;text-shadow:0 .15cqw .4cqw #0006}
+#chamada .k{font:800 4.4cqw/1.0 'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 96,'wdth' 100;color:#FBF7EE;text-transform:uppercase;letter-spacing:.03cqw;--r:.575cqw;--c:#2B2018}
 #chamada .k b,#pergunta .o{color:var(--gold)}
 #chamada .l{width:5.5cqw;height:.32cqw;background:var(--gold);margin:.7cqw 0 .55cqw}
-#chamada .s{font:600 1.6cqw/1.25 'Barlow Condensed',sans-serif;color:#FBF7EE;letter-spacing:.1cqw;text-transform:uppercase;-webkit-text-stroke:.22cqw #2B2018;paint-order:stroke fill;max-width:34cqw}
+#chamada .s{font:600 1.6cqw/1.25 'Barlow Condensed',sans-serif;color:#FBF7EE;letter-spacing:.1cqw;text-transform:uppercase;--r:.12cqw;--c:#2B2018;max-width:34cqw}
 #chamada .s:empty{display:none}
-#pergunta{position:absolute;left:8%;right:8%;top:4.2cqw;text-align:center;opacity:0;pointer-events:none;font:800 3.72cqw/1.12 'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 96,'wdth' 100;color:#FBF7EE;text-transform:uppercase;letter-spacing:.03cqw;-webkit-text-stroke:1.15cqw #2B2018;paint-order:stroke fill;text-shadow:0 .15cqw .45cqw #0007}
+#pergunta{position:absolute;left:8%;right:8%;top:4.2cqw;text-align:center;opacity:0;pointer-events:none;font:800 3.72cqw/1.12 'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 96,'wdth' 100;color:#FBF7EE;text-transform:uppercase;letter-spacing:.03cqw;--r:.48cqw;--c:#2B2018}
 #papel .t{font:700 3.1cqw/1.12 'Fraunces',serif;color:#2B2420;text-transform:uppercase}
 .ctrl{width:min(1280px,100%);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 button{font:800 16px 'Barlow Condensed',sans-serif;letter-spacing:.8px;text-transform:uppercase;background:#2a241c;color:var(--cream);border:1px solid #4a3f30;border-radius:4px;padding:8px 14px;cursor:pointer}
@@ -78,9 +81,9 @@ body.render .stage{width:1920px;height:1080px;border-radius:0;box-shadow:none}
   </svg>
   <div class="ov" id="dim"></div>
   <div class="ov" id="card"><div class="n" id="cn"></div><div class="l"></div><div class="t" id="ct"></div></div>
-  <div id="plate" class="esq"><div class="tx"><div class="nm" id="pn"></div><div class="rl" id="pr"></div></div><div class="bar"></div></div>
-  <div id="chamada"><div class="k" id="kt"></div><div class="l"></div><div class="s" id="ks"></div></div>
-  <div id="pergunta"></div>
+  <div id="plate" class="esq"><div class="tx contorno"><div class="nm" id="pn"></div><div class="rl" id="pr"></div></div><div class="bar"></div></div>
+  <div id="chamada"><div class="k contorno" id="kt"></div><div class="l"></div><div class="s contorno" id="ks"></div></div>
+  <div id="pergunta" class="contorno"></div>
   <div id="papel"><div class="s" id="ps"></div><div class="t" id="pt"></div></div>
   <div class="ov" id="fade"></div>
 </div>
@@ -94,7 +97,7 @@ body.render .stage{width:1920px;height:1080px;border-radius:0;box-shadow:none}
 <footer>Cada plano do vídeo é uma linha do <b>roteiro.json</b>: fundo, pessoas, objetos, câmera, transição, legenda de lugar/nome e cartão de papel. A biblioteca desenha as peças e o motor anima por tempo, por isso o mesmo arquivo serve para assistir aqui e para gravar o MP4 (render.py). Espaço = pausa · ← → = capítulo anterior/seguinte.</footer>
 <script src="biblioteca.js"></script>
 <script src="extensoes.js"></script>
-<script src="extensoes2.js"></script><script src="extensoes3.js"></script><script src="geo-dados.js"></script><script src="extensoes4.js"></script><script src="extensoes5.js"></script><script src="pecas-revolta.js"></script>
+<script src="extensoes2.js"></script><script src="extensoes3.js"></script><script src="geo-dados.js"></script><script src="extensoes4.js"></script><script src="extensoes5.js"></script><script src="extensoes6.js"></script><script src="pecas-revolta.js"></script>
 <script src="motor.js"></script>
 <script src="roteiro.js"></script>
 <script src="roteiro-demo.js"></script>

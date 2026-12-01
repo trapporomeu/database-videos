@@ -60,6 +60,15 @@ function animar(t,lt=t){
       case 'picar':{const k=(1-Math.cos(t*TAU/1.8+ph))/2;tr=`rotate(${(-25-140*Math.pow(k,1.6)).toFixed(2)})`;break}
       case 'acenar':tr=`rotate(${(-12+16*S(t*TAU/1+ph)).toFixed(2)})`;break;
       case 'pular':tr=`translate(0 ${(-14*Math.abs(S(t*TAU/1.1+ph))).toFixed(2)})`;break;
+      case 'respirar':{const k=S(t*TAU/3.4+ph),w=S(t*TAU/7.3+ph*1.3);tr=`rotate(${(1.3*w).toFixed(2)}) scale(${(1-.004*k).toFixed(4)} ${(1+.014*k).toFixed(4)})`;break}
+      /* v9: insetos, líquidos, bolhas, ícones que somem, contadores, legendas que trocam, portas */
+      case 'zumbir':{const r=+el.dataset.r||40,P=el.dataset.lento?7.5:1.9,a=t*TAU/P+ph;tr=`translate(${(r*S(a)+r*.25*S(a*3.1+ph)).toFixed(1)} ${(.6*r*S(2*a+ph)).toFixed(1)})`;break}
+      case 'fluir':el.setAttribute('stroke-dashoffset',(-t*(+el.dataset.v||260)).toFixed(1));continue;
+      case 'bolha':{const per=+el.dataset.per||1,k=((t/per+ph)%1+1)%1;tr=`translate(0 ${((+el.dataset.sobe||-60)*k).toFixed(1)})`;el.setAttribute('opacity',Math.sin(Math.PI*k).toFixed(2));break}
+      case 'sumir':el.setAttribute('opacity',(1-.86*U.clamp((lt-(+el.dataset.de||0))/.3)).toFixed(3));continue;
+      case 'contar':{const d=el.dataset,k=U.ease(U.clamp((lt-(+d.de||0))/((+d.ate||1)-(+d.de||0)))),v=+d.v0+(+d.v1-+d.v0)*k;el.textContent=Math.round(v).toLocaleString('pt-BR')+(d.suf||'');continue}
+      case 'janela':{const d=el.dataset;el.setAttribute('opacity',lt>=+d.de&&lt<+d.ate?U.clamp((lt-+d.de)/.25).toFixed(3):0);continue}
+      case 'abrir':{const d=el.dataset,k=U.ease(U.clamp((lt-(+d.de||0))/(+d.dur||.8)));tr=`scale(${(1-(1-(+d.ate||.25))*k).toFixed(3)} 1)`;break}
       case 'balanco':tr=`translate(0 ${(-3-3*S(t*TAU/4.8+ph)).toFixed(2)})`;break;
       case 'labareda':{const k=S(t*TAU*3.7+ph),k2=S(t*TAU*6.1+ph*1.7);tr=`scale(${(1-.05*k).toFixed(3)} ${(1+.13*k+.04*k2).toFixed(3)}) skewX(${(3*S(t*TAU*1.3+ph)).toFixed(2)})`;break}
       case 'brasa':{const k=((t/2.6+ph)%1+1)%1;tr=`translate(${(12*S(t*2+ph*5)).toFixed(1)} ${(-160*k).toFixed(1)})`;el.setAttribute('opacity',Math.sin(Math.PI*k).toFixed(2));break}
@@ -111,7 +120,14 @@ M.renderAt=function(t){
   /* câmera (medida na referência v8): movimento em velocidade CONSTANTE do começo ao fim do plano (sem acelerar/frear);
      z = zoom [início, fim] interpolado de forma geométrica (zoom grande parece uniforme); c = centro; alvo = ponto que fica parado na tela
      durante o zoom (mergulho de mapa/cena); largura/altura = tamanho do cenário (panorama mais largo que a tela). */
-  const c=p.cam||{},e=c.ease==='suave'?U.ease(pr):pr,zz=c.z||[1,1.04],z=zz[0]*Math.pow(zz[1]/zz[0],e),cc=c.c||[[960,540],[960,540]];
+  let c=p.cam||{};
+  /* deriva automática: na referência a câmera anda em média 13–31 px/s (só 22 % dos planos ficam parados); plano sem pan
+     ganha uma deriva lenta de ~16 px/s (sentido alterna entre planos), com zoom mínimo de 1,07 para caber. cam.fixa:true desliga. */
+  const parado=!c.c||(c.c[0][0]===c.c[1][0]&&c.c[0][1]===c.c[1][1]);
+  if(parado&&!c.fixa&&!c.seguir&&!c.alvo&&!c.tremor&&p.deriva!==0){const z0=(c.z||[1,1.04])[0],z1=(c.z||[1,1.04])[1],k=Math.max(1,1.07/Math.min(z0,z1)),
+    d=Math.min(16*p.dur,150)*(p.i%2?1:-1)/2,c0=(c.c||[[960,540]])[0];
+    c=Object.assign({},c,{z:[z0*k,z1*k],c:[[c0[0]-d,c0[1]],[c0[0]+d,c0[1]]]})}
+  const e=c.ease==='suave'?U.ease(pr):pr,zz=c.z||[1,1.04],z=zz[0]*Math.pow(zz[1]/zz[0],e),cc=c.c||[[960,540],[960,540]];
   const LW=p.largura||1920,LH=p.altura||1080;
   let cx0=c.seguir?cc[0][0]+c.seguir*lt:U.lerp(cc[0][0],cc[1][0],e),cy0=U.lerp(cc[0][1],cc[1][1],e);
   if(c.alvo){const [ax,ay]=c.alvo,sx=960+zz[0]*(ax-cc[0][0]),sy=540+zz[0]*(ay-cc[0][1]),k=c.centralizar?e:0;

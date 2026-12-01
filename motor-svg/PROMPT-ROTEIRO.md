@@ -1,10 +1,44 @@
-# Prompt: narração → planos (`blocos-<tema>.json`) — motor SVG v8
+# Prompt: narração → planos (`blocos-<tema>.json`) — motor SVG v9
 
 Cole no Claude (ou no Claude Code dentro desta pasta) junto com a narração. Para 25–30 min, faça **capítulo por capítulo**
 (25–40 planos cada). Leia antes `gerar_revolta_longa.py` (exemplo completo de 27 min), `catalogo.html` (todas as peças animadas)
 e o `banco/biblioteca-svg.json` do repositório.
 
 ---
+
+## 0. Vida e variedade — o que deixa o vídeo gostoso de assistir (medido; vale mais que todo o resto)
+Comparação por código entre os 4 vídeos da referência e o nosso v2 da Revolta (`analise/vida.py`, `analise/RELATORIO.md`):
+| | referência | nosso v2 |
+|---|---|---|
+| área da tela que se mexe em 4 s (mediana, MP4) | 7–13 % | 2,2 % |
+| trechos de 4 s parados | 4–8 % | 38 % |
+| quadros com um "quase-gêmeo" a mais de 1 min (repetição) | 5–14 % | 27 % |
+| cenas visualmente distintas por minuto | 18–22 | 9,6 |
+| cenário mais usado | — | `cidade` em 31 % dos planos |
+| planos sem ninguém andando, falando ou trabalhando | quase nenhum | 69 % |
+
+O que a referência faz e nós não fazíamos — **regras**:
+1. **Toda cena tem um VERBO visível.** Antes de escrever o plano, diga o que está acontecendo nele: alguém cava, carrega, serve,
+   bate na porta, despeja, escreve, corre; um veículo passa; fumaça sobe; uma rota se desenha; um número cai. Gente só parada
+   em pé olhando para a câmera não é cena. Nenhum trecho de mais de ~3 s sem nada se mexendo.
+2. **Encha a cena de gente fazendo coisas diferentes.** A referência põe dezenas (às vezes centenas) de pessoas pequenas, cada uma
+   numa atividade: fila andando, gente comendo, conversando, carregando sacos, crianças correndo. Multidão parada em linha não serve.
+   O motor já dá vida a quem está parado na `multidao` (respira, vira, conversa, gesticula; ~12 % passa andando — `passantes`
+   ajusta, `vida:0` desliga para tropa em forma); mas a AÇÃO principal você escreve.
+3. **Cubra a situação como um filme**: a mesma cena em 2–4 planos de distâncias diferentes — geral (quem, onde) → médio (a ação) →
+   close (o rosto, a reação, o objeto) → de volta ao geral ou outro ângulo. A ação continua de um plano para o outro.
+   ~25 % médios (`h` 450–750) e ~10–15 % closes (`h` 900–1500, rosto com `expressao`, `fala`, `gesto`).
+4. **Números viram objetos que se transformam na tela**: pilha de dinheiro que cresce ao lado de uma pilha de ouro minúscula,
+   ícones que somem enquanto um contador cai (`pictograma`), barras que crescem (`barras`), fila que encolhe, mapa com rota que
+   se desenha. Uma dessas a cada ~2 min.
+5. **Não repita cenário nem composição.** O mesmo cenário em no máximo ~20 % dos planos; mude lugar, hora do dia, interior ×
+   exterior, ângulo e distância. Use `semente` diferente e peças sob medida. Mapas nunca parados (rota, marcador, mergulho).
+6. **Detalhes que mexem** em cena aberta: fumaça, bandeira, pássaros, insetos (`enxame`), água (`jato`), bolhas (`bancadaLab`),
+   portas que abrem (`porta` com `dentro`), névoa (`miasma`), rodas, cavalos.
+7. **Confira antes de gravar**: `python analise/vida.py roteiro` (mede cada plano com a câmera congelada). Metas: mediana
+   **>= 2 %**, tempo parado **<= 10 %**, nenhum plano parado com mais de 5 s, cenário mais usado **<= 20 %**. Reescreva os
+   planos que ele apontar. Exemplo completo das regras: `gerar_demo_mosquitos.py` (capítulo "O mata-mosquitos" reescrito:
+   tempo parado de 66 % → 14 %, movimento ×3).
 
 ## 1. Ritmo, câmera e ângulo (medido na referência — ver `camera-efeitos-medidos.json`)
 1. **Um plano a cada ~5–7 s** (mediana medida 4,8–5,7 s). 25–30 min ≈ 230–300 planos. Bloco longo (mais de ~19 palavras por plano)
@@ -21,6 +55,8 @@ e o `banco/biblioteca-svg.json` do repositório.
    - **~14 % zoom grande (mais de 30 %)**: mergulhos contínuos — mapa-múndi → país → cidade (3–4× em ~6 s, `alvo` no marcador,
      `centralizar:true`), cena aberta → detalhe (porto → ponte do navio). Um a cada 1–2 minutos.
    - Sem rotação, sem tremor (use `tremor` só em explosão, raro).
+   - **Deriva automática (v9)**: plano sem pan ganha sozinho ~16 px/s de deriva lateral (sentido alterna), com zoom mínimo 1,07.
+     Para travar a câmera (texto, documento, infográfico centralizado) use `"cam":{…,"fixa":true}`.
 3. **Ângulos** (estimado em 520 quadros):
    - **~75–80 % frontal, na altura dos olhos** (vista de lado, horizonte 40–55 %): é o padrão.
    - **~10–15 % de cima para baixo**: documento sobre a mesa, mãos escrevendo/assinando, mapa aberto, objetos, navios vistos de
@@ -73,6 +109,14 @@ onde `[x,y]` é a posição do marcador na tela (projete com a mesma `bbox`).
 - **Conversa**: `{"t":"conversa","x":960,"y":990,"h":330,"a":{…pessoa},"b":{…pessoa}}` — duas pessoas sentadas a uma mesa de bar, falando e gesticulando.
 - Peças de cena para sentar: `banco`, `mesaBar` (`copos:true`), `cadeira`, `sofa`.
 - Multidão: `semente` diferente a cada plano; `uniforme:[paletó,calça,chapéu]` para tropas; `sinc:true` marcha; `braco:"mix"`.
+  Vida automática (v9): quem está parado respira e troca o peso, ~18 % vira para o lado, ~30 % conversa, ~22 % gesticula,
+  ~12 % passa andando (`passantes:0.25` para mais, `vida:0` para desligar). Pessoa avulsa parada respira sozinha.
+  `cls` aceita várias animações separadas por espaço (`"respirar olhar"`).
+- **Peças de ação (v9, `extensoes6.js`)**: `mosquito` {x,y,esc,raio} e `enxame` {x,y,n,raio,esc,voo} (voam em oito);
+  `jato` {x,y,dx,dy,cor,larg,vel} (líquido escorrendo + respingo); `bancadaLab` {x,y,w} (frascos borbulhando);
+  `pictograma` {cols,rows,gx,gy,y,de,ate,fim,cor,contador:{v0,v1,y,tam},anos:[[t,'1902'],…]} (ícones apagam e o número cai);
+  `vassouraMarcha` {x,y,h,vel,tipo:'vassoura'|'seringa'} (caricatura); `telaMosquiteiro` {x,y,w,h}; `porta` {x,y,w,h,cor,de,
+  dentro:{…peça}} (abre e mostra quem está dentro); `miasma` {x,y,n,larg,cor} (névoa rente ao chão); `rato` aceita `esc`.
 
 ## 5. Profundidade
 - **Primeiro plano escuro nas bordas**: `{"t":"frente","tipo":"arbustos"|"folhas"|"poste"|"multidao","lado":"esq"|"dir"|"ambos"}`

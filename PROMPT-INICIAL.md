@@ -97,6 +97,8 @@ o `.srt` sai sempre como arquivo separado.
 - Mapas só com geografia real do **Natural Earth** (domínio público) já incluída em `motor-svg/geo-dados.js` — peça `mapaRef`.
 - Cada vídeo ganha um arquivo `motor-svg/pecas-<tema>.js` com os lugares, prédios, veículos e objetos únicos daquela história.
 - Ninguém anda de costas (`analise/verifica_direcao.py` tem que dar 0 problemas).
+- **Nenhuma cena parada nem repetida**: toda cena tem uma ação visível, gente fazendo coisas, cobertura em geral → médio → close,
+  números que se transformam; `analise/vida.py` tem que passar (regras e metas na seção 0 do `PROMPT-ROTEIRO.md`).
 - Fatos: pesquise antes de escrever, cite a fonte de cada número/data/nome para mim; se não tiver fonte firme, diga "conta-se que".
   Na narração, números e datas por extenso.
 - Voz: só clone a MINHA voz ou a de alguém que gravou amostra nova e autorizou. Nunca use voz tirada de vídeo de outro canal.
@@ -105,7 +107,7 @@ o `.srt` sai sempre como arquivo separado.
 pesquisa + narração em blocos → `pecas-<tema>.js` → `gerar_<tema>.py` → `python montar.py blocos-<tema>.json` →
 `thumb-<tema>.json` (arte por IA no ElevenLabs + título, ou peças do motor; ver PROMPT-THUMBNAIL) →
 `python thumbnail.py thumb-<tema>.json` (3 thumbnails + mosaico) →
-servidor local (`python -m http.server 8765` em `motor-svg`) → `verifica_direcao.py` e `analise/mistura.py` →
+servidor local (`python -m http.server 8765` em `motor-svg`) → `verifica_direcao.py`, `analise/vida.py` e `analise/mistura.py` →
 confira 10–15 quadros → `python render.py --workers 4 --jpg --audio narracao.wav --saida <tema>.mp4`.
 Voz definitiva no meu PC (só se a resposta sobre a voz não for "não gere"): copie `narracao.txt` para `motor-svg`, dê duplo clique
 em `gerar-voz.bat` com o Voicebox aberto (ou `voz_voicebox.ps1 -Perfil "<voz escolhida>"`), os áudios saem em `motor-svg/narracao/`; rode `montar.py`

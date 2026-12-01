@@ -23,11 +23,12 @@ html,body{background:#111;width:1280px;height:720px;overflow:hidden}
 /* texto: medido nas 4 thumbnails da referência (1280x720) */
 #titulo{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;text-align:center;
   font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-variation-settings:'opsz' 96,'wdth' 100;text-transform:uppercase;line-height:1;pointer-events:none}
-.ln{white-space:nowrap;color:#FDF8EC;-webkit-text-stroke:var(--tr,30px) #29241E;paint-order:stroke fill;
-  text-shadow:0 8px 22px rgba(0,0,0,.45);letter-spacing:.005em}
+/* contorno de cantos redondos (como o do canal de referência): anel de sombras em vez de -webkit-text-stroke, que faz quinas pontudas.
+   --r = largura do contorno por fora da letra; --c = cor */
+.contorno{-webkit-text-stroke:0!important;text-shadow:calc(var(--r)*1.000) calc(var(--r)*0.000) 0 var(--c),calc(var(--r)*0.988) calc(var(--r)*0.156) 0 var(--c),calc(var(--r)*0.951) calc(var(--r)*0.309) 0 var(--c),calc(var(--r)*0.891) calc(var(--r)*0.454) 0 var(--c),calc(var(--r)*0.809) calc(var(--r)*0.588) 0 var(--c),calc(var(--r)*0.707) calc(var(--r)*0.707) 0 var(--c),calc(var(--r)*0.588) calc(var(--r)*0.809) 0 var(--c),calc(var(--r)*0.454) calc(var(--r)*0.891) 0 var(--c),calc(var(--r)*0.309) calc(var(--r)*0.951) 0 var(--c),calc(var(--r)*0.156) calc(var(--r)*0.988) 0 var(--c),calc(var(--r)*0.000) calc(var(--r)*1.000) 0 var(--c),calc(var(--r)*-0.156) calc(var(--r)*0.988) 0 var(--c),calc(var(--r)*-0.309) calc(var(--r)*0.951) 0 var(--c),calc(var(--r)*-0.454) calc(var(--r)*0.891) 0 var(--c),calc(var(--r)*-0.588) calc(var(--r)*0.809) 0 var(--c),calc(var(--r)*-0.707) calc(var(--r)*0.707) 0 var(--c),calc(var(--r)*-0.809) calc(var(--r)*0.588) 0 var(--c),calc(var(--r)*-0.891) calc(var(--r)*0.454) 0 var(--c),calc(var(--r)*-0.951) calc(var(--r)*0.309) 0 var(--c),calc(var(--r)*-0.988) calc(var(--r)*0.156) 0 var(--c),calc(var(--r)*-1.000) calc(var(--r)*0.000) 0 var(--c),calc(var(--r)*-0.988) calc(var(--r)*-0.156) 0 var(--c),calc(var(--r)*-0.951) calc(var(--r)*-0.309) 0 var(--c),calc(var(--r)*-0.891) calc(var(--r)*-0.454) 0 var(--c),calc(var(--r)*-0.809) calc(var(--r)*-0.588) 0 var(--c),calc(var(--r)*-0.707) calc(var(--r)*-0.707) 0 var(--c),calc(var(--r)*-0.588) calc(var(--r)*-0.809) 0 var(--c),calc(var(--r)*-0.454) calc(var(--r)*-0.891) 0 var(--c),calc(var(--r)*-0.309) calc(var(--r)*-0.951) 0 var(--c),calc(var(--r)*-0.156) calc(var(--r)*-0.988) 0 var(--c),calc(var(--r)*-0.000) calc(var(--r)*-1.000) 0 var(--c),calc(var(--r)*0.156) calc(var(--r)*-0.988) 0 var(--c),calc(var(--r)*0.309) calc(var(--r)*-0.951) 0 var(--c),calc(var(--r)*0.454) calc(var(--r)*-0.891) 0 var(--c),calc(var(--r)*0.588) calc(var(--r)*-0.809) 0 var(--c),calc(var(--r)*0.707) calc(var(--r)*-0.707) 0 var(--c),calc(var(--r)*0.809) calc(var(--r)*-0.588) 0 var(--c),calc(var(--r)*0.891) calc(var(--r)*-0.454) 0 var(--c),calc(var(--r)*0.951) calc(var(--r)*-0.309) 0 var(--c),calc(var(--r)*0.988) calc(var(--r)*-0.156) 0 var(--c),calc(var(--r)*0.550) calc(var(--r)*0.000) 0 var(--c),calc(var(--r)*0.523) calc(var(--r)*0.170) 0 var(--c),calc(var(--r)*0.445) calc(var(--r)*0.323) 0 var(--c),calc(var(--r)*0.323) calc(var(--r)*0.445) 0 var(--c),calc(var(--r)*0.170) calc(var(--r)*0.523) 0 var(--c),calc(var(--r)*0.000) calc(var(--r)*0.550) 0 var(--c),calc(var(--r)*-0.170) calc(var(--r)*0.523) 0 var(--c),calc(var(--r)*-0.323) calc(var(--r)*0.445) 0 var(--c),calc(var(--r)*-0.445) calc(var(--r)*0.323) 0 var(--c),calc(var(--r)*-0.523) calc(var(--r)*0.170) 0 var(--c),calc(var(--r)*-0.550) calc(var(--r)*0.000) 0 var(--c),calc(var(--r)*-0.523) calc(var(--r)*-0.170) 0 var(--c),calc(var(--r)*-0.445) calc(var(--r)*-0.323) 0 var(--c),calc(var(--r)*-0.323) calc(var(--r)*-0.445) 0 var(--c),calc(var(--r)*-0.170) calc(var(--r)*-0.523) 0 var(--c),calc(var(--r)*-0.000) calc(var(--r)*-0.550) 0 var(--c),calc(var(--r)*0.170) calc(var(--r)*-0.523) 0 var(--c),calc(var(--r)*0.323) calc(var(--r)*-0.445) 0 var(--c),calc(var(--r)*0.445) calc(var(--r)*-0.323) 0 var(--c),calc(var(--r)*0.523) calc(var(--r)*-0.170) 0 var(--c),0 calc(var(--r)*.45) calc(var(--r)*1.5) rgba(0,0,0,.42)!important}
+.ln{white-space:nowrap;color:#FDF8EC;--c:#29241E;letter-spacing:.005em}
 .ln.ouro{color:#E8AE4C}
-.rot{position:absolute;bottom:34px;font:800 68px/1 'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 96,'wdth' 100;color:#FDF8EC;-webkit-text-stroke:22px #29241E;paint-order:stroke fill;
-  text-shadow:0 6px 16px rgba(0,0,0,.45);text-transform:uppercase}
+.rot{position:absolute;bottom:34px;font:800 68px/1 'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 96,'wdth' 100;color:#FDF8EC;--c:#29241E;--r:11px;text-transform:uppercase}
 .rot.e{left:40px}.rot.d{right:40px}
 </style>
 </head>
@@ -61,7 +62,7 @@ html,body{background:#111;width:1280px;height:720px;overflow:hidden}
 </div>
 <script src="biblioteca.js"></script>
 <script src="extensoes.js"></script>
-<script src="extensoes2.js"></script><script src="extensoes3.js"></script><script src="geo-dados.js"></script><script src="extensoes4.js"></script><script src="extensoes5.js"></script>
+<script src="extensoes2.js"></script><script src="extensoes3.js"></script><script src="geo-dados.js"></script><script src="extensoes4.js"></script><script src="extensoes5.js"></script><script src="extensoes6.js"></script>
 <script>
 const Q=new URLSearchParams(location.search);
 const carregar=src=>new Promise((ok,erro)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=erro;document.body.appendChild(s)});
@@ -104,10 +105,10 @@ const carregar=src=>new Promise((ok,erro)=>{const s=document.createElement('scri
   if(v.posx!=null){T.style.right='auto';T.style.left=(v.posx*1280)+'px';T.style.transform='translateX(-50%)'}
   const tam=linhas.length===2?[88,155]:[107];
   const topo=linhas.length===2?[14,0]:[16];
-  linhas.forEach((tx,i)=>{const d=document.createElement('div');d.className='ln'+((v.destaque??2)===i+1?' ouro':'');d.textContent=tx;
-    d.style.fontSize=tam[i]+'px';d.style.marginTop=(i===0?topo[0]:-2)+'px';d.style.setProperty('--tr',Math.round(tam[i]*(i===0&&linhas.length===2?.34:.2))+'px');T.appendChild(d);
+  linhas.forEach((tx,i)=>{const d=document.createElement('div');d.className='ln contorno'+((v.destaque??2)===i+1?' ouro':'');d.textContent=tx;
+    d.style.fontSize=tam[i]+'px';d.style.marginTop=(i===0?topo[0]:-2)+'px';d.style.setProperty('--r',Math.round(tam[i]*(i===0&&linhas.length===2?.13:.09))+'px');T.appendChild(d);
     let f=tam[i];while(d.scrollWidth>1180&&f>40){f-=4;d.style.fontSize=f+'px'}});
-  (v.rotulos||[]).forEach((tx,i)=>{if(!tx)return;const d=document.createElement('div');d.className='rot '+(i?'d':'e');d.textContent=tx;$('thumb').appendChild(d)});
+  (v.rotulos||[]).forEach((tx,i)=>{if(!tx)return;const d=document.createElement('div');d.className='rot contorno '+(i?'d':'e');d.textContent=tx;$('thumb').appendChild(d)});
   window.PRONTO=true;
 })();
 </script>

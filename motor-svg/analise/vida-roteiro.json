@@ -1,0 +1,6326 @@
+{
+ "planos": [
+  {
+   "plano": 1,
+   "t": 0,
+   "dur": 7.4,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "lampiaoQuebrado",
+    "lampiaoQuebrado",
+    "fumaca"
+   ]
+  },
+  {
+   "plano": 2,
+   "t": 7.4,
+   "dur": 3.2,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "lampiaoQuebrado",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 3,
+   "t": 10.6,
+   "dur": 3.2,
+   "area": 1.87,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "bonde",
+    "fogo",
+    "fumaca",
+    "tom"
+   ]
+  },
+  {
+   "plano": 4,
+   "t": 13.8,
+   "dur": 3.2,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "trilhos",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 5,
+   "t": 17.1,
+   "dur": 5.3,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "multidao",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 6,
+   "t": 22.4,
+   "dur": 5.3,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "cavalo",
+    "tom"
+   ]
+  },
+  {
+   "plano": 7,
+   "t": 27.7,
+   "dur": 3.6,
+   "area": 0.09,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao",
+    "fumaca",
+    "tom"
+   ]
+  },
+  {
+   "plano": 8,
+   "t": 31.3,
+   "dur": 3.6,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "jornal",
+    "tom"
+   ]
+  },
+  {
+   "plano": 9,
+   "t": 34.9,
+   "dur": 6.7,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "svg",
+    "tom"
+   ]
+  },
+  {
+   "plano": 10,
+   "t": 41.5,
+   "dur": 5.9,
+   "area": 8.68,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 11,
+   "t": 47.4,
+   "dur": 6.0,
+   "area": 1.65,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 12,
+   "t": 53.4,
+   "dur": 3.5,
+   "area": 0.99,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "bracoVacina"
+   ]
+  },
+  {
+   "plano": 13,
+   "t": 56.9,
+   "dur": 3.5,
+   "area": 3.08,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 14,
+   "t": 60.4,
+   "dur": 6.5,
+   "area": 1.39,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "fumaca",
+    "tom"
+   ]
+  },
+  {
+   "plano": 15,
+   "t": 66.9,
+   "dur": 5.5,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "svg"
+   ]
+  },
+  {
+   "plano": 16,
+   "t": 72.4,
+   "dur": 4.6,
+   "area": 0.71,
+   "fundo": "baia",
+   "tipos": [
+    "fundo",
+    "navio",
+    "navio",
+    "passaros"
+   ]
+  },
+  {
+   "plano": 17,
+   "t": 77.0,
+   "dur": 2.8,
+   "area": 1.17,
+   "fundo": "baia",
+   "tipos": [
+    "fundo",
+    "navio",
+    "navio",
+    "passaros"
+   ]
+  },
+  {
+   "plano": 18,
+   "t": 79.8,
+   "dur": 2.8,
+   "area": 2.31,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "bonde",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 19,
+   "t": 82.7,
+   "dur": 2.8,
+   "area": 2.82,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "rato",
+    "rato",
+    "tom"
+   ]
+  },
+  {
+   "plano": 20,
+   "t": 85.5,
+   "dur": 6.2,
+   "area": 1.45,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 21,
+   "t": 91.7,
+   "dur": 6.2,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 22,
+   "t": 97.8,
+   "dur": 6.2,
+   "area": 0.29,
+   "fundo": "porto",
+   "tipos": [
+    "fundo",
+    "cais",
+    "navio",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 23,
+   "t": 104.0,
+   "dur": 5.0,
+   "area": 2.22,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "cortico",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 24,
+   "t": 109.0,
+   "dur": 5.0,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "rede",
+    "cama",
+    "fogueira",
+    "pessoa",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 25,
+   "t": 114.1,
+   "dur": 3.3,
+   "area": 2.43,
+   "fundo": "baia",
+   "tipos": [
+    "fundo",
+    "navio",
+    "fumaca"
+   ]
+  },
+  {
+   "plano": 26,
+   "t": 117.4,
+   "dur": 3.3,
+   "area": 0.2,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 27,
+   "t": 120.8,
+   "dur": 6.5,
+   "area": 1.53,
+   "fundo": "porto",
+   "tipos": [
+    "fundo",
+    "cais",
+    "navio",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 28,
+   "t": 127.2,
+   "dur": 6.5,
+   "area": 1.2,
+   "fundo": "campo",
+   "tipos": [
+    "fundo",
+    "cruzes",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 29,
+   "t": 133.7,
+   "dur": 4.0,
+   "area": 1.02,
+   "fundo": "porto",
+   "tipos": [
+    "fundo",
+    "cais",
+    "navio",
+    "saco",
+    "saco",
+    "saco",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 30,
+   "t": 137.7,
+   "dur": 4.0,
+   "area": 0.0,
+   "fundo": "porto",
+   "tipos": [
+    "fundo",
+    "cais",
+    "navio",
+    "saco",
+    "saco",
+    "saco",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 31,
+   "t": 141.7,
+   "dur": 4.0,
+   "area": 0.0,
+   "fundo": "plantacao",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 32,
+   "t": 145.8,
+   "dur": 2.7,
+   "area": 0.0,
+   "fundo": "hospital",
+   "tipos": [
+    "fundo",
+    "pacienteCama",
+    "pacienteCama",
+    "pacienteCama"
+   ]
+  },
+  {
+   "plano": 33,
+   "t": 148.5,
+   "dur": 3.6,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "grade"
+   ]
+  },
+  {
+   "plano": 34,
+   "t": 152.1,
+   "dur": 3.6,
+   "area": 3.35,
+   "fundo": "porto",
+   "tipos": [
+    "fundo",
+    "cais",
+    "navio",
+    "rato",
+    "rato",
+    "rato"
+   ]
+  },
+  {
+   "plano": 35,
+   "t": 155.7,
+   "dur": 3.6,
+   "area": 1.13,
+   "fundo": "hospital",
+   "tipos": [
+    "fundo",
+    "pacienteCama",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 36,
+   "t": 159.2,
+   "dur": 7.5,
+   "area": 0.01,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "cama",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 37,
+   "t": 166.7,
+   "dur": 7.5,
+   "area": 0.0,
+   "fundo": "hospital",
+   "tipos": [
+    "fundo",
+    "pacienteCama",
+    "tom"
+   ]
+  },
+  {
+   "plano": 38,
+   "t": 174.2,
+   "dur": 5.3,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "grade"
+   ]
+  },
+  {
+   "plano": 39,
+   "t": 179.5,
+   "dur": 5.3,
+   "area": 2.76,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "nevoaChao",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 40,
+   "t": 184.8,
+   "dur": 5.3,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "nevoaChao",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 41,
+   "t": 190.2,
+   "dur": 6.5,
+   "area": 1.47,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "cortico",
+    "letreiro",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 42,
+   "t": 196.6,
+   "dur": 6.5,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "parede",
+    "parede",
+    "entulho",
+    "entulho",
+    "poeira",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 43,
+   "t": 203.1,
+   "dur": 6.5,
+   "area": 0.42,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "retrato",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 44,
+   "t": 209.5,
+   "dur": 6.8,
+   "area": 4.36,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "parede",
+    "parede",
+    "entulho",
+    "entulho",
+    "poeira",
+    "pessoa",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 45,
+   "t": 216.4,
+   "dur": 4.6,
+   "area": 2.57,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "palacio",
+    "mastro",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 46,
+   "t": 221.0,
+   "dur": 5.5,
+   "area": 3.19,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "palacio",
+    "mastro",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 47,
+   "t": 226.4,
+   "dur": 5.5,
+   "area": 0.04,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "quadro",
+    "bandeira",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 48,
+   "t": 231.9,
+   "dur": 6.6,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "svg"
+   ]
+  },
+  {
+   "plano": 49,
+   "t": 238.5,
+   "dur": 6.6,
+   "area": 0.39,
+   "fundo": "porto",
+   "tipos": [
+    "fundo",
+    "cais",
+    "navio",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 50,
+   "t": 245.1,
+   "dur": 7.4,
+   "area": 0.04,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "relogio",
+    "mesa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 51,
+   "t": 252.5,
+   "dur": 6.3,
+   "area": 4.84,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casario",
+    "parede",
+    "parede",
+    "parede",
+    "entulho",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 52,
+   "t": 258.7,
+   "dur": 4.0,
+   "area": 0.09,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "svg",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 53,
+   "t": 262.8,
+   "dur": 4.0,
+   "area": 1.77,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 54,
+   "t": 266.8,
+   "dur": 5.2,
+   "area": 0.28,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 55,
+   "t": 272.0,
+   "dur": 5.2,
+   "area": 1.42,
+   "fundo": "avenidaCentral",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tilburi"
+   ]
+  },
+  {
+   "plano": 56,
+   "t": 277.2,
+   "dur": 2.7,
+   "area": 2.54,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casario",
+    "parede",
+    "parede",
+    "parede",
+    "entulho",
+    "entulho",
+    "entulho",
+    "poeira",
+    "pessoa",
+    "pessoa",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 57,
+   "t": 280.0,
+   "dur": 4.1,
+   "area": 5.36,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "parede",
+    "parede",
+    "entulho",
+    "entulho",
+    "poeira",
+    "pessoa",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 58,
+   "t": 284.1,
+   "dur": 4.1,
+   "area": 1.43,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "carroca",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 59,
+   "t": 288.2,
+   "dur": 3.4,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "jornal",
+    "tom"
+   ]
+  },
+  {
+   "plano": 60,
+   "t": 291.6,
+   "dur": 6.2,
+   "area": 1.45,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "quiosque",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 61,
+   "t": 297.8,
+   "dur": 6.2,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "quiosque",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 62,
+   "t": 303.9,
+   "dur": 6.2,
+   "area": 1.45,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "cavalo",
+    "pessoa",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 63,
+   "t": 310.1,
+   "dur": 6.2,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "jornal",
+    "tom"
+   ]
+  },
+  {
+   "plano": 64,
+   "t": 316.3,
+   "dur": 4.4,
+   "area": 2.55,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "svg",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 65,
+   "t": 320.6,
+   "dur": 4.4,
+   "area": 1.47,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "svg",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 66,
+   "t": 325.0,
+   "dur": 6.4,
+   "area": 10.09,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "rede",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 67,
+   "t": 331.4,
+   "dur": 6.4,
+   "area": 17.72,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "rede",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 68,
+   "t": 337.8,
+   "dur": 6.4,
+   "area": 1.22,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "svg",
+    "passaros",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 69,
+   "t": 344.2,
+   "dur": 7.0,
+   "area": 0.99,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "svg",
+    "passaros",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 70,
+   "t": 351.2,
+   "dur": 7.5,
+   "area": 0.91,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "arvore",
+    "arvore",
+    "multidao",
+    "carroca"
+   ]
+  },
+  {
+   "plano": 71,
+   "t": 358.8,
+   "dur": 4.6,
+   "area": 4.69,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "cavalete",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 72,
+   "t": 363.4,
+   "dur": 4.6,
+   "area": 2.09,
+   "fundo": "avenidaCentral",
+   "tipos": [
+    "fundo",
+    "frente",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 73,
+   "t": 367.9,
+   "dur": 4.6,
+   "area": 1.68,
+   "fundo": "avenidaCentral",
+   "tipos": [
+    "fundo",
+    "bondeBurro",
+    "tilburi",
+    "multidao",
+    "frente"
+   ]
+  },
+  {
+   "plano": 74,
+   "t": 372.5,
+   "dur": 4.5,
+   "area": 2.09,
+   "fundo": "avenidaCentral",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tilburi"
+   ]
+  },
+  {
+   "plano": 75,
+   "t": 377.1,
+   "dur": 4.5,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesaBar",
+    "mesaBar",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 76,
+   "t": 381.6,
+   "dur": 4.5,
+   "area": 2.32,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "igrejaBarroca",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 77,
+   "t": 386.1,
+   "dur": 6.9,
+   "area": 1.18,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 78,
+   "t": 393.0,
+   "dur": 3.8,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "estante",
+    "mesa",
+    "svg",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 79,
+   "t": 396.7,
+   "dur": 3.8,
+   "area": 1.16,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "estante",
+    "mesa",
+    "svg",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 80,
+   "t": 400.5,
+   "dur": 4.6,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "estante",
+    "mesa",
+    "svg",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 81,
+   "t": 405.1,
+   "dur": 8.2,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "estante",
+    "mesa",
+    "svg",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 82,
+   "t": 413.3,
+   "dur": 3.0,
+   "area": 0.71,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "quadro",
+    "relogio",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 83,
+   "t": 416.3,
+   "dur": 6.7,
+   "area": 0.37,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 84,
+   "t": 423.0,
+   "dur": 6.7,
+   "area": 0.37,
+   "fundo": "campo",
+   "tipos": [
+    "fundo",
+    "galpao",
+    "arvore",
+    "arvore",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 85,
+   "t": 429.7,
+   "dur": 7.1,
+   "area": 0.86,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "loja",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 86,
+   "t": 436.9,
+   "dur": 11.0,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "lupa",
+    "svg"
+   ]
+  },
+  {
+   "plano": 87,
+   "t": 447.9,
+   "dur": 11.0,
+   "area": 0.0,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 88,
+   "t": 458.9,
+   "dur": 4.5,
+   "area": 2.1,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 89,
+   "t": 463.4,
+   "dur": 4.5,
+   "area": 0.77,
+   "fundo": "fachada",
+   "tipos": [
+    "fachada",
+    "pessoa",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 90,
+   "t": 467.9,
+   "dur": 4.5,
+   "area": 2.33,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casaMadeira",
+    "caixaDagua",
+    "pessoa",
+    "balde",
+    "escada",
+    "pessoa",
+    "letreiro"
+   ]
+  },
+  {
+   "plano": 91,
+   "t": 472.4,
+   "dur": 5.8,
+   "area": 1.57,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "barril",
+    "barril",
+    "balde",
+    "pessoa",
+    "casaMadeira"
+   ]
+  },
+  {
+   "plano": 92,
+   "t": 478.2,
+   "dur": 5.8,
+   "area": 0.98,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "fumaca",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 93,
+   "t": 484.1,
+   "dur": 5.8,
+   "area": 0.0,
+   "fundo": "hospital",
+   "tipos": [
+    "fundo",
+    "pacienteCama",
+    "svg"
+   ]
+  },
+  {
+   "plano": 94,
+   "t": 489.9,
+   "dur": 7.5,
+   "area": 4.31,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "svg",
+    "pessoa",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 95,
+   "t": 497.4,
+   "dur": 4.3,
+   "area": 2.19,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 96,
+   "t": 501.8,
+   "dur": 4.3,
+   "area": 0.8,
+   "fundo": "fachada",
+   "tipos": [
+    "fachada",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 97,
+   "t": 506.1,
+   "dur": 12.7,
+   "area": 4.87,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "barras"
+   ]
+  },
+  {
+   "plano": 98,
+   "t": 518.8,
+   "dur": 5.1,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "fachada",
+    "gaiola",
+    "rato",
+    "rato",
+    "rato"
+   ]
+  },
+  {
+   "plano": 99,
+   "t": 523.9,
+   "dur": 4.6,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "fachada",
+    "gaiola",
+    "rato",
+    "rato",
+    "rato"
+   ]
+  },
+  {
+   "plano": 100,
+   "t": 528.5,
+   "dur": 6.4,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "fachada",
+    "gaiola",
+    "rato",
+    "rato",
+    "rato"
+   ]
+  },
+  {
+   "plano": 101,
+   "t": 534.9,
+   "dur": 6.4,
+   "area": 1.2,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "pessoa",
+    "multidao",
+    "gaiola"
+   ]
+  },
+  {
+   "plano": 102,
+   "t": 541.3,
+   "dur": 6.7,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "gaiola",
+    "gaiola",
+    "gaiola",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 103,
+   "t": 548.1,
+   "dur": 5.3,
+   "area": 2.94,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "svg",
+    "gaiola",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 104,
+   "t": 553.3,
+   "dur": 5.3,
+   "area": 6.84,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "svg",
+    "gaiola",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 105,
+   "t": 558.6,
+   "dur": 4.8,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "conversa",
+    "frente",
+    "tom"
+   ]
+  },
+  {
+   "plano": 106,
+   "t": 563.4,
+   "dur": 4.8,
+   "area": 1.03,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "bracoVacina",
+    "tom"
+   ]
+  },
+  {
+   "plano": 107,
+   "t": 568.2,
+   "dur": 4.6,
+   "area": 0.0,
+   "fundo": "hospital",
+   "tipos": [
+    "fundo",
+    "pacienteCama",
+    "pacienteCama",
+    "pacienteCama",
+    "pacienteCama",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 108,
+   "t": 572.8,
+   "dur": 4.1,
+   "area": 0.0,
+   "fundo": "hospital",
+   "tipos": [
+    "fundo",
+    "pacienteCama",
+    "pacienteCama",
+    "pacienteCama",
+    "pacienteCama",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 109,
+   "t": 576.9,
+   "dur": 3.0,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "grade"
+   ]
+  },
+  {
+   "plano": 110,
+   "t": 579.9,
+   "dur": 3.0,
+   "area": 1.64,
+   "fundo": "campo",
+   "tipos": [
+    "fundo",
+    "cruzes",
+    "cruzes"
+   ]
+  },
+  {
+   "plano": 111,
+   "t": 582.9,
+   "dur": 6.2,
+   "area": 0.0,
+   "fundo": "hospital",
+   "tipos": [
+    "fundo",
+    "pacienteCama",
+    "tom"
+   ]
+  },
+  {
+   "plano": 112,
+   "t": 589.1,
+   "dur": 6.2,
+   "area": 11.7,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 113,
+   "t": 595.2,
+   "dur": 6.2,
+   "area": 20.07,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 114,
+   "t": 601.4,
+   "dur": 4.4,
+   "area": 1.04,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "bracoVacina"
+   ]
+  },
+  {
+   "plano": 115,
+   "t": 605.8,
+   "dur": 4.4,
+   "area": 9.82,
+   "fundo": "hospital",
+   "tipos": [
+    "fundo",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 116,
+   "t": 610.1,
+   "dur": 5.8,
+   "area": 0.53,
+   "fundo": "campo",
+   "tipos": [
+    "fundo",
+    "cerca",
+    "cavalo",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 117,
+   "t": 615.9,
+   "dur": 5.8,
+   "area": 0.57,
+   "fundo": "campo",
+   "tipos": [
+    "fundo",
+    "cerca",
+    "cavalo",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 118,
+   "t": 621.7,
+   "dur": 5.8,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "svg",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 119,
+   "t": 627.5,
+   "dur": 5.0,
+   "area": 0.05,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "fachada",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 120,
+   "t": 632.5,
+   "dur": 5.0,
+   "area": 1.98,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "svg",
+    "svg",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 121,
+   "t": 637.5,
+   "dur": 7.2,
+   "area": 0.51,
+   "fundo": "fachada",
+   "tipos": [
+    "fachada",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 122,
+   "t": 644.7,
+   "dur": 7.2,
+   "area": 5.43,
+   "fundo": "fachada",
+   "tipos": [
+    "fachada",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 123,
+   "t": 651.9,
+   "dur": 7.2,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "conversa",
+    "frente",
+    "tom"
+   ]
+  },
+  {
+   "plano": 124,
+   "t": 659.1,
+   "dur": 10.6,
+   "area": 12.22,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "barras"
+   ]
+  },
+  {
+   "plano": 125,
+   "t": 669.7,
+   "dur": 6.7,
+   "area": 0.49,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "relogio",
+    "escrivaninha",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 126,
+   "t": 676.4,
+   "dur": 4.6,
+   "area": 0.0,
+   "fundo": "tribunal",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 127,
+   "t": 681.0,
+   "dur": 3.6,
+   "area": 0.0,
+   "fundo": "tribunal",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 128,
+   "t": 684.6,
+   "dur": 3.6,
+   "area": 0.0,
+   "fundo": "tribunal",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 129,
+   "t": 688.3,
+   "dur": 6.3,
+   "area": 0.0,
+   "fundo": "tribunal",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 130,
+   "t": 694.6,
+   "dur": 6.3,
+   "area": 0.0,
+   "fundo": "tribunal",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 131,
+   "t": 700.9,
+   "dur": 6.3,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "jornal",
+    "tom"
+   ]
+  },
+  {
+   "plano": 132,
+   "t": 707.2,
+   "dur": 4.7,
+   "area": 0.95,
+   "fundo": "escritorio",
+   "tipos": [
+    "fundo",
+    "estante",
+    "escrivaninha",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 133,
+   "t": 711.9,
+   "dur": 4.7,
+   "area": 1.98,
+   "fundo": "escritorio",
+   "tipos": [
+    "fundo",
+    "estante",
+    "escrivaninha",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 134,
+   "t": 716.7,
+   "dur": 4.7,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 135,
+   "t": 721.4,
+   "dur": 6.7,
+   "area": 3.24,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "palanque",
+    "pessoa",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 136,
+   "t": 728.1,
+   "dur": 6.7,
+   "area": 6.65,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "palanque",
+    "pessoa",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 137,
+   "t": 734.8,
+   "dur": 6.1,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "casaVaranda",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 138,
+   "t": 740.9,
+   "dur": 6.1,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "casaVaranda",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 139,
+   "t": 747.0,
+   "dur": 16.1,
+   "area": 0.0,
+   "fundo": "escritorio",
+   "tipos": [
+    "fundo",
+    "estante",
+    "livro",
+    "pergaminho"
+   ]
+  },
+  {
+   "plano": 140,
+   "t": 763.1,
+   "dur": 6.3,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "jornal",
+    "tom"
+   ]
+  },
+  {
+   "plano": 141,
+   "t": 769.4,
+   "dur": 3.9,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "svg"
+   ]
+  },
+  {
+   "plano": 142,
+   "t": 773.3,
+   "dur": 3.9,
+   "area": 0.79,
+   "fundo": "fachada",
+   "tipos": [
+    "fachada",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 143,
+   "t": 777.2,
+   "dur": 2.6,
+   "area": 0.0,
+   "fundo": "salaAula",
+   "tipos": [
+    "fundo",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 144,
+   "t": 779.8,
+   "dur": 2.6,
+   "area": 2.6,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "loja",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 145,
+   "t": 782.4,
+   "dur": 2.6,
+   "area": 1.44,
+   "fundo": "porto",
+   "tipos": [
+    "fundo",
+    "cais",
+    "navio",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 146,
+   "t": 785.0,
+   "dur": 2.6,
+   "area": 0.0,
+   "fundo": "tribunal",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 147,
+   "t": 787.6,
+   "dur": 4.2,
+   "area": 1.46,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 148,
+   "t": 791.7,
+   "dur": 4.6,
+   "area": 2.77,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 149,
+   "t": 796.3,
+   "dur": 6.3,
+   "area": 1.86,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 150,
+   "t": 802.7,
+   "dur": 5.1,
+   "area": 2.69,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "cavalo",
+    "tom"
+   ]
+  },
+  {
+   "plano": 151,
+   "t": 807.8,
+   "dur": 5.1,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "cavalo",
+    "tom"
+   ]
+  },
+  {
+   "plano": 152,
+   "t": 812.9,
+   "dur": 4.0,
+   "area": 2.33,
+   "fundo": "largoSaoFrancisco",
+   "tipos": [
+    "fundo",
+    "palanque",
+    "pessoa",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 153,
+   "t": 816.8,
+   "dur": 4.0,
+   "area": 1.07,
+   "fundo": "largoSaoFrancisco",
+   "tipos": [
+    "fundo",
+    "palanque",
+    "pessoa",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 154,
+   "t": 820.8,
+   "dur": 4.2,
+   "area": 2.58,
+   "fundo": "largoSaoFrancisco",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao",
+    "pedraVoando",
+    "pedraVoando",
+    "poeira"
+   ]
+  },
+  {
+   "plano": 155,
+   "t": 825.0,
+   "dur": 6.3,
+   "area": 1.25,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "palacioCatete",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 156,
+   "t": 831.3,
+   "dur": 6.3,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "jornal",
+    "tom"
+   ]
+  },
+  {
+   "plano": 157,
+   "t": 837.6,
+   "dur": 5.1,
+   "area": 0.0,
+   "fundo": "mapa",
+   "tipos": [
+    "fundo",
+    "svg",
+    "svg"
+   ]
+  },
+  {
+   "plano": 158,
+   "t": 842.7,
+   "dur": 3.2,
+   "area": 4.56,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "bonde",
+    "fogo",
+    "fumaca",
+    "multidao",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 159,
+   "t": 845.9,
+   "dur": 3.2,
+   "area": 2.88,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "trilhos",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 160,
+   "t": 849.0,
+   "dur": 3.2,
+   "area": 0.12,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "lampiaoQuebrado",
+    "pessoa",
+    "pedraVoando",
+    "tom"
+   ]
+  },
+  {
+   "plano": 161,
+   "t": 852.2,
+   "dur": 5.0,
+   "area": 2.58,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 162,
+   "t": 857.1,
+   "dur": 5.0,
+   "area": 7.7,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "fogo",
+    "fumaca",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 163,
+   "t": 862.1,
+   "dur": 8.0,
+   "area": 7.62,
+   "fundo": "avenidaCentral",
+   "tipos": [
+    "fundo",
+    "bonde",
+    "fogo",
+    "fumaca",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 164,
+   "t": 870.1,
+   "dur": 8.0,
+   "area": 1.3,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "loja",
+    "multidao",
+    "pedraVoando",
+    "tom"
+   ]
+  },
+  {
+   "plano": 165,
+   "t": 878.1,
+   "dur": 8.0,
+   "area": 1.56,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 166,
+   "t": 886.0,
+   "dur": 5.0,
+   "area": 2.79,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 167,
+   "t": 891.0,
+   "dur": 5.0,
+   "area": 2.48,
+   "fundo": "porto",
+   "tipos": [
+    "fundo",
+    "cais",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 168,
+   "t": 896.0,
+   "dur": 5.0,
+   "area": 1.75,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "pessoa",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 169,
+   "t": 900.9,
+   "dur": 4.4,
+   "area": 2.73,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "barricada",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 170,
+   "t": 905.3,
+   "dur": 4.4,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "barricada",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 171,
+   "t": 909.7,
+   "dur": 4.4,
+   "area": 0.0,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 172,
+   "t": 914.1,
+   "dur": 4.2,
+   "area": 10.77,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 173,
+   "t": 918.3,
+   "dur": 5.5,
+   "area": 0.57,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "fumaca",
+    "tom"
+   ]
+  },
+  {
+   "plano": 174,
+   "t": 923.7,
+   "dur": 4.6,
+   "area": 3.04,
+   "fundo": "baia",
+   "tipos": [
+    "fundo",
+    "lua",
+    "escolaMilitar",
+    "chao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 175,
+   "t": 928.3,
+   "dur": 6.3,
+   "area": 2.17,
+   "fundo": "baia",
+   "tipos": [
+    "fundo",
+    "lua",
+    "escolaMilitar",
+    "chao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 176,
+   "t": 934.7,
+   "dur": 6.0,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "escolaMilitar",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 177,
+   "t": 940.6,
+   "dur": 6.0,
+   "area": 6.28,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "pessoa",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 178,
+   "t": 946.6,
+   "dur": 3.2,
+   "area": 4.12,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 179,
+   "t": 949.8,
+   "dur": 3.2,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 180,
+   "t": 952.9,
+   "dur": 6.0,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "escolaMilitar",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 181,
+   "t": 959.0,
+   "dur": 6.0,
+   "area": 3.31,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 182,
+   "t": 965.0,
+   "dur": 5.5,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 183,
+   "t": 970.6,
+   "dur": 2.8,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao",
+    "tiro",
+    "tiro",
+    "tiro",
+    "tiro",
+    "tiro",
+    "tiro",
+    "tiro",
+    "tiro",
+    "tiro",
+    "tiro",
+    "tiro",
+    "tiro",
+    "fumaca",
+    "tom"
+   ]
+  },
+  {
+   "plano": 184,
+   "t": 973.3,
+   "dur": 2.8,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "fumaca",
+    "tom"
+   ]
+  },
+  {
+   "plano": 185,
+   "t": 976.1,
+   "dur": 2.8,
+   "area": 0.64,
+   "fundo": "campo",
+   "tipos": [
+    "fundo",
+    "tom",
+    "fumaca"
+   ]
+  },
+  {
+   "plano": 186,
+   "t": 978.8,
+   "dur": 4.5,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "palacioCatete",
+    "frente",
+    "tom"
+   ]
+  },
+  {
+   "plano": 187,
+   "t": 983.3,
+   "dur": 4.5,
+   "area": 0.03,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "janela",
+    "relogio",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 188,
+   "t": 987.7,
+   "dur": 5.8,
+   "area": 2.28,
+   "fundo": "baia",
+   "tipos": [
+    "fundo",
+    "escolaMilitar",
+    "chao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 189,
+   "t": 993.5,
+   "dur": 5.8,
+   "area": 0.0,
+   "fundo": "baia",
+   "tipos": [
+    "fundo",
+    "escolaMilitar",
+    "chao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 190,
+   "t": 999.3,
+   "dur": 10.3,
+   "area": 1.04,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "bracoVacina",
+    "tom"
+   ]
+  },
+  {
+   "plano": 191,
+   "t": 1009.6,
+   "dur": 4.6,
+   "area": 2.59,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "bonde",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 192,
+   "t": 1014.2,
+   "dur": 6.8,
+   "area": 1.76,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "bonde",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 193,
+   "t": 1021.1,
+   "dur": 6.8,
+   "area": 4.69,
+   "fundo": "camada",
+   "tipos": [
+    "camada",
+    "barricada",
+    "multidao",
+    "frente",
+    "tom"
+   ]
+  },
+  {
+   "plano": 194,
+   "t": 1027.9,
+   "dur": 5.4,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "svg",
+    "tom"
+   ]
+  },
+  {
+   "plano": 195,
+   "t": 1033.4,
+   "dur": 5.4,
+   "area": 3.05,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "svg",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 196,
+   "t": 1038.8,
+   "dur": 5.4,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "svg",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 197,
+   "t": 1044.3,
+   "dur": 3.5,
+   "area": 2.37,
+   "fundo": "baia",
+   "tipos": [
+    "fundo",
+    "navio",
+    "navio"
+   ]
+  },
+  {
+   "plano": 198,
+   "t": 1047.7,
+   "dur": 3.5,
+   "area": 3.32,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 199,
+   "t": 1051.2,
+   "dur": 6.0,
+   "area": 3.09,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 200,
+   "t": 1057.1,
+   "dur": 6.0,
+   "area": 8.03,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 201,
+   "t": 1063.1,
+   "dur": 6.0,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "svg"
+   ]
+  },
+  {
+   "plano": 202,
+   "t": 1069.0,
+   "dur": 6.4,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "fumaca",
+    "tom"
+   ]
+  },
+  {
+   "plano": 203,
+   "t": 1075.4,
+   "dur": 4.6,
+   "area": 2.96,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 204,
+   "t": 1080.0,
+   "dur": 4.2,
+   "area": 3.49,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 205,
+   "t": 1084.2,
+   "dur": 4.2,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "mesa",
+    "jornal",
+    "tom"
+   ]
+  },
+  {
+   "plano": 206,
+   "t": 1088.4,
+   "dur": 2.6,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 207,
+   "t": 1091.0,
+   "dur": 5.2,
+   "area": 2.14,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "cortico",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 208,
+   "t": 1096.2,
+   "dur": 5.2,
+   "area": 3.52,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 209,
+   "t": 1101.4,
+   "dur": 4.6,
+   "area": 2.3,
+   "fundo": "baia",
+   "tipos": [
+    "fundo",
+    "barco",
+    "ilhaForte"
+   ]
+  },
+  {
+   "plano": 210,
+   "t": 1106.0,
+   "dur": 4.6,
+   "area": 0.0,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "svg",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 211,
+   "t": 1110.5,
+   "dur": 2.7,
+   "area": 2.79,
+   "fundo": "baia",
+   "tipos": [
+    "fundo",
+    "ilhaForte"
+   ]
+  },
+  {
+   "plano": 212,
+   "t": 1113.2,
+   "dur": 2.7,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "pergaminho",
+    "pergaminho"
+   ]
+  },
+  {
+   "plano": 213,
+   "t": 1115.9,
+   "dur": 2.7,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "pergaminho"
+   ]
+  },
+  {
+   "plano": 214,
+   "t": 1118.6,
+   "dur": 3.7,
+   "area": 2.99,
+   "fundo": "porto",
+   "tipos": [
+    "fundo",
+    "navio",
+    "cais",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 215,
+   "t": 1122.3,
+   "dur": 3.7,
+   "area": 0.99,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 216,
+   "t": 1126.0,
+   "dur": 3.7,
+   "area": 0.76,
+   "fundo": "floresta",
+   "tipos": [
+    "fundo",
+    "vapor"
+   ]
+  },
+  {
+   "plano": 217,
+   "t": 1129.7,
+   "dur": 6.9,
+   "area": 0.16,
+   "fundo": "floresta",
+   "tipos": [
+    "fundo",
+    "vapor",
+    "neblina"
+   ]
+  },
+  {
+   "plano": 218,
+   "t": 1136.6,
+   "dur": 6.9,
+   "area": 0.0,
+   "fundo": "mata",
+   "tipos": [
+    "fundo",
+    "seringueira",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 219,
+   "t": 1143.6,
+   "dur": 6.9,
+   "area": 6.16,
+   "fundo": "porto",
+   "tipos": [
+    "fundo",
+    "navio",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 220,
+   "t": 1150.5,
+   "dur": 6.9,
+   "area": 0.0,
+   "fundo": "tribunal",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 221,
+   "t": 1157.4,
+   "dur": 10.7,
+   "area": 1.63,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 222,
+   "t": 1168.0,
+   "dur": 4.2,
+   "area": 3.75,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 223,
+   "t": 1172.2,
+   "dur": 4.6,
+   "area": 3.22,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 224,
+   "t": 1176.8,
+   "dur": 5.8,
+   "area": 3.24,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 225,
+   "t": 1182.6,
+   "dur": 5.8,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "pergaminho"
+   ]
+  },
+  {
+   "plano": 226,
+   "t": 1188.4,
+   "dur": 3.5,
+   "area": 2.39,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casario",
+    "sobrado",
+    "letreiro",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 227,
+   "t": 1191.9,
+   "dur": 3.5,
+   "area": 1.19,
+   "fundo": "hospital",
+   "tipos": [
+    "fundo",
+    "pessoa",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 228,
+   "t": 1195.3,
+   "dur": 6.2,
+   "area": 0.31,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 229,
+   "t": 1201.6,
+   "dur": 6.2,
+   "area": 0.13,
+   "fundo": "campo",
+   "tipos": [
+    "fundo",
+    "palacio",
+    "arvore",
+    "arvore"
+   ]
+  },
+  {
+   "plano": 230,
+   "t": 1207.8,
+   "dur": 6.2,
+   "area": 0.58,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "quadro",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 231,
+   "t": 1214.1,
+   "dur": 6.2,
+   "area": 1.7,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "quadro",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 232,
+   "t": 1220.3,
+   "dur": 10.3,
+   "area": 0.0,
+   "fundo": "liso",
+   "tipos": [
+    "fundo",
+    "svg"
+   ]
+  },
+  {
+   "plano": 233,
+   "t": 1230.6,
+   "dur": 10.3,
+   "area": 0.0,
+   "fundo": "mapaReal",
+   "tipos": [
+    "mapaReal"
+   ]
+  },
+  {
+   "plano": 234,
+   "t": 1240.9,
+   "dur": 6.1,
+   "area": 1.79,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "cortico",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 235,
+   "t": 1247.0,
+   "dur": 6.1,
+   "area": 1.79,
+   "fundo": "fachada",
+   "tipos": [
+    "fachada",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 236,
+   "t": 1253.1,
+   "dur": 6.1,
+   "area": 14.68,
+   "fundo": "fachada",
+   "tipos": [
+    "fachada",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 237,
+   "t": 1259.1,
+   "dur": 5.4,
+   "area": 0.94,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 238,
+   "t": 1264.5,
+   "dur": 5.4,
+   "area": 2.04,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "svg",
+    "tom"
+   ]
+  },
+  {
+   "plano": 239,
+   "t": 1270.0,
+   "dur": 4.6,
+   "area": 2.07,
+   "fundo": "avenidaCentral",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 240,
+   "t": 1274.6,
+   "dur": 7.7,
+   "area": 0.67,
+   "fundo": "avenidaCentral",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 241,
+   "t": 1282.2,
+   "dur": 7.7,
+   "area": 0.0,
+   "fundo": "avenidaCentral",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 242,
+   "t": 1289.9,
+   "dur": 5.1,
+   "area": 2.03,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casteloMourisco",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 243,
+   "t": 1294.9,
+   "dur": 5.1,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casteloMourisco",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 244,
+   "t": 1300.0,
+   "dur": 14.3,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "svg",
+    "tom"
+   ]
+  },
+  {
+   "plano": 245,
+   "t": 1314.4,
+   "dur": 4.5,
+   "area": 3.54,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "quadro",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 246,
+   "t": 1318.9,
+   "dur": 4.5,
+   "area": 11.27,
+   "fundo": "interior",
+   "tipos": [
+    "fundo",
+    "quadro",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 247,
+   "t": 1323.4,
+   "dur": 9.5,
+   "area": 10.75,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 248,
+   "t": 1332.9,
+   "dur": 9.5,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "barricada",
+    "pessoa",
+    "tom"
+   ]
+  },
+  {
+   "plano": 249,
+   "t": 1342.4,
+   "dur": 5.3,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 250,
+   "t": 1347.7,
+   "dur": 5.3,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 251,
+   "t": 1353.1,
+   "dur": 4.8,
+   "area": 2.01,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "bonde",
+    "fogo",
+    "fumaca",
+    "tom"
+   ]
+  },
+  {
+   "plano": 252,
+   "t": 1357.8,
+   "dur": 4.8,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "bonde",
+    "fogo",
+    "fumaca",
+    "tom"
+   ]
+  },
+  {
+   "plano": 253,
+   "t": 1362.6,
+   "dur": 6.5,
+   "area": 1.42,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casario",
+    "sobrado",
+    "letreiro",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 254,
+   "t": 1369.1,
+   "dur": 6.5,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "casario",
+    "sobrado",
+    "letreiro",
+    "multidao",
+    "pessoa"
+   ]
+  },
+  {
+   "plano": 255,
+   "t": 1375.7,
+   "dur": 4.1,
+   "area": 1.92,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 256,
+   "t": 1379.8,
+   "dur": 4.1,
+   "area": 0.0,
+   "fundo": "cidade",
+   "tipos": [
+    "fundo",
+    "multidao"
+   ]
+  },
+  {
+   "plano": 257,
+   "t": 1383.9,
+   "dur": 4.1,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  },
+  {
+   "plano": 258,
+   "t": 1388.0,
+   "dur": 4.1,
+   "area": 0.0,
+   "fundo": "noite",
+   "tipos": [
+    "fundo",
+    "multidao",
+    "tom"
+   ]
+  }
+ ],
+ "repetidos": [
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   42
+  ],
+  [
+   1,
+   105
+  ],
+  [
+   1,
+   123
+  ],
+  [
+   1,
+   137
+  ],
+  [
+   1,
+   160
+  ],
+  [
+   1,
+   168
+  ],
+  [
+   1,
+   173
+  ],
+  [
+   1,
+   177
+  ],
+  [
+   1,
+   179
+  ],
+  [
+   1,
+   180
+  ],
+  [
+   1,
+   181
+  ],
+  [
+   1,
+   182
+  ],
+  [
+   1,
+   183
+  ],
+  [
+   1,
+   184
+  ],
+  [
+   1,
+   194
+  ],
+  [
+   1,
+   206
+  ],
+  [
+   1,
+   249
+  ],
+  [
+   1,
+   257
+  ],
+  [
+   2,
+   14
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   2,
+   105
+  ],
+  [
+   2,
+   123
+  ],
+  [
+   2,
+   160
+  ],
+  [
+   2,
+   168
+  ],
+  [
+   2,
+   173
+  ],
+  [
+   2,
+   176
+  ],
+  [
+   2,
+   177
+  ],
+  [
+   2,
+   179
+  ],
+  [
+   2,
+   180
+  ],
+  [
+   2,
+   182
+  ],
+  [
+   2,
+   183
+  ],
+  [
+   2,
+   184
+  ],
+  [
+   2,
+   194
+  ],
+  [
+   2,
+   206
+  ],
+  [
+   2,
+   249
+  ],
+  [
+   2,
+   257
+  ],
+  [
+   3,
+   186
+  ],
+  [
+   3,
+   250
+  ],
+  [
+   3,
+   251
+  ],
+  [
+   3,
+   258
+  ],
+  [
+   4,
+   14
+  ],
+  [
+   4,
+   123
+  ],
+  [
+   4,
+   137
+  ],
+  [
+   4,
+   176
+  ],
+  [
+   4,
+   178
+  ],
+  [
+   4,
+   179
+  ],
+  [
+   4,
+   180
+  ],
+  [
+   4,
+   182
+  ],
+  [
+   4,
+   194
+  ],
+  [
+   4,
+   206
+  ],
+  [
+   4,
+   249
+  ],
+  [
+   4,
+   257
+  ],
+  [
+   5,
+   14
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   5,
+   105
+  ],
+  [
+   5,
+   123
+  ],
+  [
+   5,
+   137
+  ],
+  [
+   5,
+   160
+  ],
+  [
+   5,
+   168
+  ],
+  [
+   5,
+   173
+  ],
+  [
+   5,
+   177
+  ],
+  [
+   5,
+   179
+  ],
+  [
+   5,
+   180
+  ],
+  [
+   5,
+   182
+  ],
+  [
+   5,
+   183
+  ],
+  [
+   5,
+   184
+  ],
+  [
+   5,
+   194
+  ],
+  [
+   5,
+   206
+  ],
+  [
+   5,
+   249
+  ],
+  [
+   5,
+   257
+  ],
+  [
+   6,
+   14
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   6,
+   105
+  ],
+  [
+   6,
+   160
+  ],
+  [
+   6,
+   168
+  ],
+  [
+   6,
+   173
+  ],
+  [
+   6,
+   176
+  ],
+  [
+   6,
+   180
+  ],
+  [
+   6,
+   182
+  ],
+  [
+   6,
+   184
+  ],
+  [
+   6,
+   194
+  ],
+  [
+   6,
+   206
+  ],
+  [
+   6,
+   249
+  ],
+  [
+   6,
+   257
+  ],
+  [
+   7,
+   15
+  ],
+  [
+   7,
+   105
+  ],
+  [
+   7,
+   123
+  ],
+  [
+   7,
+   137
+  ],
+  [
+   7,
+   160
+  ],
+  [
+   7,
+   168
+  ],
+  [
+   7,
+   173
+  ],
+  [
+   7,
+   176
+  ],
+  [
+   7,
+   177
+  ],
+  [
+   7,
+   179
+  ],
+  [
+   7,
+   180
+  ],
+  [
+   7,
+   183
+  ],
+  [
+   7,
+   184
+  ],
+  [
+   7,
+   194
+  ],
+  [
+   7,
+   206
+  ],
+  [
+   7,
+   249
+  ],
+  [
+   7,
+   257
+  ],
+  [
+   8,
+   59
+  ],
+  [
+   8,
+   140
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   9,
+   42
+  ],
+  [
+   9,
+   105
+  ],
+  [
+   9,
+   123
+  ],
+  [
+   9,
+   137
+  ],
+  [
+   9,
+   160
+  ],
+  [
+   9,
+   168
+  ],
+  [
+   9,
+   173
+  ],
+  [
+   9,
+   176
+  ],
+  [
+   9,
+   177
+  ],
+  [
+   9,
+   179
+  ],
+  [
+   9,
+   180
+  ],
+  [
+   9,
+   182
+  ],
+  [
+   9,
+   183
+  ],
+  [
+   9,
+   184
+  ],
+  [
+   9,
+   194
+  ],
+  [
+   9,
+   206
+  ],
+  [
+   9,
+   249
+  ],
+  [
+   9,
+   257
+  ],
+  [
+   10,
+   172
+  ],
+  [
+   11,
+   215
+  ],
+  [
+   11,
+   221
+  ],
+  [
+   12,
+   114
+  ],
+  [
+   12,
+   190
+  ],
+  [
+   13,
+   39
+  ],
+  [
+   13,
+   203
+  ],
+  [
+   13,
+   204
+  ],
+  [
+   13,
+   222
+  ],
+  [
+   13,
+   223
+  ],
+  [
+   13,
+   224
+  ],
+  [
+   14,
+   42
+  ],
+  [
+   14,
+   105
+  ],
+  [
+   14,
+   123
+  ],
+  [
+   14,
+   137
+  ],
+  [
+   14,
+   160
+  ],
+  [
+   14,
+   168
+  ],
+  [
+   14,
+   173
+  ],
+  [
+   14,
+   176
+  ],
+  [
+   14,
+   177
+  ],
+  [
+   14,
+   179
+  ],
+  [
+   14,
+   180
+  ],
+  [
+   14,
+   182
+  ],
+  [
+   14,
+   183
+  ],
+  [
+   14,
+   184
+  ],
+  [
+   14,
+   194
+  ],
+  [
+   14,
+   206
+  ],
+  [
+   14,
+   249
+  ],
+  [
+   14,
+   257
+  ],
+  [
+   15,
+   42
+  ],
+  [
+   15,
+   105
+  ],
+  [
+   15,
+   123
+  ],
+  [
+   15,
+   137
+  ],
+  [
+   15,
+   160
+  ],
+  [
+   15,
+   168
+  ],
+  [
+   15,
+   173
+  ],
+  [
+   15,
+   177
+  ],
+  [
+   15,
+   178
+  ],
+  [
+   15,
+   179
+  ],
+  [
+   15,
+   180
+  ],
+  [
+   15,
+   182
+  ],
+  [
+   15,
+   183
+  ],
+  [
+   15,
+   184
+  ],
+  [
+   15,
+   194
+  ],
+  [
+   15,
+   206
+  ],
+  [
+   15,
+   249
+  ],
+  [
+   15,
+   257
+  ],
+  [
+   16,
+   29
+  ],
+  [
+   16,
+   145
+  ],
+  [
+   18,
+   25
+  ],
+  [
+   18,
+   190
+  ],
+  [
+   19,
+   199
+  ],
+  [
+   19,
+   203
+  ],
+  [
+   19,
+   204
+  ],
+  [
+   19,
+   222
+  ],
+  [
+   19,
+   223
+  ],
+  [
+   20,
+   29
+  ],
+  [
+   20,
+   44
+  ],
+  [
+   20,
+   49
+  ],
+  [
+   20,
+   56
+  ],
+  [
+   20,
+   57
+  ],
+  [
+   20,
+   58
+  ],
+  [
+   20,
+   88
+  ],
+  [
+   20,
+   95
+  ],
+  [
+   20,
+   144
+  ],
+  [
+   20,
+   145
+  ],
+  [
+   20,
+   147
+  ],
+  [
+   20,
+   202
+  ],
+  [
+   20,
+   219
+  ],
+  [
+   20,
+   255
+  ],
+  [
+   21,
+   30
+  ],
+  [
+   21,
+   31
+  ],
+  [
+   22,
+   34
+  ],
+  [
+   22,
+   44
+  ],
+  [
+   22,
+   49
+  ],
+  [
+   22,
+   56
+  ],
+  [
+   22,
+   57
+  ],
+  [
+   22,
+   58
+  ],
+  [
+   22,
+   88
+  ],
+  [
+   22,
+   91
+  ],
+  [
+   22,
+   95
+  ],
+  [
+   22,
+   144
+  ],
+  [
+   22,
+   145
+  ],
+  [
+   22,
+   147
+  ],
+  [
+   22,
+   202
+  ],
+  [
+   22,
+   255
+  ],
+  [
+   23,
+   41
+  ],
+  [
+   23,
+   207
+  ],
+  [
+   23,
+   234
+  ],
+  [
+   24,
+   36
+  ],
+  [
+   24,
+   52
+  ],
+  [
+   24,
+   54
+  ],
+  [
+   24,
+   75
+  ],
+  [
+   24,
+   78
+  ],
+  [
+   24,
+   80
+  ],
+  [
+   24,
+   81
+  ],
+  [
+   24,
+   89
+  ],
+  [
+   24,
+   92
+  ],
+  [
+   24,
+   98
+  ],
+  [
+   24,
+   99
+  ],
+  [
+   24,
+   100
+  ],
+  [
+   24,
+   102
+  ],
+  [
+   24,
+   116
+  ],
+  [
+   24,
+   118
+  ],
+  [
+   24,
+   119
+  ],
+  [
+   24,
+   134
+  ],
+  [
+   24,
+   142
+  ],
+  [
+   24,
+   201
+  ],
+  [
+   25,
+   214
+  ],
+  [
+   26,
+   171
+  ],
+  [
+   28,
+   38
+  ],
+  [
+   28,
+   109
+  ],
+  [
+   28,
+   110
+  ],
+  [
+   28,
+   138
+  ],
+  [
+   29,
+   49
+  ],
+  [
+   29,
+   145
+  ],
+  [
+   29,
+   214
+  ],
+  [
+   29,
+   219
+  ],
+  [
+   31,
+   126
+  ],
+  [
+   31,
+   127
+  ],
+  [
+   31,
+   129
+  ],
+  [
+   31,
+   146
+  ],
+  [
+   31,
+   220
+  ],
+  [
+   32,
+   108
+  ],
+  [
+   32,
+   111
+  ],
+  [
+   33,
+   109
+  ],
+  [
+   33,
+   110
+  ],
+  [
+   33,
+   138
+  ],
+  [
+   33,
+   250
+  ],
+  [
+   33,
+   258
+  ],
+  [
+   34,
+   44
+  ],
+  [
+   34,
+   56
+  ],
+  [
+   34,
+   57
+  ],
+  [
+   34,
+   85
+  ],
+  [
+   34,
+   88
+  ],
+  [
+   34,
+   91
+  ],
+  [
+   34,
+   95
+  ],
+  [
+   35,
+   108
+  ],
+  [
+   35,
+   111
+  ],
+  [
+   36,
+   52
+  ],
+  [
+   36,
+   54
+  ],
+  [
+   36,
+   75
+  ],
+  [
+   36,
+   78
+  ],
+  [
+   36,
+   80
+  ],
+  [
+   36,
+   81
+  ],
+  [
+   36,
+   89
+  ],
+  [
+   36,
+   92
+  ],
+  [
+   36,
+   98
+  ],
+  [
+   36,
+   99
+  ],
+  [
+   36,
+   100
+  ],
+  [
+   36,
+   102
+  ],
+  [
+   36,
+   118
+  ],
+  [
+   36,
+   119
+  ],
+  [
+   36,
+   134
+  ],
+  [
+   36,
+   201
+  ],
+  [
+   38,
+   109
+  ],
+  [
+   38,
+   110
+  ],
+  [
+   38,
+   138
+  ],
+  [
+   38,
+   250
+  ],
+  [
+   38,
+   258
+  ],
+  [
+   39,
+   223
+  ],
+  [
+   41,
+   207
+  ],
+  [
+   42,
+   123
+  ],
+  [
+   42,
+   160
+  ],
+  [
+   42,
+   173
+  ],
+  [
+   42,
+   176
+  ],
+  [
+   42,
+   177
+  ],
+  [
+   42,
+   179
+  ],
+  [
+   42,
+   180
+  ],
+  [
+   42,
+   182
+  ],
+  [
+   42,
+   183
+  ],
+  [
+   42,
+   194
+  ],
+  [
+   43,
+   54
+  ],
+  [
+   43,
+   98
+  ],
+  [
+   43,
+   99
+  ],
+  [
+   43,
+   100
+  ],
+  [
+   44,
+   53
+  ],
+  [
+   44,
+   56
+  ],
+  [
+   44,
+   57
+  ],
+  [
+   44,
+   58
+  ],
+  [
+   44,
+   60
+  ],
+  [
+   44,
+   62
+  ],
+  [
+   44,
+   85
+  ],
+  [
+   44,
+   88
+  ],
+  [
+   44,
+   91
+  ],
+  [
+   44,
+   95
+  ],
+  [
+   44,
+   101
+  ],
+  [
+   44,
+   117
+  ],
+  [
+   44,
+   144
+  ],
+  [
+   44,
+   147
+  ],
+  [
+   44,
+   152
+  ],
+  [
+   44,
+   154
+  ],
+  [
+   44,
+   202
+  ],
+  [
+   44,
+   242
+  ],
+  [
+   44,
+   255
+  ],
+  [
+   49,
+   145
+  ],
+  [
+   49,
+   219
+  ],
+  [
+   50,
+   92
+  ],
+  [
+   51,
+   58
+  ],
+  [
+   51,
+   90
+  ],
+  [
+   51,
+   91
+  ],
+  [
+   51,
+   117
+  ],
+  [
+   51,
+   226
+  ],
+  [
+   51,
+   253
+  ],
+  [
+   52,
+   75
+  ],
+  [
+   52,
+   78
+  ],
+  [
+   52,
+   80
+  ],
+  [
+   52,
+   81
+  ],
+  [
+   52,
+   92
+  ],
+  [
+   52,
+   98
+  ],
+  [
+   52,
+   99
+  ],
+  [
+   52,
+   100
+  ],
+  [
+   52,
+   102
+  ],
+  [
+   52,
+   118
+  ],
+  [
+   52,
+   119
+  ],
+  [
+   52,
+   134
+  ],
+  [
+   53,
+   85
+  ],
+  [
+   53,
+   88
+  ],
+  [
+   53,
+   91
+  ],
+  [
+   53,
+   95
+  ],
+  [
+   53,
+   101
+  ],
+  [
+   53,
+   144
+  ],
+  [
+   53,
+   147
+  ],
+  [
+   53,
+   202
+  ],
+  [
+   53,
+   255
+  ],
+  [
+   54,
+   75
+  ],
+  [
+   54,
+   78
+  ],
+  [
+   54,
+   80
+  ],
+  [
+   54,
+   81
+  ],
+  [
+   54,
+   92
+  ],
+  [
+   54,
+   98
+  ],
+  [
+   54,
+   99
+  ],
+  [
+   54,
+   100
+  ],
+  [
+   54,
+   102
+  ],
+  [
+   54,
+   116
+  ],
+  [
+   54,
+   118
+  ],
+  [
+   54,
+   119
+  ],
+  [
+   54,
+   134
+  ],
+  [
+   56,
+   85
+  ],
+  [
+   56,
+   88
+  ],
+  [
+   56,
+   90
+  ],
+  [
+   56,
+   91
+  ],
+  [
+   56,
+   95
+  ],
+  [
+   56,
+   101
+  ],
+  [
+   56,
+   117
+  ],
+  [
+   56,
+   144
+  ],
+  [
+   56,
+   147
+  ],
+  [
+   56,
+   152
+  ],
+  [
+   56,
+   154
+  ],
+  [
+   56,
+   202
+  ],
+  [
+   56,
+   255
+  ],
+  [
+   57,
+   85
+  ],
+  [
+   57,
+   88
+  ],
+  [
+   57,
+   91
+  ],
+  [
+   57,
+   95
+  ],
+  [
+   57,
+   101
+  ],
+  [
+   57,
+   117
+  ],
+  [
+   57,
+   144
+  ],
+  [
+   57,
+   147
+  ],
+  [
+   57,
+   152
+  ],
+  [
+   57,
+   202
+  ],
+  [
+   57,
+   242
+  ],
+  [
+   57,
+   255
+  ],
+  [
+   58,
+   85
+  ],
+  [
+   58,
+   88
+  ],
+  [
+   58,
+   91
+  ],
+  [
+   58,
+   95
+  ],
+  [
+   58,
+   101
+  ],
+  [
+   58,
+   144
+  ],
+  [
+   58,
+   147
+  ],
+  [
+   58,
+   152
+  ],
+  [
+   58,
+   154
+  ],
+  [
+   58,
+   202
+  ],
+  [
+   58,
+   253
+  ],
+  [
+   58,
+   255
+  ],
+  [
+   60,
+   85
+  ],
+  [
+   60,
+   88
+  ],
+  [
+   60,
+   91
+  ],
+  [
+   60,
+   95
+  ],
+  [
+   60,
+   101
+  ],
+  [
+   60,
+   144
+  ],
+  [
+   60,
+   147
+  ],
+  [
+   60,
+   152
+  ],
+  [
+   60,
+   154
+  ],
+  [
+   60,
+   202
+  ],
+  [
+   60,
+   255
+  ],
+  [
+   62,
+   88
+  ],
+  [
+   62,
+   95
+  ],
+  [
+   62,
+   144
+  ],
+  [
+   62,
+   202
+  ],
+  [
+   63,
+   156
+  ],
+  [
+   70,
+   77
+  ],
+  [
+   70,
+   217
+  ],
+  [
+   70,
+   237
+  ],
+  [
+   71,
+   142
+  ],
+  [
+   75,
+   84
+  ],
+  [
+   75,
+   89
+  ],
+  [
+   75,
+   92
+  ],
+  [
+   75,
+   98
+  ],
+  [
+   75,
+   99
+  ],
+  [
+   75,
+   100
+  ],
+  [
+   75,
+   102
+  ],
+  [
+   75,
+   116
+  ],
+  [
+   75,
+   118
+  ],
+  [
+   75,
+   119
+  ],
+  [
+   75,
+   134
+  ],
+  [
+   75,
+   142
+  ],
+  [
+   77,
+   217
+  ],
+  [
+   77,
+   237
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   78,
+   92
+  ],
+  [
+   78,
+   98
+  ],
+  [
+   78,
+   99
+  ],
+  [
+   78,
+   100
+  ],
+  [
+   78,
+   102
+  ],
+  [
+   78,
+   116
+  ],
+  [
+   78,
+   118
+  ],
+  [
+   78,
+   119
+  ],
+  [
+   78,
+   134
+  ],
+  [
+   78,
+   142
+  ],
+  [
+   80,
+   89
+  ],
+  [
+   80,
+   92
+  ],
+  [
+   80,
+   98
+  ],
+  [
+   80,
+   99
+  ],
+  [
+   80,
+   100
+  ],
+  [
+   80,
+   102
+  ],
+  [
+   80,
+   116
+  ],
+  [
+   80,
+   118
+  ],
+  [
+   80,
+   119
+  ],
+  [
+   80,
+   134
+  ],
+  [
+   80,
+   142
+  ],
+  [
+   80,
+   201
+  ],
+  [
+   81,
+   89
+  ],
+  [
+   81,
+   92
+  ],
+  [
+   81,
+   98
+  ],
+  [
+   81,
+   99
+  ],
+  [
+   81,
+   100
+  ],
+  [
+   81,
+   102
+  ],
+  [
+   81,
+   118
+  ],
+  [
+   81,
+   119
+  ],
+  [
+   81,
+   121
+  ],
+  [
+   81,
+   134
+  ],
+  [
+   81,
+   142
+  ],
+  [
+   81,
+   201
+  ],
+  [
+   84,
+   98
+  ],
+  [
+   84,
+   99
+  ],
+  [
+   84,
+   100
+  ],
+  [
+   84,
+   103
+  ],
+  [
+   84,
+   116
+  ],
+  [
+   84,
+   118
+  ],
+  [
+   84,
+   120
+  ],
+  [
+   84,
+   134
+  ],
+  [
+   84,
+   229
+  ],
+  [
+   85,
+   91
+  ],
+  [
+   85,
+   95
+  ],
+  [
+   85,
+   101
+  ],
+  [
+   85,
+   144
+  ],
+  [
+   85,
+   147
+  ],
+  [
+   85,
+   195
+  ],
+  [
+   85,
+   202
+  ],
+  [
+   85,
+   255
+  ],
+  [
+   86,
+   135
+  ],
+  [
+   88,
+   95
+  ],
+  [
+   88,
+   101
+  ],
+  [
+   88,
+   144
+  ],
+  [
+   88,
+   147
+  ],
+  [
+   88,
+   152
+  ],
+  [
+   88,
+   154
+  ],
+  [
+   88,
+   202
+  ],
+  [
+   88,
+   242
+  ],
+  [
+   88,
+   255
+  ],
+  [
+   89,
+   98
+  ],
+  [
+   89,
+   99
+  ],
+  [
+   89,
+   100
+  ],
+  [
+   89,
+   118
+  ],
+  [
+   89,
+   119
+  ],
+  [
+   89,
+   121
+  ],
+  [
+   89,
+   134
+  ],
+  [
+   89,
+   142
+  ],
+  [
+   89,
+   201
+  ],
+  [
+   89,
+   235
+  ],
+  [
+   90,
+   117
+  ],
+  [
+   90,
+   226
+  ],
+  [
+   90,
+   253
+  ],
+  [
+   91,
+   101
+  ],
+  [
+   91,
+   117
+  ],
+  [
+   91,
+   144
+  ],
+  [
+   91,
+   147
+  ],
+  [
+   91,
+   202
+  ],
+  [
+   91,
+   226
+  ],
+  [
+   91,
+   253
+  ],
+  [
+   91,
+   255
+  ],
+  [
+   92,
+   98
+  ],
+  [
+   92,
+   99
+  ],
+  [
+   92,
+   100
+  ],
+  [
+   92,
+   102
+  ],
+  [
+   92,
+   118
+  ],
+  [
+   92,
+   119
+  ],
+  [
+   92,
+   134
+  ],
+  [
+   92,
+   201
+  ],
+  [
+   95,
+   101
+  ],
+  [
+   95,
+   144
+  ],
+  [
+   95,
+   145
+  ],
+  [
+   95,
+   147
+  ],
+  [
+   95,
+   152
+  ],
+  [
+   95,
+   202
+  ],
+  [
+   95,
+   242
+  ],
+  [
+   95,
+   255
+  ],
+  [
+   98,
+   116
+  ],
+  [
+   98,
+   118
+  ],
+  [
+   98,
+   119
+  ],
+  [
+   98,
+   121
+  ],
+  [
+   98,
+   134
+  ],
+  [
+   98,
+   142
+  ],
+  [
+   98,
+   185
+  ],
+  [
+   98,
+   201
+  ],
+  [
+   99,
+   116
+  ],
+  [
+   99,
+   118
+  ],
+  [
+   99,
+   119
+  ],
+  [
+   99,
+   121
+  ],
+  [
+   99,
+   134
+  ],
+  [
+   99,
+   142
+  ],
+  [
+   99,
+   185
+  ],
+  [
+   99,
+   201
+  ],
+  [
+   100,
+   116
+  ],
+  [
+   100,
+   118
+  ],
+  [
+   100,
+   119
+  ],
+  [
+   100,
+   121
+  ],
+  [
+   100,
+   134
+  ],
+  [
+   100,
+   142
+  ],
+  [
+   100,
+   185
+  ],
+  [
+   100,
+   201
+  ],
+  [
+   101,
+   144
+  ],
+  [
+   101,
+   147
+  ],
+  [
+   101,
+   152
+  ],
+  [
+   101,
+   202
+  ],
+  [
+   101,
+   242
+  ],
+  [
+   101,
+   255
+  ],
+  [
+   102,
+   118
+  ],
+  [
+   102,
+   119
+  ],
+  [
+   102,
+   134
+  ],
+  [
+   102,
+   142
+  ],
+  [
+   103,
+   116
+  ],
+  [
+   105,
+   123
+  ],
+  [
+   105,
+   137
+  ],
+  [
+   105,
+   160
+  ],
+  [
+   105,
+   168
+  ],
+  [
+   105,
+   173
+  ],
+  [
+   105,
+   176
+  ],
+  [
+   105,
+   177
+  ],
+  [
+   105,
+   179
+  ],
+  [
+   105,
+   180
+  ],
+  [
+   105,
+   182
+  ],
+  [
+   105,
+   183
+  ],
+  [
+   105,
+   184
+  ],
+  [
+   105,
+   194
+  ],
+  [
+   105,
+   206
+  ],
+  [
+   105,
+   249
+  ],
+  [
+   105,
+   257
+  ],
+  [
+   106,
+   114
+  ],
+  [
+   109,
+   138
+  ],
+  [
+   109,
+   250
+  ],
+  [
+   109,
+   258
+  ],
+  [
+   110,
+   138
+  ],
+  [
+   114,
+   190
+  ],
+  [
+   116,
+   134
+  ],
+  [
+   116,
+   229
+  ],
+  [
+   117,
+   226
+  ],
+  [
+   117,
+   253
+  ],
+  [
+   118,
+   134
+  ],
+  [
+   118,
+   142
+  ],
+  [
+   118,
+   201
+  ],
+  [
+   119,
+   134
+  ],
+  [
+   119,
+   142
+  ],
+  [
+   119,
+   201
+  ],
+  [
+   121,
+   142
+  ],
+  [
+   121,
+   157
+  ],
+  [
+   121,
+   201
+  ],
+  [
+   122,
+   236
+  ],
+  [
+   123,
+   137
+  ],
+  [
+   123,
+   160
+  ],
+  [
+   123,
+   168
+  ],
+  [
+   123,
+   173
+  ],
+  [
+   123,
+   177
+  ],
+  [
+   123,
+   179
+  ],
+  [
+   123,
+   180
+  ],
+  [
+   123,
+   182
+  ],
+  [
+   123,
+   183
+  ],
+  [
+   123,
+   184
+  ],
+  [
+   123,
+   194
+  ],
+  [
+   123,
+   206
+  ],
+  [
+   123,
+   249
+  ],
+  [
+   123,
+   257
+  ],
+  [
+   126,
+   146
+  ],
+  [
+   126,
+   220
+  ],
+  [
+   126,
+   237
+  ],
+  [
+   127,
+   146
+  ],
+  [
+   127,
+   220
+  ],
+  [
+   127,
+   237
+  ],
+  [
+   129,
+   146
+  ],
+  [
+   129,
+   220
+  ],
+  [
+   129,
+   237
+  ],
+  [
+   130,
+   254
+  ],
+  [
+   134,
+   142
+  ],
+  [
+   134,
+   201
+  ],
+  [
+   135,
+   185
+  ],
+  [
+   137,
+   160
+  ],
+  [
+   137,
+   168
+  ],
+  [
+   137,
+   173
+  ],
+  [
+   137,
+   177
+  ],
+  [
+   137,
+   178
+  ],
+  [
+   137,
+   179
+  ],
+  [
+   137,
+   181
+  ],
+  [
+   137,
+   182
+  ],
+  [
+   137,
+   183
+  ],
+  [
+   137,
+   184
+  ],
+  [
+   137,
+   194
+  ],
+  [
+   137,
+   206
+  ],
+  [
+   137,
+   249
+  ],
+  [
+   137,
+   257
+  ],
+  [
+   138,
+   186
+  ],
+  [
+   138,
+   248
+  ],
+  [
+   140,
+   205
+  ],
+  [
+   142,
+   235
+  ],
+  [
+   144,
+   152
+  ],
+  [
+   144,
+   154
+  ],
+  [
+   144,
+   202
+  ],
+  [
+   144,
+   255
+  ],
+  [
+   145,
+   219
+  ],
+  [
+   146,
+   220
+  ],
+  [
+   146,
+   237
+  ],
+  [
+   147,
+   202
+  ],
+  [
+   147,
+   255
+  ],
+  [
+   148,
+   169
+  ],
+  [
+   149,
+   169
+  ],
+  [
+   152,
+   202
+  ],
+  [
+   152,
+   255
+  ],
+  [
+   154,
+   255
+  ],
+  [
+   160,
+   168
+  ],
+  [
+   160,
+   173
+  ],
+  [
+   160,
+   177
+  ],
+  [
+   160,
+   178
+  ],
+  [
+   160,
+   179
+  ],
+  [
+   160,
+   180
+  ],
+  [
+   160,
+   182
+  ],
+  [
+   160,
+   183
+  ],
+  [
+   160,
+   184
+  ],
+  [
+   160,
+   194
+  ],
+  [
+   160,
+   206
+  ],
+  [
+   160,
+   249
+  ],
+  [
+   160,
+   257
+  ],
+  [
+   168,
+   177
+  ],
+  [
+   168,
+   178
+  ],
+  [
+   168,
+   179
+  ],
+  [
+   168,
+   180
+  ],
+  [
+   168,
+   182
+  ],
+  [
+   168,
+   183
+  ],
+  [
+   168,
+   184
+  ],
+  [
+   168,
+   194
+  ],
+  [
+   168,
+   206
+  ],
+  [
+   168,
+   249
+  ],
+  [
+   168,
+   257
+  ],
+  [
+   173,
+   179
+  ],
+  [
+   173,
+   180
+  ],
+  [
+   173,
+   181
+  ],
+  [
+   173,
+   182
+  ],
+  [
+   173,
+   183
+  ],
+  [
+   173,
+   184
+  ],
+  [
+   173,
+   194
+  ],
+  [
+   173,
+   206
+  ],
+  [
+   173,
+   249
+  ],
+  [
+   173,
+   257
+  ],
+  [
+   176,
+   182
+  ],
+  [
+   176,
+   184
+  ],
+  [
+   176,
+   194
+  ],
+  [
+   176,
+   206
+  ],
+  [
+   176,
+   249
+  ],
+  [
+   176,
+   257
+  ],
+  [
+   177,
+   184
+  ],
+  [
+   177,
+   194
+  ],
+  [
+   177,
+   206
+  ],
+  [
+   177,
+   249
+  ],
+  [
+   177,
+   257
+  ],
+  [
+   178,
+   206
+  ],
+  [
+   178,
+   249
+  ],
+  [
+   178,
+   257
+  ],
+  [
+   179,
+   194
+  ],
+  [
+   179,
+   206
+  ],
+  [
+   180,
+   194
+  ],
+  [
+   180,
+   206
+  ],
+  [
+   180,
+   249
+  ],
+  [
+   180,
+   257
+  ],
+  [
+   181,
+   249
+  ],
+  [
+   181,
+   257
+  ],
+  [
+   182,
+   194
+  ],
+  [
+   182,
+   206
+  ],
+  [
+   182,
+   249
+  ],
+  [
+   182,
+   257
+  ],
+  [
+   183,
+   194
+  ],
+  [
+   183,
+   206
+  ],
+  [
+   183,
+   249
+  ],
+  [
+   183,
+   257
+  ],
+  [
+   184,
+   194
+  ],
+  [
+   184,
+   206
+  ],
+  [
+   184,
+   232
+  ],
+  [
+   184,
+   249
+  ],
+  [
+   184,
+   257
+  ],
+  [
+   186,
+   248
+  ],
+  [
+   186,
+   251
+  ],
+  [
+   194,
+   206
+  ],
+  [
+   194,
+   249
+  ],
+  [
+   194,
+   257
+  ],
+  [
+   197,
+   209
+  ],
+  [
+   197,
+   211
+  ],
+  [
+   202,
+   255
+  ],
+  [
+   203,
+   222
+  ],
+  [
+   203,
+   223
+  ],
+  [
+   204,
+   222
+  ],
+  [
+   204,
+   223
+  ],
+  [
+   204,
+   224
+  ],
+  [
+   206,
+   249
+  ],
+  [
+   206,
+   257
+  ],
+  [
+   213,
+   225
+  ],
+  [
+   215,
+   221
+  ],
+  [
+   216,
+   226
+  ],
+  [
+   216,
+   237
+  ],
+  [
+   220,
+   237
+  ],
+  [
+   226,
+   237
+  ],
+  [
+   226,
+   253
+  ],
+  [
+   232,
+   249
+  ],
+  [
+   232,
+   257
+  ],
+  [
+   238,
+   244
+  ],
+  [
+   249,
+   257
+  ],
+  [
+   250,
+   258
+  ],
+  [
+   251,
+   258
+  ]
+ ]
+}

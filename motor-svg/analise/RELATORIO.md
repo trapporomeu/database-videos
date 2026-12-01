@@ -48,3 +48,24 @@ cores (nº de cores relevantes), Ltopo/Lbase (luz do terço de cima/baixo), fra�
   O motor ainda não tem **mapas** nem **infográficos** (bonecos-ícone em grade) — são o maior item que falta.
 - Detalhe (bordas) ainda 7 % abaixo: a referência tem mais objetos pequenos por cena.
 - Personagens: poses de biblioteca, sem atuação; personagens históricos genéricos.
+
+## v9 — vida e variedade (por que a referência é mais gostosa de assistir)
+Medido nos MP4 (`/mov2`: `movimento.py` em 24 janelas de 4 s por vídeo, câmera compensada por ORB; `repet.py` com um quadro a cada 2 s):
+
+| | Serra Pelada | Fordlândia | Césio-137 | Guerra do Paraguai | **nosso v2** |
+|---|---|---|---|---|---|
+| área que se mexe em 4 s (mediana) | 12,8 % | 11,6 % | 8,3 % | 7,1 % | **2,2 %** |
+| janelas paradas (< 1 %) | 4 % | 8 % | 8 % | 21 % | **38 %** |
+| câmera (px/s, mediana) | 13 | 31 | 19 | 13 | **4** |
+| quadros com quase-gêmeo a ≥ 1 min | 14 % | 5 % | 9 % | — | **27 %** |
+| cenas visualmente distintas por minuto | 17,6 | 22,1 | 20,6 | — | **9,6** |
+
+O que se vê nos quadros: a referência enche a cena de gente fazendo coisas (fila andando, refeitório, garimpeiros subindo
+escadas, ciclista passando), cobre a mesma situação em vários planos (geral → médio → close) e explica números com objetos que
+se transformam (pilha de dinheiro × ouro, pirâmide de barris). O v2 tinha 1–5 pessoas paradas em cenários grandes e vazios,
+o cenário `cidade` em 31 % dos planos e 69 % dos planos sem ninguém andando, falando ou trabalhando.
+
+Mudanças: vida automática na multidão e na pessoa parada (biblioteca.js), deriva automática de câmera (motor.js), peças de ação
+(`extensoes6.js`), medidor `analise/vida.py` e a seção 0 do `PROMPT-ROTEIRO.md`. Resultado no capítulo "O mata-mosquitos"
+(medido com `vida.py`, câmera congelada): motor antigo — mediana 0,0 %, 66 % do tempo parado; só o motor novo — 0,8 %, 37 %;
+capítulo reescrito com as regras (`gerar_demo_mosquitos.py`) — 2,3 %, 14 %.
