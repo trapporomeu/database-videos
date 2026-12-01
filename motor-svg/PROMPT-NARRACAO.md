@@ -23,7 +23,7 @@ Escreva a narração de um documentário ilustrado sobre **<TEMA>**, em portugu�
   nivelador dinâmico, compressor ou portão de ruído: a 1ª versão usava isso e a voz ficou "estranha, não limpa".
   O `montar.py` lista os blocos que precisariam de mais que ±12 %: **gere esses de novo no Voicebox**. Para gerar mais
   uniforme: mesma amostra de voz e mesma semente (seed) em todos os blocos, blocos de 1–3 frases, sem bloco de uma
-  palavra só. Esticar com `"esticar": "rubberband"` (padrão) ou `"atempo"`. Desligar: `"nivelar": false`.
+  palavra só. Esticar com `"esticar": "atempo"` (padrão: soou mais limpo na comparação de 01/12/2026) ou `"rubberband"`. Desligar: `"nivelar": false`.
   Conte **~133 palavras por minuto de vídeo** (como a referência): 10 min ≈ 1.330 · 25 min ≈ 3.300 · 30 min ≈ 4.000.
   Gere o capítulo I com a voz, meça a duração e ajuste o resto.
 - **Estrutura** (molde medido nos 4 vídeos de referência — detalhes e números em `estrutura-narrativa-medida.json`):

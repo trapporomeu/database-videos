@@ -20,10 +20,10 @@ def _tem_rubberband():
 # mediana do vídeo, no máximo ±12 % (ignora diferença < 4 %), numa passada só junto com o RITMO; (2) loudnorm -18 LUFS por
 # bloco. A 1ª versão usava dynaudnorm + compressor + gate e limite de ±25 %: a voz ficou "estranha, não limpa" (portão
 # cortando o fim das palavras, nivelador bombeando, esticada demais) — NÃO voltar a usar. Bloco que precisa de mais que
-# ±12 %: gerar de novo no Voicebox. ESTICAR: "rubberband" (padrão) ou "atempo" ("esticar" no blocos-<tema>.json).
+# ±12 %: gerar de novo no Voicebox. ESTICAR: "atempo" (padrão, escolhido por ouvido em 01/12/2026) ou "rubberband" ("esticar" no blocos-<tema>.json).
 # Desligar a correção: "nivelar": false ou --sem-nivelar.
 NIVELAR=True
-ESTICAR='rubberband'
+ESTICAR='atempo'
 LIMITE_VEL=0.12
 FILTRO_NIVEL='loudnorm=I=-18:TP=-2:LRA=7'
 def silabas(t):return max(1,len(re.findall(r"[aeiouáéíóúâêôãõàü]+",t.lower())))
@@ -104,7 +104,7 @@ def main(arq,ritmo=None,nivelar=None):
         pronto=[os.path.join('narracao',nome+x) for x in ('.mp3','.wav','.m4a') if os.path.exists(os.path.join('narracao',nome+x))]
         import hashlib;h=hashlib.md5(b['texto'].encode()).hexdigest()[:12]
         tempo=RITMO*FAT.get(nome,1.0)
-        wav=os.path.join('_tts',(nome+(f'_t{tempo:.3f}' if tempo!=1.0 else '')+('_n2' if NIVELAR else '')+('_at' if ESTICAR=='atempo' else '') if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
+        wav=os.path.join('_tts',(nome+(f'_t{tempo:.3f}' if tempo!=1.0 else '')+('_n2' if NIVELAR else '')+('_rb' if ESTICAR=='rubberband' else '_at') if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
         if pronto and (not os.path.exists(wav) or os.path.getmtime(wav)<os.path.getmtime(pronto[0])): to_wav(pronto[0],wav,grave=False,tempo=tempo)
         elif not os.path.exists(wav):
             raw=os.path.join('_tts','t'+h+'_raw.wav');piper(b['texto'],raw);to_wav(raw,wav)
