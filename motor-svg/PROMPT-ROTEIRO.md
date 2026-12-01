@@ -57,6 +57,13 @@ O que a referência faz e nós não fazíamos — **regras**:
    - Sem rotação, sem tremor (use `tremor` só em explosão, raro).
    - **Deriva automática (v9)**: plano sem pan ganha sozinho ~16 px/s de deriva lateral (sentido alterna), com zoom mínimo 1,07.
      Para travar a câmera (texto, documento, infográfico centralizado) use `"cam":{…,"fixa":true}`.
+   - **Movimento que o olho percebe (v9.1)** — a mediana (zoom ~1 %/s, deriva ~13 px/s) sozinha parece câmera parada; o que se
+     nota na referência são os movimentos GRANDES, distribuídos assim (mais ou menos 1 a cada 7 planos de cada tipo):
+     ~14 % **mergulhos** (zoom > 30 %: mapa → cidade, cena → rosto, inseto, bueiro), ~11 % **travellings longos** (> 500 px na tela,
+     zoom ~1,3 e o centro andando 400–500 px: rua, fila, camas, quintal), ~20 % **afastamentos** que revelam o lugar (z 1,3 → 1,05),
+     closes com aproximação de 13–16 % no rosto (`alvo`), e o resto com pan/zoom de 25–60 px/s. Alterne: nunca 3 planos
+     seguidos com o mesmo tipo de movimento. Pan pedido que não cabe no zoom agora faz o zoom subir o mínimo para caber
+     (antes era cortado e a câmera parecia parada). Conferir: o capítulo-exemplo `gerar_demo_mosquitos.py` (lista `CAMS`).
 3. **Ângulos** (estimado em 520 quadros):
    - **~75–80 % frontal, na altura dos olhos** (vista de lado, horizonte 40–55 %): é o padrão.
    - **~10–15 % de cima para baixo**: documento sobre a mesa, mãos escrevendo/assinando, mapa aberto, objetos, navios vistos de

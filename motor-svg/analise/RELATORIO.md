@@ -69,3 +69,9 @@ Mudanças: vida automática na multidão e na pessoa parada (biblioteca.js), der
 (`extensoes6.js`), medidor `analise/vida.py` e a seção 0 do `PROMPT-ROTEIRO.md`. Resultado no capítulo "O mata-mosquitos"
 (medido com `vida.py`, câmera congelada): motor antigo — mediana 0,0 %, 66 % do tempo parado; só o motor novo — 0,8 %, 37 %;
 capítulo reescrito com as regras (`gerar_demo_mosquitos.py`) — 2,3 %, 14 %.
+
+### v9.1 — câmera perceptível
+No capítulo-exemplo a câmera estava na mediana da referência (zoom 1,4 %/s, pan 15 px/s), mas sem nenhum movimento grande, e o
+Romeu viu "sem movimentação". Além disso o motor cortava em silêncio pans que não cabiam no zoom (pedido 30 px/s → 13 px/s).
+Correção: o zoom sobe o mínimo para o pan caber (por ponta do movimento, teto 1,6×) e o capítulo ganhou a distribuição da
+referência: 4/28 mergulhos (> 30 %), 3 travellings longos (> 500 px), 6 afastamentos, closes com aproximação no rosto.

@@ -168,6 +168,44 @@ bloco(50, [
       *RT, T('enxame', x=1500, y=500, n=5, raio=140, esc=.25), NOITE],
      cam=push(1.3, 1.42, (860, 860)))])
 
+# ------------------------------------------------------------------ câmera (v9.1)
+# A referência não tem só a deriva lenta da mediana: 58 % dos planos aproximam, 20 % afastam, 14 % têm MERGULHO (zoom > 30 %)
+# e 11 % têm TRAVELLING longo (> 500 px). É isso que o olho percebe. Cada plano abaixo tem um movimento claro e eles se alternam.
+def mergulho(z0, z1, alvo, c=(960, 540), centralizar=False): return dict(z=[z0, z1], c=[list(c), list(c)], alvo=list(alvo), centralizar=centralizar)
+def trav(z, x0, x1, y0=540, y1=None, z1=None): return dict(z=[z, z1 or z * 1.02], c=[[x0, y0], [x1, y1 if y1 is not None else y0]])
+CAMS = [
+  trav(1.08, 900, 1000, 560, z1=1.14),             # Catete: aproxima andando
+  dict(z=[1.3, 1.06], c=[[780, 620], [960, 560]]),  # Pasteur: afasta e revela o laboratório
+  mergulho(1.0, 1.14, (980, 380)),                 # close de Oswaldo: aproxima no rosto
+  mergulho(1.0, 2.4, (755, 985), (960, 540), True),  # MERGULHO: mapa até o Rio
+  trav(1.3, 760, 1160, 560),                      # TRAVELLING longo: Manguinhos
+  mergulho(1.0, 1.14, (820, 700)),                 # laboratório: aproxima nas mãos
+  trav(1.12, 880, 1040, 560),                     # brigada na rua
+  mergulho(1.0, 1.13, (960, 380)),                # mapa da cidade na parede
+  dict(z=[1.25, 1.04], c=[[760, 640], [960, 560]]),  # quarto do doente: afasta
+  trav(1.15, 850, 1050, 580),                     # miasma
+  mergulho(1.0, 1.45, (960, 560)),                # MERGULHO: mosquito
+  mergulho(1.02, 1.15, (1150, 700)),              # Finlay: aproxima no frasco
+  mergulho(1.0, 2.2, (613, 420), (960, 540), True),  # MERGULHO: mapa até Havana
+  trav(1.12, 900, 1020, 600),                     # quintal em Havana
+  dict(z=[1.12, 1.14], seguir=60, c=[[700, 560], [700, 560]]),  # brigada: câmera acompanha
+  mergulho(1.0, 1.13, (1160, 760)),                # porta: aproxima
+  dict(z=[1.3, 1.06], c=[[1080, 600], [960, 560]]),  # escada/caixa d'água: afasta
+  trav(1.12, 1020, 900, 560),                     # interditado: para a esquerda
+  trav(1.35, 700, 1180, 640),                     # TRAVELLING longo: tonéis e garrafas, rente ao chão
+  mergulho(1.0, 1.15, (820, 620)),                # petróleo: aproxima
+  dict(z=[1.25, 1.03], c=[[1100, 600], [960, 560]]),  # fumigação: afasta
+  trav(1.35, 720, 1200, 600),                     # TRAVELLING longo: camas do hospital
+  dict(z=[1.3, 1.18], c=[[760, 620], [1100, 540]]),  # charge: acompanha as vassouras até o general
+  mergulho(1.0, 1.13, (980, 700)),                # porta com moradores: aproxima
+  mergulho(1.0, 1.16, (900, 420)),                # homem irritado: aproxima no rosto
+  dict(z=[1.0, 1.06], c=[[960, 560], [960, 560]], fixa=True),  # pictograma: a ação é o número
+  mergulho(1.1, 1.55, (820, 1010)),               # MERGULHO: ratos no bueiro
+]
+_todos = [q for b in B for q in b['planos']]
+assert len(_todos) == len(CAMS), (len(_todos), len(CAMS))
+for q, c in zip(_todos, CAMS): q['cam'] = c
+
 # ------------------------------------------------------------------ montagem (mesma conta de durações do montar.py)
 SR = 48000; CARD = 4.6; GAP = .5
 def ler(fn):

@@ -127,8 +127,14 @@ M.renderAt=function(t){
   if(parado&&!c.fixa&&!c.seguir&&!c.alvo&&!c.tremor&&p.deriva!==0){const z0=(c.z||[1,1.04])[0],z1=(c.z||[1,1.04])[1],k=Math.max(1,1.07/Math.min(z0,z1)),
     d=Math.min(16*p.dur,150)*(p.i%2?1:-1)/2,c0=(c.c||[[960,540]])[0];
     c=Object.assign({},c,{z:[z0*k,z1*k],c:[[c0[0]-d,c0[1]],[c0[0]+d,c0[1]]]})}
-  const e=c.ease==='suave'?U.ease(pr):pr,zz=c.z||[1,1.04],z=zz[0]*Math.pow(zz[1]/zz[0],e),cc=c.c||[[960,540],[960,540]];
   const LW=p.largura||1920,LH=p.altura||1080;
+  /* v9: o pan pedido não é mais cortado em silêncio. Se o centro pedido sai do que cabe no zoom, o zoom sobe o mínimo para caber
+     (até 1,6×). Antes, um pan de 120 px com zoom 1,04 virava ~40 px e a câmera parecia parada. */
+  if(c.c&&!c.alvo&&!c.seguir){const zz0=c.z||[1,1.04];let k=1;
+    for(let j=0;j<2;j++){const q=c.c[j],dx=Math.abs(q[0]-LW/2)-(LW/2-960),dy=Math.abs(q[1]-LH/2)-(LH/2-540),
+      zmin=Math.max(dx>0?960/(960-Math.min(dx,600)):1,dy>0?540/(540-Math.min(dy,340)):1);k=Math.max(k,zmin/zz0[j])}
+    k=Math.min(k,1.6/Math.max(zz0[0],zz0[1]),1.6);if(k>1)c=Object.assign({},c,{z:[zz0[0]*k,zz0[1]*k]})}
+  const e=c.ease==='suave'?U.ease(pr):pr,zz=c.z||[1,1.04],z=zz[0]*Math.pow(zz[1]/zz[0],e),cc=c.c||[[960,540],[960,540]];
   let cx0=c.seguir?cc[0][0]+c.seguir*lt:U.lerp(cc[0][0],cc[1][0],e),cy0=U.lerp(cc[0][1],cc[1][1],e);
   if(c.alvo){const [ax,ay]=c.alvo,sx=960+zz[0]*(ax-cc[0][0]),sy=540+zz[0]*(ay-cc[0][1]),k=c.centralizar?e:0;
     cx0=ax-((sx+(960-sx)*k)-960)/z;cy0=ay-((sy+(540-sy)*k)-540)/z}
