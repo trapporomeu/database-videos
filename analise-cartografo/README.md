@@ -1,11 +1,11 @@
 # Análise quadro a quadro dos vídeos de referência (Cartógrafo)
-Pasta de anotações da análise completa dos 4 vídeos usados como referência de estilo (Serra Pelada, Fordlândia, Césio-137,
-Guerra do Paraguai — 117 min, ~210 mil quadros a 30 fps). **Aqui só entram números e descrições**: nenhum quadro, áudio ou
+Pasta de anotações da análise completa dos 5 vídeos usados como referência de estilo (Serra Pelada, Fordlândia, Césio-137,
+Guerra do Paraguai e, desde 01/12/2026, Lampião — 150 min, ~270 mil quadros a 30 fps). **Aqui só entram números e descrições**: nenhum quadro, áudio ou
 trecho dos vídeos vai para o repositório. O objetivo é fidelidade de estilo (ritmo, movimento, recursos), não copiar desenhos.
 
 ## Como foi feito
 1. **Revisão visual de todos os planos** (1.003 planos da 1ª detecção): um quadro do meio de cada plano, folha por folha,
-   anotando o que se vê, o que se mexe e os textos/elementos. → `notas-SP.md`, `notas-FO.md`, `notas-CE.md`, `notas-GP.md`.
+   anotando o que se vê, o que se mexe e os textos/elementos. → `notas-SP.md`, `notas-FO.md`, `notas-CE.md`, `notas-GP.md`, `notas-LA.md` (376 planos).
 2. **Medição automática de 100 % dos quadros** (480x270): corte, câmera (zoom, pan, rotação), área que se mexe com a câmera
    compensada, fluxo óptico por faixa da tela (paralaxe), cor. → `medicoes.md`, `dados/` (planos com curva de câmera,
    perfil de velocidade, movimento interno, paralaxe, luz; estatísticas; paleta de 14 cores por vídeo).
@@ -15,9 +15,10 @@ trecho dos vídeos vai para o repositório. O objetivo é fidelidade de estilo (
 4. **Efeitos visuais** (2ª rodada): luz (flash, clarão, dia/noite, entardecer, luz apagando, relâmpago, sirene, vela),
    água (navio afundando, respingo, espuma, boiando, debaixo d'água, gota), fogo e fumaça em bolas, chuva, brilho de
    radiação, anéis de som, relógio/balão/máquina de escrever — com curvas medidas quadro a quadro. → `efeitos-visuais.md`.
-5. **Resumos por tema**: `resumo-camera.md`, `resumo-textos-e-elementos.md`, `resumo-cenas-pessoas-objetos.md`,
+5. **5º vídeo (Lampião)**: o que confirma e o que traz de novo, lado a lado com a média dos 4 → `lampiao-o-que-muda.md`.
+6. **Resumos por tema**: `resumo-camera.md`, `resumo-textos-e-elementos.md`, `resumo-cenas-pessoas-objetos.md`,
    `resumo-estrutura-visual.md`, e a lista de trabalho `o-que-muda-no-nosso-motor.md`.
-6. **Ferramentas** usadas (para refazer ou analisar outro vídeo): `ferramentas/` — `quadros.py` (mede todos os quadros),
+7. **Ferramentas** usadas (para refazer ou analisar outro vídeo): `ferramentas/` — `quadros.py` (mede todos os quadros),
    `planos.py` (agrega por plano), `estat.py` + `relatorio.py` (tabelas), `micro.py` (folha quadro a quadro de um trecho),
    `acha.py`/`bbox.py` (acha quando um texto entra), `ciclo.py` (frequência de um movimento), `visao_geral.py`; para os efeitos: `linhas.py` (8 quadros por evento),
    `grade.py` (folha de um trecho em qualquer fps/recorte), `serie.py` (curva de luz/cor por quadro), `fluxo.py` (velocidade
@@ -36,3 +37,6 @@ trecho dos vídeos vai para o repositório. O objetivo é fidelidade de estilo (
 - **Efeitos**: tudo chapado (círculos, riscos, halos radiais); a vida vem do tempo — trocar a cada quadro (fogo, chuva,
   espuma) ou curvas medidas (flash 0,3 s, ciclo dia/noite 0,87 s, navio afunda em 6 s). Luz com halo é o efeito mais
   usado; hora muda dentro do plano; destruição e morte sempre por sugestão.
+- **Lampião (o mais recente)**: corte mais rápido (11,4 planos/min) e câmera mais calma (8 % de mergulhos contra 17 %);
+  15 carimbos EM DEBATE/FATO/MITO; perguntas-gancho repetidas na tela antes de cada resposta; infográfico que se monta
+  num plano de 38 s; caixa de comentário na tela; única fusão longa dos 5 vídeos, no fecho.

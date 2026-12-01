@@ -39,3 +39,17 @@ Comparação entre o que foi medido no Cartógrafo e o que o motor SVG (v9.1) fa
 22. **Escurecer com nuvens + relâmpago difuso** (o fundo da nuvem acende em 3 quadros, piscada dupla).
 23. **Acumular** (pontos aparecendo aos poucos num objeto, marcas X uma a uma) e **inflar** (balão 3,5 s com freio).
 24. **Relógio acelerando** como peça de "tempo passou".
+
+## Do 5º vídeo (Lampião, `lampiao-o-que-muda.md`)
+25. **Carimbos de certeza** como rotina: EM DEBATE / FATO / MITO sobre o papel de citação (15 no vídeo); o papel cita a
+    fonte ("segundo um historiador", "pelo boletim oficial") e, em frase de época, avisa "na grafia original".
+26. **Repetir a pergunta-gancho na tela** (mesmas palavras, montando) logo antes de responder; ponte com pergunta nova no
+    fim de um capítulo.
+27. **Caixa de comentário** (pílula escura + ícone de balão amarelo) no pedido de comentário, e cena que corta para sépia.
+28. **Infográfico que se monta num plano longo** (30–40 s): ícone → fios → pessoas → halos uma a uma → traço que ganha cor.
+29. **Peças novas**: balança (comparar pesos/valores), calendário voando (4,5 anos/s) e dias riscados, rolo de filme,
+    fotograma P&B com perfurações, cinema, visão pela lente, retratos-silhueta com "?", balões de fala com "?".
+30. **Fusão longa só no fecho** (1,0 s linear) ligando o primeiro e o último lugar da história.
+31. **Câmera mais calma** e corte mais rápido (11,4 planos/min, mediana 4,2 s): menos mergulho, mais plano parado com o
+    movimento vindo de dentro da cena.
+32. **Mãos em close** em quase todo capítulo e **objetos no lugar dos mortos** (chapéus, canecas).

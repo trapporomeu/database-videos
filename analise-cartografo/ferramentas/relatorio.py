@@ -1,5 +1,5 @@
 import json, sys
-E = json.load(open(sys.argv[1])); nomes = {'SP': 'Serra Pelada', 'FO': 'Fordlândia', 'CE': 'Césio-137', 'GP': 'Guerra do Paraguai'}
+E = json.load(open(sys.argv[1])); nomes = {'SP': 'Serra Pelada', 'FO': 'Fordlândia', 'CE': 'Césio-137', 'GP': 'Guerra do Paraguai', 'LA': 'Lampião'}
 f = lambda x, n=1: ('—' if x is None or x != x else f'{x:.{n}f}'.replace('.', ','))
 L = ['# Medições automáticas — todos os quadros', '',
      'Cada quadro dos vídeos (30 fps) analisado em 480x270: corte, transformação da câmera entre quadros (zoom, deslocamento do centro',

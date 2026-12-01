@@ -272,3 +272,70 @@ Ver `micromovimentos.md`:
    Nunca é enfeite solto.
 6. **Morte e destruição por sugestão**: chapéus, respingo, ruínas com fumaça, caixão no guindaste. Nunca sangue.
 7. Os efeitos ficam **num plano só** e quase sempre com **câmera lenta ou parada**, para o olho ler.
+
+---
+
+## 9. Lampião (5º vídeo, 01/12/2026) — efeitos novos medidos
+
+### 9.1 Casas pegando fogo uma a uma (LA 9:56–10:04, Nazaré)
+- **Fogo.** Num plano largo do povoado, as casas **pegam fogo em sequência, da esquerda para a direita**: uma nova a
+  cada ~0,5 s. Em ~3 s a fileira inteira queima.
+- **Fumaça.** Cada casa ganha sua **coluna de fumaça preta** desfocada, que cresce para cima.
+- **Céu.** Vai de azul para cinza-alaranjado durante o incêndio.
+- As chamas seguem o padrão do §6.1: línguas que trocam de forma a cada quadro.
+
+### 9.2 Calendário que pula anos (LA 7:02, 1921 → 1932)
+- **Folhas.** Arrancam-se sozinhas em ritmo constante de **~4,5 anos por segundo** (um ano a cada 0,2 s). Cada folha
+  gira e cai para baixo e para a direita, e o bloco treme a cada arrancada.
+- **Uso.** Em 1,5 s depois do último ano a cena corta. Usado também para 1960 → 1969 e na abertura (1958).
+- **Variante.** Calendário de mês com **dias riscados em X vermelho** um a um (prazo de 30 dias).
+
+### 9.3 Balões de fala com "?" (LA 6:31, a lamparina e o apelido)
+- **Balões.** Lamparina acesa no chão à noite, com halo amarelo. Aos 0,6 s entram **3 balões brancos**, um depois do
+  outro (~0,1 s entre eles), crescendo de pequeno para o tamanho cheio em ~0,2 s.
+- **"?".** ~1,6 s depois, um **"?" vermelho é desenhado como traço** em cada balão (~0,3 s cada), também em sequência.
+
+### 9.4 Teia que se monta (LA 18:15, "CANGAÇO S.A.", 38 s num plano só)
+1. Fundo bege de papel com vinheta. **Só o chapéu de Lampião** no centro por 4 s.
+2. **Fios radiais** saem do chapéu (~1 s) e depois **fios em círculo** fecham a teia.
+3. Nas pontas aparecem pessoas: em cima, **silhuetas pretas dos poderosos** (coronel, padre, juiz, deputado, palácio do
+   governo); embaixo, **gente colorida** (vaqueiros, comerciantes, mulheres). Chamada "UMA REDE DE GENTE".
+4. A câmera **aproxima o nível de cima**: cada silhueta ganha um **halo dourado**, uma de cada vez, junto com a fala
+   que as nomeia.
+5. Afasta. Corte para um **prédio desenhado só a traço** que **ganha cor** (contorno → preenchido), com chamada
+   "CANGAÇO S.A.".
+6. Volta à teia, agora aproximando o **nível de baixo** ("a tropa invisível").
+7. A mesma teia reaparece no cap. VI **perdendo fios** quando a polícia passa a contratar sertanejos.
+
+### 9.5 Filme dentro do vídeo (LA 0:32, 20:48, 21:50, 22:57, 23:05–23:13)
+- **Rolo de fotogramas** atravessando a tela na horizontal, com luz de projetor atrás (halo branco).
+- **Fotograma P&B:** a cena do vídeo dessaturada por inteiro, com **faixas pretas de perfurações** nos dois lados e
+  um fotograma passando para o seguinte. A animação continua dentro (vapor da chaleira).
+- **Cinema:** tela clara e plateia em silhueta.
+- Prateleira de **latas de filme**; mãos de luva segurando fotogramas ("SOBRARAM 15 MINUTOS").
+- **Visão pela lente** da câmera: um círculo escuro com a cena pequena no centro.
+
+### 9.6 Lembrança e sépia (LA 19:18 e 32:13)
+- **Lembrança.** Quando uma moradora conta o que a mãe viveu, as cenas da volante e da casa aparecem **em tons
+  apagados** (bege-acinzentado, contorno visível). É um passado dentro do passado.
+- **Sépia.** No pedido de comentário, a cena do avô contando história **corta para a mesma cena em sépia**. A saturação
+  cai de 120 para 52 num corte seco e depois de 52 para 46 num segundo passo, sem fade.
+
+### 9.7 Fusão longa do fecho (LA 32:46)
+- **A única fusão de verdade dos 5 vídeos.** A rua de Juazeiro (1926, multidão e Lampião a cavalo) se **dissolve**
+  no rio de Angico à noite (1938, canoas da volante).
+- **Medida.** **1,0 s (31 quadros), linear**: a diferença por quadro fica constante em ~3,5 e a luz cai de 135 para 67.
+- **Uso.** Guardada para ligar o primeiro e o último lugar da história. Nunca é usada como transição comum.
+
+### 9.8 Caixa de comentário (LA 32:13)
+- **Desenho.** Pílula escura arredondada no alto à esquerda, com **ícone de balão de comentário amarelo** e texto
+  branco "Alguém da sua família tem uma história do tempo de Lampião?".
+- **Entrada.** Aparece **3 quadros depois do corte**, já inteira, sem animação de entrada. Fica parada enquanto a
+  câmera se mexe levemente.
+- É a versão visual do pedido de comentário, que nos outros vídeos era só falado.
+
+### 9.9 Objeto no lugar da pessoa
+- **Chapéus:** 11 na escadaria da prefeitura (as cabeças); espalhados pela grota (os mortos); diminuindo num fundo
+  bege para contar o bando que encolhe.
+- **Duas canecas:** uma cheia e uma vazia com o bule, para "como foi o tiro?".
+- **Coração partido + saco + documento com "?":** as hipóteses do assassinato de Abrahão.

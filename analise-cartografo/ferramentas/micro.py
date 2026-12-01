@@ -2,9 +2,7 @@
 Extrai os quadros (30 fps) de t0 a t0+dur, recorta, monta folha com o nº do quadro e calcula a curva de mudança:
   dif_ant = diferença média para o quadro anterior; dif_fim = diferença para o último quadro (mostra quando a animação "assenta")."""
 import sys, subprocess, numpy as np, cv2
-U='/mnt/user-data/uploads/'
-VID={'sp':U+'vidssave_com_SERRA_PELADA__a_cava_que_virou_um_lago_1080P_1.mp4','fo':U+'vidssave_com_HENRY_FORD__o_homem_que_levou_os_Estados_Unidos_para_a_Amazônia_1080P.mp4',
-     'ce':U+'vidssave_com_CÉSIO-137__o_maior_acidente_radiológico_do_mundo_foi_no_Brasil_1080P.mp4','gp':U+'vidssave_com_GUERRA_DO_PARAGUAI__a_história_completa_1080P.mp4'}
+from vids import VID
 v,t0,dur,crop,passo,nome=sys.argv[1],float(sys.argv[2]),float(sys.argv[3]),sys.argv[4],int(sys.argv[5]),sys.argv[6]
 cols=int(sys.argv[7]) if len(sys.argv)>7 else 6
 p=subprocess.run(['ffmpeg','-nostdin','-v','error','-ss',str(t0),'-i',VID[v],'-t',str(dur),'-f','rawvideo','-pix_fmt','bgr24','-'],capture_output=True)

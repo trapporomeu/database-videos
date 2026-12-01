@@ -597,5 +597,153 @@
    "acelera": 7.4,
    "freia": 6.8
   }
+ },
+ {
+  "video": "LA",
+  "minutos": 33.1,
+  "planos": 376,
+  "cortes_secos": 351,
+  "mergulhos_no_preto": 23,
+  "fusoes": 2,
+  "dur_planos_s": {
+   "p10": 1.9,
+   "p25": 2.9225000000000003,
+   "mediana": 4.23,
+   "p75": 6.17,
+   "p90": 8.184999999999999,
+   "media": 5.279734042553191
+  },
+  "planos_por_min": 11.4,
+  "cam_parada_pct": 21.3,
+  "aproxima_pct": 49.1,
+  "afasta_pct": 20.4,
+  "zoom_pct_s": {
+   "p25": 0.20425,
+   "mediana": 0.573,
+   "p75": 1.40675,
+   "p90": 3.3988999999999967
+  },
+  "zoom_total_aprox": {
+   "mediana": 1.0357,
+   "p90": 1.22997,
+   "max": 20.2034
+  },
+  "zoom_total_afast": {
+   "mediana": 0.92005,
+   "min": 0.0034
+  },
+  "mergulho_mais30_pct": 8.4,
+  "pan_px_s": {
+   "p25": 1.9425,
+   "mediana": 4.465,
+   "p75": 12.717500000000001,
+   "p90": 39.36599999999999
+  },
+  "travelling_mais500px_pct": 5.1,
+  "pan_total_max": 5162.907609090056,
+  "perfil_zoom_ini_fim_sobre_meio": [
+   0.91,
+   0.93
+  ],
+  "n_perfil_zoom": 175,
+  "perfil_pan_ini_fim_sobre_meio": [
+   0.94,
+   0.87
+  ],
+  "n_perfil_pan": 109,
+  "desacelera_no_fim_pct": 34.9,
+  "acelera_no_inicio_pct": 35.2,
+  "atraso_inicio_s": {
+   "mediana": 0.0,
+   "p90": 0.03333333333333333
+  },
+  "rot_max_graus_p95": 1.0316499999999937,
+  "area_mexe_por_quadro": {
+   "p25": 0.01,
+   "mediana": 0.06999999999999999,
+   "p75": 0.22999999999999998,
+   "p90": 0.5169999999999998
+  },
+  "quadros_parados_no_plano_pct_mediana": 90.55,
+  "freq_mov_hz": {
+   "p25": 0.57,
+   "mediana": 0.86,
+   "p75": 1.86,
+   "n": 89
+  },
+  "onde_mexe_grade_4x4": [
+   [
+    0.15,
+    0.21,
+    0.21,
+    0.13
+   ],
+   [
+    0.17,
+    0.36,
+    0.41,
+    0.26
+   ],
+   [
+    0.18,
+    0.46,
+    0.53,
+    0.25
+   ],
+   [
+    0.08,
+    0.31,
+    0.3,
+    0.13
+   ]
+  ],
+  "paralaxe": {
+   "n": 68,
+   "mediana": 0.001,
+   "p90_abs": 0.30690000000000006
+  },
+  "luz": {
+   "p10": 67.8,
+   "mediana": 142.8,
+   "escuros_pct": 6.6
+  },
+  "preto_durs": [
+   0.8,
+   0.8,
+   0.73,
+   0.8,
+   0.7,
+   0.8,
+   0.7,
+   0.8,
+   0.87,
+   0.7,
+   0.8,
+   0.73,
+   0.8,
+   0.33,
+   0.23,
+   0.8,
+   3.2,
+   0.8,
+   0.67,
+   1.87,
+   0.7,
+   0.8,
+   0.43
+  ],
+  "fusoes_durs": [
+   0.17,
+   3.33
+  ],
+  "tipo_movimento_camera_pct": {
+   "constante": 21.9,
+   "parada": 18.3,
+   "varias_etapas": 17.1,
+   "irregular": 13.8,
+   "sino": 12.3,
+   "freia": 12.0,
+   "acelera": 4.8
+  }
  }
 ]
