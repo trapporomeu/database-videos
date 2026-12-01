@@ -19,10 +19,9 @@ Escreva a narração de um documentário ilustrado sobre **<TEMA>**, em portugu�
   Com outra voz, meça no capítulo I (palavras ÷ minutos de fala) e escolha o ritmo que deixe em ~175. Com 0,95, conte ~139 palavras por minuto de vídeo (Revolta v2: 3.405 palavras = 24,5 min).
   **Voz desigual entre blocos** (Voicebox gera cada bloco de um jeito): medido na Revolta v2, a velocidade variava de 4,5 a
   9,9 sílabas/s entre blocos. O `montar.py` **nivela sozinho** (padrão ligado), do jeito limpo: iguala a velocidade de cada
-  bloco à mediana do vídeo **no máximo ±12 %**, numa passada só junto com o ritmo, e deixa cada bloco em -18 LUFS. Nada de
+  bloco à mediana do vídeo **sem limite prático** (trava 0,6x–1,7x só contra medição errada; até 1,59x soou natural com o atempo), numa passada só junto com o ritmo, e deixa cada bloco em -18 LUFS. Nada de
   nivelador dinâmico, compressor ou portão de ruído: a 1ª versão usava isso e a voz ficou "estranha, não limpa".
-  O `montar.py` lista os blocos que precisariam de mais que ±12 %: **gere esses de novo no Voicebox**. Para gerar mais
-  uniforme: mesma amostra de voz e mesma semente (seed) em todos os blocos, blocos de 1–3 frases, sem bloco de uma
+  Não precisa gerar de novo bloco rápido ou lento: o `montar.py` iguala. Para gerar mais uniforme mesmo assim: mesma amostra de voz e mesma semente (seed) em todos os blocos, blocos de 1–3 frases, sem bloco de uma
   palavra só. Esticar com `"esticar": "atempo"` (padrão: soou mais limpo na comparação de 01/12/2026) ou `"rubberband"`. Desligar: `"nivelar": false`.
   Conte **~133 palavras por minuto de vídeo** (como a referência): 10 min ≈ 1.330 · 25 min ≈ 3.300 · 30 min ≈ 4.000.
   Gere o capítulo I com a voz, meça a duração e ajuste o resto.

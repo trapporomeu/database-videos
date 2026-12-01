@@ -7,1093 +7,1093 @@ Rio de Janeiro, novembro de mil novecentos e quatro.
 O centro da capital do Brasil passa noites inteiras no escuro.
 
 3
-00:00:07,729 --> 00:00:10,285
+00:00:07,729 --> 00:00:10,189
 Os lampiões foram quebrados, um por um.
 
 4
-00:00:10,285 --> 00:00:16,381
+00:00:10,189 --> 00:00:16,058
 Há bondes tombados no meio das ruas, alguns ainda pegando fogo, e trilhos arrancados do chão.
 
 5
-00:00:16,882 --> 00:00:23,673
+00:00:16,558 --> 00:00:23,349
 Nas esquinas, homens e mulheres empilham pedras do calçamento, carroças e sacos de areia.
 
 6
-00:00:23,673 --> 00:00:27,565
+00:00:23,349 --> 00:00:27,241
 Do outro lado, a polícia, a cavalaria e o Exército.
 
 7
-00:00:28,065 --> 00:00:30,965
+00:00:27,741 --> 00:00:30,641
 Durante seis dias, a cidade vive uma guerra.
 
 8
-00:00:30,965 --> 00:00:35,052
+00:00:30,641 --> 00:00:34,728
 E o motivo, pelo menos o que estava nos jornais, é uma vacina.
 
 9
-00:00:35,551 --> 00:00:41,555
+00:00:35,227 --> 00:00:41,231
 Como um poste de iluminação, deitado num carrinho de mão, virou o canhão mais temido da cidade?
 
 10
-00:00:42,054 --> 00:00:48,444
+00:00:41,730 --> 00:00:48,251
 Quem era Prata Preta, o estivador que segurou a polícia por dias numa barricada do porto?
 
 11
-00:00:48,944 --> 00:00:54,282
+00:00:48,750 --> 00:00:54,088
 Como quatrocentas e sessenta e uma pessoas foram parar no Acre, do outro lado do país?
 
 12
-00:00:54,782 --> 00:00:58,111
+00:00:54,588 --> 00:00:57,935
 A revolta foi mesmo só por causa de uma agulha?
 
 13
-00:00:58,111 --> 00:01:02,502
+00:00:57,935 --> 00:01:02,349
 E o que aconteceu quando a varíola voltou, quatro anos depois?
 
 14
-00:01:03,002 --> 00:01:07,353
+00:01:02,848 --> 00:01:07,199
 Até o fim deste vídeo, cada uma dessas perguntas vai ter resposta.
 
 15
-00:01:07,353 --> 00:01:09,792
+00:01:07,199 --> 00:01:09,638
 Do lampião quebrado à fila da vacina.
 
 16
-00:01:20,392 --> 00:01:22,798
+00:01:20,238 --> 00:01:22,644
 Rio de Janeiro, mil novecentos e dois.
 
 17
-00:01:22,798 --> 00:01:27,927
+00:01:22,644 --> 00:01:27,773
 A capital da República é a maior cidade do país, e uma das mais doentes do mundo.
 
 18
-00:01:28,426 --> 00:01:33,747
+00:01:28,272 --> 00:01:33,593
 A cidade tinha quase oitocentos mil habitantes e não parava de crescer.
 
 19
-00:01:33,747 --> 00:01:42,215
+00:01:33,593 --> 00:01:42,061
 Chegava gente do interior, ex-escravizados libertos pela abolição, imigrantes portugueses, italianos e espanhóis.
 
 20
-00:01:42,215 --> 00:01:48,435
+00:01:42,061 --> 00:01:48,281
 E todo mundo disputava espaço num centro antigo, espremido entre o mar e os morros.
 
 21
-00:01:48,934 --> 00:01:59,030
+00:01:48,780 --> 00:01:58,876
 O centro era um emaranhado de ruas estreitas, sobrados antigos e cortiços, onde famílias inteiras dividiam um único cômodo, sem água encanada e sem esgoto.
 
 22
-00:01:59,530 --> 00:02:02,101
+00:01:59,376 --> 00:02:01,947
 Navios estrangeiros evitavam o porto.
 
 23
-00:02:02,101 --> 00:02:05,991
+00:02:01,947 --> 00:02:05,837
 Muitos preferiam seguir viagem direto para Buenos Aires.
 
 24
-00:02:06,490 --> 00:02:10,885
+00:02:06,336 --> 00:02:10,731
 Entre marinheiros e viajantes, o Rio ganhou um apelido sinistro:
 
 25
-00:02:10,885 --> 00:02:12,533
+00:02:10,731 --> 00:02:12,379
 túmulo dos estrangeiros.
 
 26
-00:02:12,533 --> 00:02:19,537
+00:02:12,379 --> 00:02:19,383
 Quem chegava da Europa não tinha nenhuma defesa contra a febre amarela, e podia morrer em poucos dias.
 
 27
-00:02:20,036 --> 00:02:24,396
+00:02:19,882 --> 00:02:24,297
 E isso era um problema enorme para um país que vivia de vender café.
 
 28
-00:02:24,396 --> 00:02:33,886
+00:02:24,297 --> 00:02:33,905
 Era pelo porto do Rio que boa parte da riqueza brasileira saía para o mundo, e era por ele que chegavam os imigrantes que as fazendas tanto queriam.
 
 29
-00:02:34,385 --> 00:02:36,488
+00:02:34,405 --> 00:02:36,170
 O motivo eram as doenças.
 
 30
-00:02:36,988 --> 00:02:39,663
+00:02:37,005 --> 00:02:39,680
 A febre amarela matava todos os verões.
 
 31
-00:02:39,663 --> 00:02:43,024
+00:02:39,680 --> 00:02:43,041
 A peste bubônica chegava com os ratos dos navios.
 
 32
-00:02:43,024 --> 00:02:47,756
+00:02:43,041 --> 00:02:47,773
 E a varíola voltava em ondas, deixando cicatrizes em quem sobrevivia.
 
 33
-00:02:48,256 --> 00:02:51,849
+00:02:48,273 --> 00:02:51,866
 A febre amarela começava como uma gripe forte.
 
 34
-00:02:51,849 --> 00:02:54,349
+00:02:51,866 --> 00:02:54,365
 Em muitos casos, parecia passar.
 
 35
-00:02:54,349 --> 00:02:56,614
+00:02:54,365 --> 00:02:56,631
 Mas, em alguns, voltava pior:
 
 36
-00:02:56,614 --> 00:03:04,580
+00:02:56,631 --> 00:03:04,597
 a pele ficava amarelada, vinham as hemorragias e um vômito escuro, que o povo chamava de vômito negro.
 
 37
-00:03:05,080 --> 00:03:10,805
+00:03:05,097 --> 00:03:10,822
 Em mil novecentos e dois, quase mil pessoas morreram só de febre amarela na capital.
 
 38
-00:03:10,805 --> 00:03:13,735
+00:03:10,822 --> 00:03:13,752
 E os médicos nem concordavam sobre a causa.
 
 39
-00:03:13,735 --> 00:03:21,300
+00:03:13,752 --> 00:03:21,317
 Muitos ainda acreditavam nos miasmas, um ar podre que subiria do lixo, dos pântanos e dos esgotos a céu aberto.
 
 40
-00:03:21,799 --> 00:03:26,196
+00:03:21,816 --> 00:03:26,212
 E as autoridades já tinham tentado resolver o problema na marra.
 
 41
-00:03:26,196 --> 00:03:36,911
+00:03:26,212 --> 00:03:36,928
 Em mil oitocentos e noventa e três, o prefeito Barata Ribeiro mandou derrubar o maior cortiço da cidade, o Cabeça de Porco, onde viviam centenas de pessoas.
 
 42
-00:03:36,911 --> 00:03:39,178
+00:03:36,928 --> 00:03:39,195
 Guarde esse nome, Barata Ribeiro.
 
 43
-00:03:39,178 --> 00:03:41,651
+00:03:39,195 --> 00:03:41,668
 Ele ainda vai voltar nesta história.
 
 44
-00:03:42,151 --> 00:03:46,136
+00:03:42,168 --> 00:03:46,153
 Dez anos depois, a cidade ia ser posta abaixo de novo.
 
 45
-00:03:46,136 --> 00:03:49,087
+00:03:46,153 --> 00:03:49,104
 Só que agora, quarteirão por quarteirão.
 
 46
-00:03:54,187 --> 00:04:00,342
+00:03:54,204 --> 00:04:00,359
 Em novembro de mil novecentos e dois, toma posse um novo presidente, com uma promessa:
 
 47
-00:04:00,342 --> 00:04:02,489
+00:04:00,359 --> 00:04:02,506
 sanear e modernizar a capital.
 
 48
-00:04:02,489 --> 00:04:04,636
+00:04:02,506 --> 00:04:04,653
 O nome dele é Rodrigues Alves.
 
 49
-00:04:05,135 --> 00:04:07,176
+00:04:05,152 --> 00:04:07,193
 O plano tinha três frentes.
 
 50
-00:04:07,176 --> 00:04:13,147
+00:04:07,193 --> 00:04:13,164
 O governo federal reconstruiria o porto e abriria uma grande avenida no centro.
 
 51
-00:04:13,147 --> 00:04:16,473
+00:04:13,164 --> 00:04:16,490
 A prefeitura redesenharia as ruas da cidade.
 
 52
-00:04:16,473 --> 00:04:20,177
+00:04:16,490 --> 00:04:20,194
 E a saúde pública declararia guerra às epidemias.
 
 53
-00:04:20,677 --> 00:04:22,832
+00:04:20,694 --> 00:04:22,849
 E Rodrigues Alves tinha pressa.
 
 54
-00:04:22,832 --> 00:04:27,905
+00:04:22,849 --> 00:04:27,922
 O mandato durava quatro anos, e ele queria ver tudo pronto antes de sair.
 
 55
-00:04:28,405 --> 00:04:34,734
+00:04:28,422 --> 00:04:34,751
 Para a reforma da cidade, Rodrigues Alves escolheu o engenheiro Pereira Passos como prefeito.
 
 56
-00:04:35,234 --> 00:04:37,967
+00:04:35,251 --> 00:04:37,984
 Passos tinha um plano inspirado em Paris:
 
 57
-00:04:37,967 --> 00:04:43,231
+00:04:37,984 --> 00:04:43,248
 abrir avenidas largas, alargar ruas e derrubar tudo o que estivesse no caminho.
 
 58
-00:04:43,732 --> 00:04:45,580
+00:04:43,749 --> 00:04:45,597
 Ele conhecia Paris de perto.
 
 59
-00:04:45,580 --> 00:04:54,157
+00:04:45,597 --> 00:04:54,174
 Tinha morado lá na juventude, justamente na época em que o barão Haussmann rasgava a cidade velha para abrir os grandes bulevares.
 
 60
-00:04:54,656 --> 00:04:57,311
+00:04:54,673 --> 00:04:57,535
 E foi exatamente o que aconteceu.
 
 61
-00:04:57,810 --> 00:05:01,173
+00:04:58,035 --> 00:05:01,398
 Em poucos anos, centenas de prédios vieram abaixo.
 
 62
-00:05:01,173 --> 00:05:05,411
+00:05:01,398 --> 00:05:05,636
 Os cortiços foram demolidos, e quem morava neles teve que sair.
 
 63
-00:05:05,912 --> 00:05:09,121
+00:05:06,137 --> 00:05:09,346
 A população chamou a reforma de "bota-abaixo".
 
 64
-00:05:09,621 --> 00:05:11,219
+00:05:09,846 --> 00:05:11,444
 E não eram só os prédios.
 
 65
-00:05:11,219 --> 00:05:15,629
+00:05:11,444 --> 00:05:15,854
 Passos baixou uma série de decretos para mudar os costumes da cidade.
 
 66
-00:05:15,629 --> 00:05:24,386
+00:05:15,854 --> 00:05:24,611
 Ficou proibido vender leite levando a vaca de porta em porta, criar porcos no centro, deixar cachorros soltos, cuspir no chão dos bondes.
 
 67
-00:05:24,386 --> 00:05:29,435
+00:05:24,611 --> 00:05:29,660
 Quiosques populares foram fechados, e os ambulantes passaram a ser perseguidos.
 
 68
-00:05:29,435 --> 00:05:31,608
+00:05:29,660 --> 00:05:31,833
 Nos jornais, um bordão virou moda:
 
 69
-00:05:31,608 --> 00:05:32,759
+00:05:31,833 --> 00:05:32,984
 o Rio civiliza-se.
 
 70
-00:05:33,257 --> 00:05:41,913
+00:05:33,482 --> 00:05:42,138
 Sem ter para onde ir, muitas famílias pobres subiram os morros ao redor do centro, ou foram para os subúrbios, cada vez mais longe do trabalho.
 
 71
-00:05:42,413 --> 00:05:45,597
+00:05:42,638 --> 00:05:45,822
 Ao mesmo tempo, os aluguéis no centro dispararam.
 
 72
-00:05:45,597 --> 00:05:48,651
+00:05:45,822 --> 00:05:48,876
 Quem ficou passou a pagar mais para morar pior.
 
 73
-00:05:48,651 --> 00:05:58,983
+00:05:48,876 --> 00:05:59,208
 E o morro da Providência, ao lado do porto, onde poucos anos antes tinham se instalado soldados que voltavam da Guerra de Canudos, foi se enchendo de barracos.
 
 74
-00:05:58,983 --> 00:06:02,103
+00:05:59,208 --> 00:06:02,328
 O povo chamava aquele lugar de Morro da Favella.
 
 75
-00:06:02,603 --> 00:06:06,196
+00:06:02,828 --> 00:06:06,421
 A Guerra de Canudos, aliás, dava um vídeo inteiro.
 
 76
-00:06:06,196 --> 00:06:09,141
+00:06:06,421 --> 00:06:09,366
 Se você quer esse, avisa nos comentários.
 
 77
-00:06:09,641 --> 00:06:16,237
+00:06:09,866 --> 00:06:16,456
 No lugar das casas antigas surgiu a Avenida Central, com prédios elegantes, calçadas largas e iluminação moderna.
 
 78
-00:06:16,736 --> 00:06:22,034
+00:06:16,956 --> 00:06:22,254
 As obras ficaram nas mãos de uma comissão chefiada pelo engenheiro Paulo de Frontin.
 
 79
-00:06:22,034 --> 00:06:31,432
+00:06:22,254 --> 00:06:31,652
 Tudo foi acelerado ao máximo, e a avenida foi inaugurada no dia sete de setembro de mil novecentos e quatro, com muitas fachadas ainda por construir.
 
 80
-00:06:31,931 --> 00:06:35,214
+00:06:32,151 --> 00:06:35,451
 Para a elite, aquilo era motivo de orgulho.
 
 81
-00:06:35,214 --> 00:06:42,160
+00:06:35,451 --> 00:06:42,433
 Ela queria uma capital que parecesse europeia, com cafés, confeitarias, teatros e vitrines.
 
 82
-00:06:42,160 --> 00:06:47,504
+00:06:42,433 --> 00:06:47,805
 Na ponta da nova avenida, começaria a ser erguido o Theatro Municipal.
 
 83
-00:06:48,005 --> 00:06:49,984
+00:06:48,306 --> 00:06:50,285
 A cidade ficava mais bonita.
 
 84
-00:06:49,984 --> 00:06:54,720
+00:06:50,285 --> 00:06:55,021
 Mas, para boa parte do povo, ficava também mais cara e mais hostil.
 
 85
-00:06:55,220 --> 00:07:03,167
+00:06:55,521 --> 00:07:03,468
 E, enquanto as picaretas derrubavam a cidade velha, um médico de trinta anos se preparava para entrar nas casas que sobraram.
 
 86
-00:07:08,266 --> 00:07:16,317
+00:07:08,567 --> 00:07:16,618
 Para cuidar da saúde, Rodrigues Alves chamou um médico jovem, que tinha estudado no Instituto Pasteur, em Paris.
 
 87
-00:07:16,817 --> 00:07:19,163
+00:07:17,118 --> 00:07:18,771
 Seu nome era Oswaldo Cruz.
 
 88
-00:07:19,663 --> 00:07:33,282
+00:07:19,718 --> 00:07:33,337
 Paulista de São Luiz do Paraitinga, ele tinha voltado da França para dirigir um pequeno laboratório na antiga fazenda de Manguinhos, nos arredores do Rio, criado para fabricar soro contra a peste bubônica.
 
 89
-00:07:33,783 --> 00:07:40,750
+00:07:33,838 --> 00:07:40,805
 Em março de mil novecentos e três, ele assumiu a Diretoria-Geral de Saúde Pública e declarou guerra às epidemias.
 
 90
-00:07:41,250 --> 00:07:44,686
+00:07:41,305 --> 00:07:44,741
 A primeira batalha seria contra a febre amarela.
 
 91
-00:07:44,686 --> 00:07:49,982
+00:07:44,741 --> 00:07:50,037
 E aqui Oswaldo Cruz apostou numa ideia que muitos colegas achavam absurda:
 
 92
-00:07:49,982 --> 00:07:54,277
+00:07:50,037 --> 00:07:54,332
 a de que a doença não vinha do ar podre, mas de um mosquito.
 
 93
-00:07:54,277 --> 00:08:06,445
+00:07:54,332 --> 00:08:06,500
 A teoria tinha sido defendida pelo médico cubano Carlos Finlay e confirmada poucos anos antes em Havana, onde a eliminação dos criadouros praticamente acabou com a febre.
 
 94
-00:08:06,944 --> 00:08:10,768
+00:08:06,999 --> 00:08:10,823
 Contra a febre amarela, criou as brigadas mata-mosquitos:
 
 95
-00:08:10,768 --> 00:08:20,563
+00:08:10,823 --> 00:08:20,618
 agentes uniformizados que entravam nas casas, inspecionavam quintais, esvaziavam caixas d'água e, quando achavam necessário, interditavam imóveis.
 
 96
-00:08:21,062 --> 00:08:25,037
+00:08:21,117 --> 00:08:25,092
 Em cada casa, os agentes procuravam qualquer água parada:
 
 97
-00:08:25,037 --> 00:08:28,664
+00:08:25,092 --> 00:08:28,719
 tonéis, calhas entupidas, vasos de planta, garrafas.
 
 98
-00:08:28,664 --> 00:08:36,196
+00:08:28,719 --> 00:08:36,251
 Jogavam petróleo nas caixas d'água e queimavam enxofre e piretro dentro dos cômodos para matar os mosquitos.
 
 99
-00:08:36,196 --> 00:08:38,985
+00:08:36,251 --> 00:08:39,040
 Os doentes eram isolados atrás de telas.
 
 100
-00:08:39,485 --> 00:08:40,788
+00:08:39,540 --> 00:08:40,843
 Os jornais adoravam.
 
 101
-00:08:40,788 --> 00:08:47,433
+00:08:40,843 --> 00:08:47,488
 As caricaturas mostravam Oswaldo Cruz como um general, comandando um exército de vassouras e seringas.
 
 102
-00:08:47,933 --> 00:08:50,277
+00:08:47,988 --> 00:08:50,202
 Mas nas ruas, a desconfiança crescia.
 
 103
-00:08:50,277 --> 00:08:55,598
+00:08:50,202 --> 00:08:55,227
 Para muita gente, os agentes da saúde eram invasores que entravam sem pedir licença.
 
 104
-00:08:56,099 --> 00:08:58,390
+00:08:55,726 --> 00:08:58,017
 Mas os números davam razão a ele.
 
 105
-00:08:58,390 --> 00:09:05,888
+00:08:58,017 --> 00:09:05,515
 As mortes por febre amarela, que tinham passado de novecentas em mil novecentos e dois, caíram ano após ano.
 
 106
-00:09:05,888 --> 00:09:09,498
+00:09:05,515 --> 00:09:09,125
 Em mil novecentos e quatro, já eram algumas dezenas.
 
 107
-00:09:09,998 --> 00:09:12,802
+00:09:09,625 --> 00:09:12,572
 Mas o mosquito não era o único inimigo.
 
 108
-00:09:12,802 --> 00:09:15,534
+00:09:12,572 --> 00:09:15,443
 A cidade também estava cheia de ratos.
 
 109
-00:09:20,634 --> 00:09:24,965
+00:09:20,543 --> 00:09:24,874
 A peste bubônica chegava pelo porto, com os ratos dos navios.
 
 110
-00:09:24,965 --> 00:09:28,443
+00:09:24,874 --> 00:09:28,352
 E, contra a peste, Oswaldo Cruz abriu uma caçada:
 
 111
-00:09:28,443 --> 00:09:32,916
+00:09:28,352 --> 00:09:32,825
 o governo passou a pagar trezentos réis por cada rato entregue.
 
 112
-00:09:33,416 --> 00:09:36,336
+00:09:33,325 --> 00:09:36,245
 E o resultado foi um comércio inesperado:
 
 113
-00:09:36,336 --> 00:09:40,823
+00:09:36,245 --> 00:09:40,732
 teve gente que começou a criar ratos só para vender ao governo.
 
 114
-00:09:41,324 --> 00:09:47,378
+00:09:41,233 --> 00:09:47,287
 Em agosto de mil novecentos e quatro, uma charge do Jornal do Brasil zombava justamente disso:
 
 115
-00:09:47,378 --> 00:09:51,242
+00:09:47,287 --> 00:09:51,151
 gente que criava ratos em casa só para receber a recompensa.
 
 116
-00:09:51,742 --> 00:09:53,511
+00:09:51,651 --> 00:09:53,420
 A estratégia funcionava.
 
 117
-00:09:53,511 --> 00:09:54,911
+00:09:53,420 --> 00:09:54,820
 Mas tinha um preço:
 
 118
-00:09:54,911 --> 00:09:58,375
+00:09:54,820 --> 00:09:58,284
 a cidade estava cansada de ter a casa invadida.
 
 119
-00:09:58,375 --> 00:10:01,692
+00:09:58,284 --> 00:10:01,601
 E a próxima batalha seria muito mais difícil.
 
 120
-00:10:06,792 --> 00:10:11,054
+00:10:06,701 --> 00:10:10,963
 Em mil novecentos e quatro, a varíola explodiu no Rio de Janeiro.
 
 121
-00:10:11,555 --> 00:10:16,703
+00:10:11,464 --> 00:10:16,596
 Só naquele ano, cerca de três mil e quinhentas pessoas morreram da doença no Rio de Janeiro.
 
 122
-00:10:17,203 --> 00:10:21,148
+00:10:17,096 --> 00:10:21,041
 A varíola era uma das doenças mais temidas da história.
 
 123
-00:10:21,148 --> 00:10:24,232
+00:10:21,041 --> 00:10:24,125
 Começava com febre alta e dores pelo corpo.
 
 124
-00:10:24,232 --> 00:10:29,324
+00:10:24,125 --> 00:10:29,217
 Depois vinham as bolhas, que cobriam o rosto, as mãos, o corpo inteiro.
 
 125
-00:10:29,324 --> 00:10:36,138
+00:10:29,217 --> 00:10:36,031
 Muitos doentes morriam, e boa parte dos sobreviventes ficava marcada para sempre, alguns cegos.
 
 126
-00:10:36,637 --> 00:10:39,622
+00:10:36,530 --> 00:10:39,630
 A vacina existia havia mais de um século.
 
 127
-00:10:39,622 --> 00:10:46,465
+00:10:39,630 --> 00:10:46,739
 Mas era aplicada com uma lanceta, que arranhava a pele do braço, e quase ninguém queria tomar.
 
 128
-00:10:46,965 --> 00:10:54,572
+00:10:47,240 --> 00:10:54,847
 Ela tinha sido criada em mil setecentos e noventa e seis pelo inglês Edward Jenner, a partir da varíola das vacas.
 
 129
-00:10:54,572 --> 00:10:58,242
+00:10:54,847 --> 00:10:58,517
 É daí que vem a própria palavra vacina, do latim vacca.
 
 130
-00:10:58,242 --> 00:11:03,780
+00:10:58,517 --> 00:11:04,055
 No Rio, ela era produzida em bezerros, raspando o material das feridas dos animais.
 
 131
-00:11:04,281 --> 00:11:07,628
+00:11:04,556 --> 00:11:07,903
 Corriam boatos de que ela transmitia outras doenças.
 
 132
-00:11:07,628 --> 00:11:13,744
+00:11:07,903 --> 00:11:14,019
 Outros diziam que, feita a partir de um vírus de vaca, ela deixaria as pessoas com cara de boi.
 
 133
-00:11:14,245 --> 00:11:18,787
+00:11:14,520 --> 00:11:19,062
 E havia um medo ainda maior, alimentado pelos jornais de oposição.
 
 134
-00:11:18,787 --> 00:11:32,000
+00:11:19,062 --> 00:11:32,276
 Espalhou-se a ideia de que os agentes da saúde entrariam nas casas e obrigariam as mulheres a mostrar braços, ombros e até as coxas a homens estranhos, enquanto os maridos estavam no trabalho.
 
 135
-00:11:32,000 --> 00:11:38,126
+00:11:32,276 --> 00:11:38,401
 Numa sociedade obcecada pela honra da família, aquilo soava como uma invasão intolerável.
 
 136
-00:11:38,626 --> 00:11:41,242
+00:11:38,901 --> 00:11:41,517
 Com tanto boato, a procura despencou.
 
 137
-00:11:41,242 --> 00:11:46,263
+00:11:41,517 --> 00:11:46,538
 Em agosto, pouco mais de seis mil pessoas tinham se vacinado na cidade.
 
 138
-00:11:46,263 --> 00:11:49,233
+00:11:46,538 --> 00:11:49,508
 No fim de outubro, eram pouco mais de mil.
 
 139
-00:11:49,734 --> 00:11:54,041
+00:11:50,009 --> 00:11:54,316
 Oswaldo Cruz decidiu que não havia mais tempo para convencer ninguém.
 
 140
-00:11:54,041 --> 00:11:55,789
+00:11:54,316 --> 00:11:56,064
 A vacina ia ser obrigatória.
 
 141
-00:12:00,889 --> 00:12:08,745
+00:12:01,164 --> 00:12:09,020
 No dia trinta e um de outubro de mil novecentos e quatro, foi aprovada a lei que tornava a vacinação obrigatória.
 
 142
-00:12:09,245 --> 00:12:11,320
+00:12:09,520 --> 00:12:11,595
 A briga no Congresso foi feroz.
 
 143
-00:12:11,320 --> 00:12:16,742
+00:12:11,595 --> 00:12:17,017
 O deputado Barbosa Lima apresentou mais de trinta emendas para atrasar a votação.
 
 144
-00:12:16,742 --> 00:12:28,590
+00:12:17,017 --> 00:12:28,865
 E, no Senado, um dos discursos mais inflamados contra a vacina foi feito justamente por Barata Ribeiro, o mesmo prefeito que, onze anos antes, tinha derrubado o Cabeça de Porco.
 
 145
-00:12:29,090 --> 00:12:35,195
+00:12:29,365 --> 00:12:35,470
 Até Rui Barbosa, um dos homens mais respeitados do país, se declarou contra a obrigatoriedade.
 
 146
-00:12:35,195 --> 00:12:44,158
+00:12:35,470 --> 00:12:44,433
 E os positivistas, um grupo influente entre militares e engenheiros, diziam que o Estado não tinha o direito de mexer no corpo de ninguém.
 
 147
-00:12:44,657 --> 00:12:54,433
+00:12:44,932 --> 00:12:54,708
 Poucos dias depois, no dia cinco de novembro, a oposição fundou a Liga Contra a Vacina Obrigatória, numa reunião no Centro das Classes Operárias.
 
 148
-00:12:54,433 --> 00:12:58,276
+00:12:54,708 --> 00:12:58,551
 O presidente da Liga era o senador e militar Lauro Sodré.
 
 149
-00:12:58,777 --> 00:13:02,099
+00:12:59,052 --> 00:13:02,469
 Por trás da Liga havia mais do que convicção.
 
 150
-00:13:02,099 --> 00:13:10,147
+00:13:02,469 --> 00:13:10,746
 Lauro Sodré e seus aliados, militares, monarquistas e políticos derrotados, queriam derrubar Rodrigues Alves.
 
 151
-00:13:10,147 --> 00:13:12,732
+00:13:10,746 --> 00:13:13,404
 E a vacina era a bandeira perfeita.
 
 152
-00:13:13,231 --> 00:13:18,066
+00:13:13,904 --> 00:13:18,739
 Muita gente aprendeu que a obrigatoriedade foi uma invenção de Oswaldo Cruz.
 
 153
-00:13:18,066 --> 00:13:18,575
+00:13:18,739 --> 00:13:19,248
 Não foi.
 
 154
-00:13:18,575 --> 00:13:23,155
+00:13:19,248 --> 00:13:23,828
 O Brasil tinha leis de vacinação obrigatória desde os tempos do Império.
 
 155
-00:13:23,155 --> 00:13:26,463
+00:13:23,828 --> 00:13:27,136
 Só que ninguém as cumpria, e ninguém as fiscalizava.
 
 156
-00:13:26,463 --> 00:13:29,644
+00:13:27,136 --> 00:13:30,317
 Desta vez, o governo estava disposto a fiscalizar.
 
 157
-00:13:30,144 --> 00:13:35,556
+00:13:30,817 --> 00:13:36,070
 E então, no dia nove de novembro, um jornal publicou o rascunho das regras da vacinação.
 
 158
-00:13:36,056 --> 00:13:37,195
+00:13:36,570 --> 00:13:37,709
 O texto era duro.
 
 159
-00:13:37,195 --> 00:13:43,696
+00:13:37,709 --> 00:13:44,210
 Previa multas para quem se recusasse e dava aos agentes o poder de entrar nas casas para vacinar.
 
 160
-00:13:44,196 --> 00:13:52,096
+00:13:44,710 --> 00:13:52,465
 Sem o comprovante de vacina, ninguém poderia se matricular na escola, conseguir emprego, viajar, casar ou votar.
 
 161
-00:13:54,596 --> 00:13:58,451
+00:13:55,110 --> 00:13:58,965
 Para muita gente, aquilo foi a gota d'água.
 
 162
-00:14:03,552 --> 00:14:09,263
+00:14:04,066 --> 00:14:09,777
 No dia dez de novembro, estudantes e trabalhadores começaram a se reunir no centro da cidade.
 
 163
-00:14:09,764 --> 00:14:12,150
+00:14:10,278 --> 00:14:12,664
 No começo, eram discursos e vaias.
 
 164
-00:14:12,150 --> 00:14:19,940
+00:14:12,664 --> 00:14:20,454
 Grupos percorriam a Rua do Ouvidor gritando contra a vacina e contra o governo, e a polícia respondia a cavalo.
 
 165
-00:14:20,440 --> 00:14:24,947
+00:14:20,954 --> 00:14:25,461
 No dia seguinte, a Liga marcou um comício no Largo de São Francisco.
 
 166
-00:14:24,947 --> 00:14:26,140
+00:14:25,461 --> 00:14:26,654
 A polícia proibiu.
 
 167
-00:14:26,140 --> 00:14:27,930
+00:14:26,654 --> 00:14:28,444
 A multidão foi assim mesmo.
 
 168
-00:14:28,430 --> 00:14:32,086
+00:14:28,944 --> 00:14:32,600
 Quando a polícia avançou, o comício virou batalha.
 
 169
-00:14:32,586 --> 00:14:37,190
+00:14:33,100 --> 00:14:37,704
 No dia doze, uma multidão marchou até o Palácio do Catete.
 
 170
-00:14:37,190 --> 00:14:39,730
+00:14:37,704 --> 00:14:40,244
 No dia treze, a cidade explodiu.
 
 171
-00:14:39,730 --> 00:14:43,700
+00:14:40,244 --> 00:14:44,214
 Um jornal resumiu aquele domingo numa frase curta:
 
 172
-00:14:43,700 --> 00:14:45,288
+00:14:44,214 --> 00:14:45,802
 houve de tudo ontem.
 
 173
-00:14:45,788 --> 00:14:50,662
+00:14:46,302 --> 00:14:51,176
 Nos dias seguintes, a revolta se espalhou pelo centro e pelos bairros operários.
 
 174
-00:14:51,162 --> 00:14:59,759
+00:14:51,676 --> 00:15:00,273
 Os revoltosos viravam bondes, arrancavam trilhos e quebravam os lampiões, tantos que a revolta também ficou conhecida como Quebra-Lampiões.
 
 175
-00:15:00,258 --> 00:15:03,445
+00:15:00,772 --> 00:15:03,959
 No dia quatorze, a polícia já não dava conta.
 
 176
-00:15:03,445 --> 00:15:10,953
+00:15:03,959 --> 00:15:11,467
 O governo convocou tropas do Exército e da Marinha, e os bombeiros foram para as ruas apagar os incêndios.
 
 177
-00:15:11,454 --> 00:15:13,457
+00:15:11,968 --> 00:15:13,971
 Os alvos não eram aleatórios.
 
 178
-00:15:13,457 --> 00:15:19,742
+00:15:13,971 --> 00:15:20,256
 As companhias de bonde, várias delas de capital estrangeiro, tinham aumentado as passagens.
 
 179
-00:15:19,742 --> 00:15:22,643
+00:15:20,256 --> 00:15:23,157
 Os lampiões eram o símbolo da cidade nova.
 
 180
-00:15:22,643 --> 00:15:26,097
+00:15:23,157 --> 00:15:26,611
 As delegacias e os postos de saúde eram o governo.
 
 181
-00:15:26,097 --> 00:15:36,112
+00:15:26,611 --> 00:15:36,626
 E quem estava nas ruas eram estivadores, carroceiros, operários, ambulantes e desempregados, muitos deles expulsos dos cortiços pelo bota-abaixo.
 
 182
-00:15:36,611 --> 00:15:38,819
+00:15:37,126 --> 00:15:39,333
 Cada bairro tinha a sua revolta.
 
 183
-00:15:38,819 --> 00:15:41,165
+00:15:39,333 --> 00:15:41,679
 No centro, estudantes e caixeiros.
 
 184
-00:15:41,165 --> 00:15:44,960
+00:15:41,679 --> 00:15:45,474
 Na Gamboa e na Saúde, estivadores e operários do porto.
 
 185
-00:15:44,960 --> 00:15:50,755
+00:15:45,474 --> 00:15:51,269
 E nas esquinas, os capoeiras, que conheciam as ruas melhor do que qualquer policial.
 
 186
-00:15:51,254 --> 00:16:06,080
+00:15:51,768 --> 00:16:06,594
 No bairro da Saúde, perto do porto, as barricadas foram tão fortes que a região ganhou o apelido de Porto Arthur, uma referência a uma batalha que acontecia do outro lado do mundo, na guerra entre a Rússia e o Japão.
 
 187
-00:16:06,578 --> 00:16:10,849
+00:16:07,092 --> 00:16:11,363
 Ali, um dos líderes era um homem conhecido como Prata Preta.
 
 188
-00:16:11,349 --> 00:16:16,256
+00:16:11,863 --> 00:16:16,770
 E então, na noite do dia quatorze, a revolta tomou um rumo ainda mais perigoso.
 
 189
-00:16:21,356 --> 00:16:27,932
+00:16:21,870 --> 00:16:28,446
 Na Escola Militar da Praia Vermelha, um grupo de oficiais aproveitou o caos para tentar derrubar o presidente.
 
 190
-00:16:28,432 --> 00:16:30,608
+00:16:28,946 --> 00:16:31,122
 Eram cerca de trezentos alunos.
 
 191
-00:16:30,608 --> 00:16:39,872
+00:16:31,122 --> 00:16:40,386
 O general Silvestre Travassos depôs o comandante da escola, assumiu o controle e, ao lado do senador Lauro Sodré, preparou a marcha.
 
 192
-00:16:40,372 --> 00:16:45,897
+00:16:40,886 --> 00:16:46,411
 Já perto da meia-noite, os cadetes saíram armados em direção ao Palácio do Catete.
 
 193
-00:16:46,396 --> 00:16:57,728
+00:16:46,910 --> 00:16:58,243
 Na mesma hora, na Escola Militar de Realengo, outra tentativa de levante foi contida antes de começar pelo comandante da escola, o general Hermes da Fonseca.
 
 194
-00:16:57,728 --> 00:16:59,461
+00:16:58,243 --> 00:16:59,975
 Guarde esse nome também.
 
 195
-00:16:59,960 --> 00:17:05,577
+00:17:00,474 --> 00:17:06,091
 No caminho, na escuridão da Rua da Passagem, eles deram de cara com as tropas do governo.
 
 196
-00:17:06,076 --> 00:17:07,796
+00:17:06,590 --> 00:17:08,310
 O tiroteio durou pouco.
 
 197
-00:17:07,796 --> 00:17:14,823
+00:17:08,310 --> 00:17:15,337
 Os cadetes recuaram, o general foi ferido, e a tentativa de golpe terminou antes do amanhecer.
 
 198
-00:17:15,322 --> 00:17:22,715
+00:17:15,836 --> 00:17:23,229
 No Catete, conta-se que Rodrigues Alves recusou os conselhos para deixar o palácio e se abrigar num navio de guerra.
 
 199
-00:17:22,715 --> 00:17:24,564
+00:17:23,229 --> 00:17:25,078
 Passou a noite ali, à espera.
 
 200
-00:17:25,064 --> 00:17:28,404
+00:17:25,578 --> 00:17:28,918
 De manhã, a Escola Militar foi cercada e fechada.
 
 201
-00:17:28,404 --> 00:17:36,652
+00:17:28,918 --> 00:17:37,166
 Os cursos acabaram transferidos para Realengo, longe do palácio, e ela nunca mais voltaria a funcionar na Praia Vermelha.
 
 202
-00:17:37,152 --> 00:17:43,169
+00:17:37,666 --> 00:17:43,683
 Com os militares derrotados, a vacina, que tinha sido o estopim, já era quase um detalhe.
 
 203
-00:17:43,169 --> 00:17:47,495
+00:17:43,683 --> 00:17:48,009
 Mas, no bairro da Saúde, ainda havia quem não tivesse desistido.
 
 204
-00:17:52,595 --> 00:17:58,521
+00:17:53,109 --> 00:17:59,035
 O bairro da Saúde, perto do porto, de ruas estreitas e ladeiras, virou uma fortaleza.
 
 205
-00:17:58,521 --> 00:18:05,771
+00:17:59,035 --> 00:18:06,285
 As barricadas eram feitas de bondes virados, carroças, sacos de areia e pedras arrancadas do calçamento.
 
 206
-00:18:06,271 --> 00:18:12,848
+00:18:06,785 --> 00:18:13,503
 No alto de uma delas, os revoltosos exibiam uma peça de artilharia que assustava a polícia.
 
 207
-00:18:12,848 --> 00:18:15,016
+00:18:13,503 --> 00:18:15,718
 Afinal, que canhão era aquele?
 
 208
-00:18:15,016 --> 00:18:19,064
+00:18:15,718 --> 00:18:19,852
 Quando as tropas finalmente chegaram perto, descobriram:
 
 209
-00:18:19,064 --> 00:18:25,207
+00:18:19,852 --> 00:18:26,127
 era um poste de iluminação deitado sobre um carrinho de mão, apontado como um canhão.
 
 210
-00:18:25,708 --> 00:18:32,429
+00:18:26,627 --> 00:18:33,348
 O governo cercou o bairro por terra e posicionou navios da Marinha na baía, com os canhões virados para a Saúde.
 
 211
-00:18:32,928 --> 00:18:33,989
+00:18:33,847 --> 00:18:34,908
 E Prata Preta?
 
 212
-00:18:33,989 --> 00:18:38,686
+00:18:34,908 --> 00:18:39,605
 No dia dezessete de novembro, às nove da manhã, ele foi preso.
 
 213
-00:18:38,686 --> 00:18:44,065
+00:18:39,605 --> 00:18:44,984
 Seu nome verdadeiro era Horácio José da Silva, estivador e capoeirista.
 
 214
-00:18:44,065 --> 00:18:51,186
+00:18:44,984 --> 00:18:52,105
 Quando o pegaram, fora das trincheiras, ele carregava dois revólveres, uma faca e uma navalha.
 
 215
-00:18:51,687 --> 00:18:56,125
+00:18:52,606 --> 00:18:57,044
 Com a queda de Porto Arthur, a revolta chegou ao fim.
 
 216
-00:18:56,125 --> 00:18:58,637
+00:18:57,044 --> 00:18:59,556
 A punição estava só começando.
 
 217
-00:19:03,736 --> 00:19:08,006
+00:19:04,655 --> 00:19:08,925
 No dia dezesseis de novembro, o governo decretou estado de sítio.
 
 218
-00:19:08,006 --> 00:19:11,422
+00:19:08,925 --> 00:19:12,341
 No mesmo dia, suspendeu a obrigatoriedade da vacina.
 
 219
-00:19:11,922 --> 00:19:13,508
+00:19:12,841 --> 00:19:14,348
 Mas a repressão continuou.
 
 220
-00:19:14,522 --> 00:19:23,921
+00:19:15,441 --> 00:19:24,840
 A polícia passou dias fazendo batidas nos bairros pobres, prendendo não só revoltosos, mas desempregados, ambulantes e qualquer um considerado suspeito.
 
 221
-00:19:24,420 --> 00:19:26,997
+00:19:25,339 --> 00:19:27,916
 Muitos dos presos nunca foram julgados.
 
 222
-00:19:26,997 --> 00:19:32,612
+00:19:27,916 --> 00:19:33,531
 Eram levados para a Ilha das Cobras sem processo, e de lá, para os porões dos navios.
 
 223
-00:19:33,112 --> 00:19:40,567
+00:19:34,031 --> 00:19:41,486
 O saldo oficial foi de trinta mortos, cento e dez feridos e novecentos e quarenta e cinco presos na Ilha das Cobras.
 
 224
-00:19:41,068 --> 00:19:45,499
+00:19:41,987 --> 00:19:46,418
 E como quatrocentas e sessenta e uma pessoas foram parar no Acre?
 
 225
-00:19:45,499 --> 00:19:52,181
+00:19:46,418 --> 00:19:53,100
 Foram colocadas em navios e mandadas para lá, a milhares de quilômetros, na fronteira da Amazônia.
 
 226
-00:19:52,681 --> 00:19:55,953
+00:19:53,600 --> 00:19:56,872
 Boa parte deles foi embarcada no navio Itaipava.
 
 227
-00:19:55,953 --> 00:20:01,814
+00:19:56,872 --> 00:20:02,733
 No Acre, foram largados nos seringais e obrigados a trabalhar na extração da borracha.
 
 228
-00:20:01,814 --> 00:20:06,722
+00:20:02,733 --> 00:20:07,641
 Não por acaso, historiadores chamariam esse destino de Sibéria tropical.
 
 229
-00:20:07,221 --> 00:20:10,925
+00:20:08,140 --> 00:20:12,468
 Prata Preta estava entre os mandados para o Acre.
 
 230
-00:20:10,925 --> 00:20:14,857
+00:20:12,468 --> 00:20:17,060
 Do que aconteceu com ele depois, quase nada se sabe.
 
 231
-00:20:15,357 --> 00:20:22,072
+00:20:17,560 --> 00:20:24,275
 Já os cadetes da Escola Militar, e o próprio Lauro Sodré, acabaram anistiados pouco tempo depois.
 
 232
-00:20:22,572 --> 00:20:30,082
+00:20:24,775 --> 00:20:32,285
 A história de como o Acre virou brasileiro, aliás, comprado da Bolívia um ano antes, também dava um vídeo inteiro.
 
 233
-00:20:30,082 --> 00:20:33,244
+00:20:32,285 --> 00:20:35,447
 Se você quer esse, escreve Acre nos comentários.
 
 234
-00:20:33,744 --> 00:20:37,605
+00:20:35,947 --> 00:20:39,808
 Quatro anos depois, a cidade ia ter outra chance de escolher.
 
 235
-00:20:42,705 --> 00:20:44,294
+00:20:44,908 --> 00:20:46,497
 Mil novecentos e oito.
 
 236
-00:20:44,294 --> 00:20:47,327
+00:20:46,497 --> 00:20:49,530
 E o que aconteceu quando a varíola voltou?
 
 237
-00:20:47,327 --> 00:20:55,488
+00:20:49,530 --> 00:20:57,691
 Uma nova epidemia atingiu o Rio de Janeiro, e a estatística oficial registrou mais de nove mil mortes na capital.
 
 238
-00:20:55,987 --> 00:20:57,992
+00:20:58,190 --> 00:21:00,195
 E as filas se formaram sozinhas.
 
 239
-00:20:57,992 --> 00:21:02,191
+00:21:00,195 --> 00:21:04,394
 Sem lei e sem polícia, a população procurou os postos de vacinação.
 
 240
-00:21:02,691 --> 00:21:05,506
+00:21:04,894 --> 00:21:07,709
 Oswaldo Cruz viveu para ver essa virada.
 
 241
-00:21:05,506 --> 00:21:15,501
+00:21:07,709 --> 00:21:17,704
 Em mil novecentos e sete, a campanha contra a febre amarela rendeu a ele uma medalha de ouro num congresso internacional de higiene em Berlim.
 
 242
-00:21:15,501 --> 00:21:23,103
+00:21:17,704 --> 00:21:25,306
 O laboratório de Manguinhos ganhou o nome dele e virou um dos centros de pesquisa mais importantes do mundo.
 
 243
-00:21:23,103 --> 00:21:28,453
+00:21:25,306 --> 00:21:30,656
 Ele morreu em mil novecentos e dezessete, com apenas quarenta e quatro anos.
 
 244
-00:21:28,951 --> 00:21:32,599
+00:21:31,154 --> 00:21:34,802
 A varíola continuou circulando no Brasil por décadas.
 
 245
-00:21:32,599 --> 00:21:37,418
+00:21:34,802 --> 00:21:39,621
 O último caso no país foi registrado em mil novecentos e setenta e um.
 
 246
-00:21:37,418 --> 00:21:44,440
+00:21:39,621 --> 00:21:46,643
 E em mil novecentos e oitenta, a Organização Mundial da Saúde declarou a doença erradicada do planeta.
 
 247
-00:21:44,440 --> 00:21:50,085
+00:21:46,643 --> 00:21:52,288
 Até hoje, é a única doença humana eliminada da Terra, e isso foi feito com vacina.
 
 248
-00:21:50,585 --> 00:21:54,361
+00:21:52,788 --> 00:21:56,564
 Então, a revolta foi mesmo só por causa de uma agulha?
 
 249
-00:21:54,361 --> 00:22:02,334
+00:21:56,564 --> 00:22:04,537
 Para os moradores dos cortiços, a vacina chegou junto com o despejo, o aluguel caro, a multa e a polícia na porta.
 
 250
-00:22:02,334 --> 00:22:09,257
+00:22:04,537 --> 00:22:11,460
 Não é difícil entender por que, para muitos deles, ela parecia mais uma agressão do que um remédio.
 
 251
-00:22:09,758 --> 00:22:13,058
+00:22:11,961 --> 00:22:15,261
 A Revolta da Vacina não foi só sobre uma agulha.
 
 252
-00:22:13,058 --> 00:22:21,309
+00:22:15,261 --> 00:22:23,512
 Foi sobre uma cidade que mudou rápido demais, e sobre um povo que sentiu que essa mudança estava sendo feita contra ele.
 
 253
-00:22:26,410 --> 00:22:31,212
+00:22:28,613 --> 00:22:33,415
 Hoje, quem anda pelo centro do Rio ainda passa por cima dessa história.
 
 254
-00:22:31,212 --> 00:22:35,811
+00:22:33,415 --> 00:22:38,014
 A Avenida Central virou Avenida Rio Branco em mil novecentos e doze.
 
 255
-00:22:35,811 --> 00:22:41,966
+00:22:38,014 --> 00:22:44,169
 E, na ponta dela, o Theatro Municipal, inaugurado em mil novecentos e nove, continua de pé.
 
 256
-00:22:42,466 --> 00:22:48,088
+00:22:44,669 --> 00:22:50,291
 Em Manguinhos, o pequeno laboratório de Oswaldo Cruz virou a Fundação Oswaldo Cruz, a Fiocruz.
 
 257
-00:22:48,088 --> 00:22:51,797
+00:22:50,291 --> 00:22:54,000
 O castelo mourisco que ele mandou construir lá ainda é a sede.
 
 258
-00:22:52,296 --> 00:23:01,732
+00:22:54,499 --> 00:23:03,935
 O Morro da Favella, onde se instalaram os soldados de Canudos e muita gente expulsa dos cortiços, hoje se chama Morro da Providência.
 
 259
-00:23:01,732 --> 00:23:06,841
+00:23:03,935 --> 00:23:09,044
 É considerado a primeira favela do Brasil, e deu nome a todas as outras.
 
 260
-00:23:07,341 --> 00:23:12,514
+00:23:09,544 --> 00:23:14,717
 E aquele general que segurou o levante em Realengo, Hermes da Fonseca?
 
 261
-00:23:12,514 --> 00:23:16,874
+00:23:14,717 --> 00:23:19,077
 Em mil novecentos e dez, ele virou presidente da República.
 
 262
-00:23:17,373 --> 00:23:24,872
+00:23:19,576 --> 00:23:27,075
 Barata Ribeiro, o prefeito do Cabeça de Porco, virou nome de uma das ruas mais movimentadas de Copacabana.
 
 263
-00:23:24,872 --> 00:23:36,898
+00:23:27,075 --> 00:23:39,101
 E Prata Preta, o homem da barricada, dá nome, desde dois mil e quatro, cem anos depois da revolta, a um bloco de carnaval que desfila pelas ladeiras da Gamboa e da Saúde.
 
 264
-00:23:37,399 --> 00:23:40,729
+00:23:39,602 --> 00:23:42,932
 Mais de cem anos depois, a pergunta continua no ar:
 
 265
-00:23:40,729 --> 00:23:47,064
+00:23:42,932 --> 00:23:49,267
 como convencer uma população inteira a confiar na ciência, quando ela não confia em quem governa?
 
 266
-00:23:47,563 --> 00:23:51,020
+00:23:49,766 --> 00:23:53,223
 Rio de Janeiro, novembro de mil novecentos e quatro.
 
 267
-00:23:51,020 --> 00:23:57,070
+00:23:53,223 --> 00:23:59,273
 Lampiões quebrados, bondes em chamas, uma cidade inteira no escuro por causa de uma vacina.
 
 268
-00:23:57,569 --> 00:23:59,435
+00:23:59,772 --> 00:24:01,638
 A revolta durou seis dias.
 
 269
-00:23:59,435 --> 00:24:02,521
+00:24:01,638 --> 00:24:04,724
 A varíola, quase mais setenta anos no país.
 
 270
-00:24:02,521 --> 00:24:05,105
+00:24:04,724 --> 00:24:07,308
 E, no fim, quem venceu foi a vacina.
 
 271
-00:24:05,105 --> 00:24:10,776
+00:24:07,308 --> 00:24:12,979
 Essa foi a história da Revolta da Vacina, do lampião quebrado à fila da vacina.
 
 272
-00:24:11,275 --> 00:24:15,804
+00:24:13,478 --> 00:24:18,939
 Se você chegou até aqui, deixa o seu like e se inscreve no Curva de Nível.
 
 273
-00:24:15,804 --> 00:24:24,740
+00:24:18,939 --> 00:24:29,715
 Se alguém da sua família morava no Rio naquela época, ou se você mora hoje na Saúde, na Gamboa ou na Providência, conta pra gente nos comentários.
 
 274
-00:24:24,740 --> 00:24:28,596
+00:24:29,715 --> 00:24:34,364
 E comenta qual história você quer ver contada do começo ao fim.
 
 275
-00:24:28,596 --> 00:24:30,309
+00:24:34,364 --> 00:24:36,431
 A próxima já está a caminho.

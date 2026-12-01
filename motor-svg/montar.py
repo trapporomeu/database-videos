@@ -17,14 +17,15 @@ def _tem_rubberband():
     except Exception:return False
 # NIVELAR (padrão ligado): o Voicebox não fala sempre igual — medido na Revolta v2 (126 blocos): velocidade de 4,5 a 9,9
 # sílabas/s entre blocos (2,2x). Correção LIMPA (v2, 01/12/2026): (1) cada bloco é acelerado/freado até a velocidade
-# mediana do vídeo, no máximo ±12 % (ignora diferença < 4 %), numa passada só junto com o RITMO; (2) loudnorm -18 LUFS por
+# mediana do vídeo, SEM limite prático (trava 0,6x–1,7x só contra medição errada; ignora diferença < 4 %), numa passada só
+# junto com o RITMO, com atempo — ouvido em 01/12/2026: até 1,59x continua natural; (2) loudnorm -18 LUFS por
 # bloco. A 1ª versão usava dynaudnorm + compressor + gate e limite de ±25 %: a voz ficou "estranha, não limpa" (portão
-# cortando o fim das palavras, nivelador bombeando, esticada demais) — NÃO voltar a usar. Bloco que precisa de mais que
-# ±12 %: gerar de novo no Voicebox. ESTICAR: "atempo" (padrão, escolhido por ouvido em 01/12/2026) ou "rubberband" ("esticar" no blocos-<tema>.json).
+# cortando o fim das palavras, nivelador bombeando, esticada demais com rubberband) — NÃO voltar a usar. ESTICAR: "atempo" (padrão, escolhido por ouvido em 01/12/2026) ou "rubberband" ("esticar" no blocos-<tema>.json).
 # Desligar a correção: "nivelar": false ou --sem-nivelar.
 NIVELAR=True
 ESTICAR='atempo'
-LIMITE_VEL=0.12
+LIMITE_VEL=0.12   # (histórico) só usado para avisar; a correção vai até VEL_MIN..VEL_MAX
+VEL_MIN,VEL_MAX=0.6,1.7   # trava de segurança contra medição errada; o pior bloco real da Revolta pede 1,59x
 FILTRO_NIVEL='loudnorm=I=-18:TP=-2:LRA=7'
 def silabas(t):return max(1,len(re.findall(r"[aeiouáéíóúâêôãõàü]+",t.lower())))
 def tempo_falando(p):
@@ -38,10 +39,10 @@ def fatores_velocidade(itens):
     if len(v)<3:return {n:1.0 for n in v}
     alvo=float(np.median(list(v.values())));out={}
     for n,x in v.items():
-        f=alvo/x;out[n]=1.0 if abs(f-1)<.04 else float(np.clip(f,1-LIMITE_VEL,1+LIMITE_VEL))
+        f=alvo/x;out[n]=1.0 if abs(f-1)<.04 else float(np.clip(f,VEL_MIN,VEL_MAX))
     mud=sorted(((abs(f-1),n,f) for n,f in out.items()),reverse=True)[:5]
-    lim=[n for n,x in v.items() if abs(alvo/x-1)>LIMITE_VEL]
-    if lim:print('blocos fora do limite (gere de novo no Voicebox):',', '.join(lim))
+    lim=[n for n,x in v.items() if not VEL_MIN<=alvo/x<=VEL_MAX]
+    if lim:print('blocos fora da trava de segurança (confira a medição ou gere de novo):',', '.join(lim))
     print(f'velocidade da voz: mediana {alvo:.1f} sílabas/s; {sum(1 for f in out.values() if f!=1)} de {len(out)} blocos ajustados'
           +(' (maiores: '+', '.join(f'{n} x{f:.2f}' for _,n,f in mud)+')' if mud else ''))
     return out
@@ -104,7 +105,7 @@ def main(arq,ritmo=None,nivelar=None):
         pronto=[os.path.join('narracao',nome+x) for x in ('.mp3','.wav','.m4a') if os.path.exists(os.path.join('narracao',nome+x))]
         import hashlib;h=hashlib.md5(b['texto'].encode()).hexdigest()[:12]
         tempo=RITMO*FAT.get(nome,1.0)
-        wav=os.path.join('_tts',(nome+(f'_t{tempo:.3f}' if tempo!=1.0 else '')+('_n2' if NIVELAR else '')+('_rb' if ESTICAR=='rubberband' else '_at') if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
+        wav=os.path.join('_tts',(nome+(f'_t{tempo:.3f}' if tempo!=1.0 else '')+('_n3' if NIVELAR else '')+('_rb' if ESTICAR=='rubberband' else '_at') if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
         if pronto and (not os.path.exists(wav) or os.path.getmtime(wav)<os.path.getmtime(pronto[0])): to_wav(pronto[0],wav,grave=False,tempo=tempo)
         elif not os.path.exists(wav):
             raw=os.path.join('_tts','t'+h+'_raw.wav');piper(b['texto'],raw);to_wav(raw,wav)
