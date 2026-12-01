@@ -2,3 +2,6 @@
 # voz exportada do Voicebox (pessoal)
 *.zip
 Adam-Narrador*
+
+# respostas guardadas pelo Claude quando ele não tem memória (pessoal)
+respostas-do-romeu.md

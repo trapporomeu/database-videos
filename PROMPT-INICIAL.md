@@ -42,26 +42,43 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
       - **Qwen3-TTS 1.7B** — o motor da minha voz clonada (obrigatório);
       - **Kokoro 82M** — vozes prontas em português (Dora, Alex, Santa), reserva sem clonagem;
       - **Whisper** (transcrição) — usado pelo botão Transcrever;
-      - **aceleração NVIDIA (CUDA)** em Configurações › GPU, se o PC tiver placa NVIDIA (~3 GB). Se depois disso o servidor mostrar
+      - **aceleração NVIDIA (CUDA)** em Configurações › GPU — **só se eu disser que sim** (pergunta geral da seção 2; ~3 GB). Se depois disso o servidor mostrar
         "Server startup failed", renomeie `%APPDATA%\sh.voicebox.app\backends\cuda` para `cuda-quebrado`, reabra e baixe de novo
         (ou atualize o driver NVIDIA); sem placa, fica no processador.
         **Placas GTX 10xx ou mais antigas (ex.: a GTX 1060 do Romeu) não funcionam**: o log diz "sm_61 is not compatible" (o pacote só
         aceita sm_75+, RTX 20 em diante). Nesse caso não baixe o CUDA: use Configurações › GPU › Mudar para CPU. No processador, o
         Qwen 1.7B leva ~5 min para 26 s de fala (~11× o tempo real): gere a narração por capítulo ou deixe rodando enquanto faz os planos.
-   d. **Importe a minha voz:** se `GET http://127.0.0.1:17493/profiles` não listar **"Adam Narrador"**, me peça o arquivo
-      **`profile-adam-narrador.voicebox.zip`** (fica no meu PC em `database-videos\vozes\`; se não estiver lá, eu te passo. Ele NÃO vai para o repositório público). Importe pela API se o servidor tiver rota de importação
-      (veja `http://127.0.0.1:17493/docs`); senão, no Voicebox, clique em **Vozes › Importar voz** e escolha o zip. Sem controle do
-      computador, me diga exatamente onde clicar. Confira: idioma Portuguese, motor Qwen3-TTS 1.7B.
-   e. **Teste:** gere uma frase curta com o perfil "Adam Narrador" (`voicebox_speak` ou `python motor-svg/voz_voicebox.py`) e me mande
-      para eu ouvir antes de narrar o vídeo inteiro.
+   d. **Pergunte qual voz usar** (logo depois de instalar/encontrar o Voicebox; é uma pergunta geral, veja a seção 2), com 3 opções:
+      1. **Uma voz padrão do Voicebox** — liste as vozes prontas em português que existirem (ex.: Kokoro Dora, Alex, Santa) e eu escolho;
+      2. **Vou criar ainda — não gere a voz** — faça todo o resto (narração escrita, planos, montagem com a voz provisória Piper só para os
+         tempos) e pare antes da narração final; me avise que falta a voz;
+      3. **Digitar qual voz usar** — eu digito o nome de um perfil que já existe no Voicebox (confira em `GET http://127.0.0.1:17493/profiles`).
+      Não importe nenhum arquivo de voz por conta própria.
+   e. **Teste:** gere uma frase curta com a voz escolhida e me mande para eu ouvir antes de narrar o vídeo inteiro. A narração completa sai
+      com `motor-svg\gerar-voz.bat` (duplo clique, Voicebox aberto; usa `voz_voicebox.ps1`, sem Python; log em `voz-log.txt`). Para outra
+      voz, rode `voz_voicebox.ps1 -Perfil "<nome>"`. Transcreva alguns trechos prontos para conferir se a fala bate com o texto.
 5. Confirme para mim em 2–3 linhas que leu o repositório (diga quantas peças tem a biblioteca e quais são as etapas do PROMPT-MESTRE)
-   e como ficou o Voicebox (achou, instalou, modelos, perfil importado ou não).
+   e como ficou o Voicebox (achou, instalou, modelos, qual voz vai usar).
 
-## 2. Antes de produzir, me pergunte (e espere a resposta)
-Tema e recorte · duração (com a voz Adam Narrador: 10 min ≈ 1.550 palavras; 25 min ≈ 3.900; 30 min ≈ 4.600) · voz (padrão: **minha voz "Adam Narrador" no
-Voicebox**, motor Qwen3-TTS 1.7B; ou provisória Piper se não houver Voicebox) · trilha (pad provisório, faixa minha ou nenhuma) ·
-efeitos sonoros (sim/não — lista em `EFEITOS-SONOROS.md`) ·
-legendas (só .srt separado, que é o padrão, ou queimadas) · se já tenho fotos/referências para as peças sob medida.
+## 2. Perguntas e memória (antes de produzir; espere as respostas)
+- **O que você não souber, pergunte.** Não adivinhe. Use perguntas de múltipla escolha quando der (sempre com espaço para eu digitar).
+- **Consulte a memória antes de perguntar**: a memória do Claude desta conta (ou, se você não tiver memória, o arquivo local
+  `respostas-do-romeu.md` na raiz da pasta — ele está no `.gitignore` e não vai para o GitHub). Só pergunte o que não estiver salvo
+  ou o que estiver marcado "perguntar de novo".
+- **Guarde cada resposta assim que receber:**
+  - resposta **geral** (vale para todos os vídeos — ex.: "não instale o CUDA", "use a voz X") → guarde como regra fixa e não pergunte mais;
+  - resposta **específica de um vídeo** (ex.: tema, duração, algo só deste vídeo) → guarde também, com o nome do vídeo e a observação
+    **"vale só para este vídeo — pergunte de novo no próximo"**.
+- **Primeira vez** (memória vazia): faça todas as perguntas abaixo. **Nas próximas**, só as do vídeo e as gerais que ainda faltarem.
+
+**Perguntas gerais (uma vez só):** qual voz usar (as 3 opções do passo 1.4.d) · instalar a aceleração NVIDIA (CUDA) ou ficar no
+processador · trilha padrão (pad provisório, faixa minha ou nenhuma) · efeitos sonoros (sim/não — lista em `EFEITOS-SONOROS.md`).
+
+**Perguntas de cada vídeo:** tema e recorte · duração (≈ 155 palavras por minuto com a voz Adam; meça a voz escolhida no 1º capítulo) ·
+se tenho fotos/referências para as peças sob medida · se há algo especial só neste vídeo.
+
+Não pergunte sobre legenda: **nunca há legenda na tela** (só as chamadas de palavra-chave de vez em quando e as perguntas da abertura);
+o `.srt` sai sempre como arquivo separado.
 
 ## 3. Regras que não mudam
 - Estilo: documentário ilustrado 2D no padrão medido no banco (referência de estilo: canal Cartógrafo). **Fidelidade de estilo,
@@ -88,7 +105,8 @@ pesquisa + narração em blocos → `pecas-<tema>.js` → `gerar_<tema>.py` → 
 `thumb-<tema>.json` → `python thumbnail.py thumb-<tema>.json` (3 thumbnails + mosaico) →
 servidor local (`python -m http.server 8765` em `motor-svg`) → `verifica_direcao.py` e `analise/mistura.py` →
 confira 10–15 quadros → `python render.py --workers 4 --jpg --audio narracao.wav --saida <tema>.mp4`.
-Voz definitiva no meu PC: com o Voicebox aberto, `python voz_voicebox.py --perfil "Adam Narrador" --motor qwen` e rode `montar.py`
+Voz definitiva no meu PC (só se a resposta sobre a voz não for "não gere"): copie `narracao.txt` para `motor-svg`, dê duplo clique
+em `gerar-voz.bat` com o Voicebox aberto (ou `voz_voicebox.ps1 -Perfil "<voz escolhida>"`), os áudios saem em `motor-svg/narracao/`; rode `montar.py`
 de novo antes de gravar. Efeitos sonoros: escolha na `EFEITOS-SONOROS.md` (cada som tem a peça do motor que o pede e o volume).
 Vídeos longos: gere a narração e os planos capítulo por capítulo; mostre-me a narração antes de montar os planos.
 
@@ -106,8 +124,6 @@ Tema: <TEMA>
 ## Observações para mim (Romeu)
 - O repositório é **público**: qualquer Claude consegue ler. Para ele **enviar** mudanças, precisa de acesso de escrita
   (no Claude Code: `gh auth login` com a sua conta, ou deixe ele gerar o .zip e suba você).
-- **`profile-adam-narrador.voicebox.zip`** (sua voz exportada do Voicebox) é seu: fica em `database-videos\vozes\` (o Git ignora arquivos .zip, então não sobe), e só entregue a um Claude
-  rodando no seu PC. Quem tiver o zip consegue falar com a sua voz.
 - O Voicebox roda no seu computador (`127.0.0.1:17493`): só um Claude rodando no seu PC (Claude Code, ou o app Claude com o MCP
   instalado por `instaladores/instalar-mcp-voicebox.bat`) consegue usá-lo. Um Claude na nuvem usa a voz provisória.
 - Não coloque senhas, tokens ou chaves no repositório.

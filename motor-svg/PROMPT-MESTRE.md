@@ -12,17 +12,16 @@ Ele liga as quatro partes do sistema:
 
 ---
 
-## Passo 0 — perguntas antes de começar (sempre)
-Antes de produzir qualquer coisa, pergunte e espere a resposta:
-1. **Tema** e recorte (período, lugar, ponto de vista).
-2. **Duração** (com a voz Adam Narrador: 10 min ≈ 1.550 palavras · 25 min ≈ 3.900 · 30 min ≈ 4.600).
-3. **Voz**: padrão = **"Adam Narrador"** (a voz do Romeu no Voicebox, motor Qwen3-TTS 1.7B). Outras opções: Voicebox no computador (grátis; qual perfil? voz clonada só da SUA voz ou de quem autorizou com amostra nova — nunca
-   voz tirada de vídeo de outro canal; ou voz integrada), provisória (Piper), ElevenLabs (créditos? uso comercial exige plano pago)
-   ou gravação própria. Detalhes em `PROMPT-NARRACAO.md` › Voz definitiva.
-4. **Trilha**: pad sintético provisório, faixa própria (arquivo) ou sem trilha. **Efeitos sonoros**: sim/não (se sim, use
-   `EFEITOS-SONOROS.md` / `efeitos-sonoros.json`: 1 ambiente por cena, 1–2 sons pontuais por plano, licença de cada arquivo anotada).
-5. **Legendas**: só `.srt` separado (padrão — a referência não usa legenda corrida na tela) ou queimadas no vídeo.
-6. Se já existem **peças sob medida** (prédios, veículos, uniformes) ou fotos de referência para elas.
+## Passo 0 — perguntas e memória (sempre, antes de produzir)
+O que você não souber, **pergunte** e espere a resposta. Antes, **consulte a memória** (memória do Claude, ou `respostas-do-romeu.md`
+local se não houver memória) e pergunte só o que faltar. Guarde cada resposta: as **gerais** como regra fixa; as **de um vídeo só**
+com a nota "vale só para este vídeo — pergunte de novo no próximo". Na primeira vez, faça todas; depois, só as do vídeo.
+Gerais (uma vez): **voz** (voz padrão do Voicebox · "vou criar ainda, não gere a voz" · digitar o nome de um perfil — voz clonada só da
+voz do Romeu ou de quem autorizou com amostra nova, nunca voz tirada de outro canal) · **aceleração NVIDIA (CUDA)** sim/não ·
+**trilha** padrão (pad provisório, faixa própria ou nenhuma) · **efeitos sonoros** sim/não (`EFEITOS-SONOROS.md`).
+De cada vídeo: **tema** e recorte · **duração** (≈ 155 palavras/min com a voz Adam; meça a voz escolhida no 1º capítulo) ·
+**peças sob medida**/fotos de referência · algo especial só deste vídeo.
+Legenda não se pergunta: nunca há legenda na tela (só chamadas e perguntas da abertura); o `.srt` sai sempre separado.
 
 ## Passo 1 — pesquisa e narração
 Siga `motor-svg/PROMPT-NARRACAO.md`. Entregue: narração em blocos, fontes de cada fato, lista de 4–5 perguntas-gancho (e onde cada uma é respondida), ~15 chamadas

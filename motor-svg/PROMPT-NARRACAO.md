@@ -78,12 +78,12 @@ GTX 10xx (como a GTX 1060 do PC do Romeu) dá "sm_61 is not compatible" no log, 
 Qwen 1.7B: 25 min de narração ≈ 4–5 h; gere por capítulo com `--de/--ate` ou deixe rodando à noite). Se o servidor aparecer "Offline",
 feche TODAS as janelas do Voicebox e abra uma só (duas janelas brigam pela porta 17493).
 
-*Computador novo:* se não houver Voicebox, instale do site oficial, baixe Qwen3-TTS 1.7B, Kokoro 82M, Whisper e (com NVIDIA) a
-aceleração CUDA, e importe o perfil em Vozes › Importar voz com o `profile-adam-narrador.voicebox.zip` que o Romeu fornece (passo 4 do `PROMPT-INICIAL.md`).
-O zip nunca vai para o repositório.
+*Computador novo:* se não houver Voicebox, instale do site oficial e baixe Qwen3-TTS 1.7B, Kokoro 82M e Whisper (CUDA só se o Romeu
+disser que sim). Depois **pergunte qual voz usar** (voz padrão do Voicebox · "vou criar ainda, não gere a voz" · digitar o nome de um
+perfil) e guarde a resposta na memória (passo 1.4.d e seção 2 do `PROMPT-INICIAL.md`). Não importe arquivo de voz por conta própria.
 
-*Perfil padrão do canal:* **"Adam Narrador"** (voz do Romeu), motor `qwen` (Qwen3-TTS 1.7B), idioma pt:
-`python voz_voicebox.py --perfil "Adam Narrador" --motor qwen`.
+*Gerar a narração:* `gerar-voz.bat` (duplo clique, Voicebox aberto) ou `powershell -ExecutionPolicy Bypass -File voz_voicebox.ps1
+-Perfil "<voz escolhida>"` — lê `narracao.txt`, salva `narracao/b001.wav…`, pula os prontos e escreve o andamento em `voz-log.txt`.
 
 *Voz (regra do canal):* só clonar a SUA voz ou a de alguém que gravou uma amostra nova para isso e autorizou por escrito.
 Nunca clonar voz tirada de vídeo de outro canal ou narrador (nem do Cartógrafo). Alternativas sem clonagem: vozes integradas
