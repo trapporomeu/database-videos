@@ -17,6 +17,12 @@ Escreva a narração de um documentário ilustrado sobre **<TEMA>**, em portugu�
   **184 palavras/min** (rápida demais; as pausas já eram do tamanho certo). Por isso o `montar.py` desacelera a voz pronta sem
   mudar o tom: ponha `"ritmo": 0.85` no `blocos-<tema>.json` (ou `--ritmo 0.85`). 0,85 ≈ 156 palavras/min; 0,90 ≈ 166.
   Com outra voz, meça no capítulo I (palavras ÷ minutos de fala) e escolha o ritmo que deixe em ~155.
+  **Voz desigual entre blocos** (Voicebox gera cada bloco de um jeito): medido na Revolta v2, a velocidade variava de 4,5 a
+  9,9 sílabas/s entre blocos e o fim das frases caía ~4 dB. O `montar.py` agora **nivela sozinho** (padrão ligado):
+  iguala a velocidade de cada bloco à mediana do vídeo (até ±20–25 %), passa um nivelador de fala e deixa cada bloco em
+  -18 LUFS. Ele imprime quais blocos mais mexeu; se um bloco ainda soar estranho (x1,25 ou x0,80 = limite), **gere esse
+  bloco de novo** no Voicebox. Para gerar mais uniforme: mesma amostra de voz e mesma semente (seed) em todos os blocos,
+  blocos de 1–3 frases, sem bloco de uma palavra só, e evitar "!"/"?" em excesso. Desligar: `"nivelar": false`.
   Conte **~133 palavras por minuto de vídeo** (como a referência): 10 min ≈ 1.330 · 25 min ≈ 3.300 · 30 min ≈ 4.000.
   Gere o capítulo I com a voz, meça a duração e ajuste o resto.
 - **Estrutura** (molde medido nos 4 vídeos de referência — detalhes e números em `estrutura-narrativa-medida.json`):

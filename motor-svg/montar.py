@@ -15,10 +15,38 @@ RITMO=1.0
 def _tem_rubberband():
     try:return 'rubberband' in subprocess.run(['ffmpeg','-hide_banner','-filters'],capture_output=True,text=True).stdout
     except Exception:return False
-def to_wav(src,dst,grave=True):
+# NIVELAR (padrão ligado): o Voicebox não fala sempre igual — medido na Revolta v2 (126 blocos): velocidade de 4,5 a 9,9
+# sílabas/s entre blocos (2,2x) e, dentro do bloco, o volume varia ~7 dB e o fim da frase cai ~4 dB. O volume MÉDIO de cada
+# bloco já era igual (±0,5 dB). Correção: (1) cada bloco é acelerado/freado até a velocidade mediana do vídeo (limite ±20/25 %,
+# ignora diferença < 4 %), depois aplica o RITMO; (2) nivelador de fala (dynaudnorm + compressor leve + gate nas pausas) e
+# loudnorm -18 LUFS por bloco. Resultado medido: faixa p10–p90 de velocidade 25 % -> 8 %; volume dentro do bloco 7,2 -> 5,1 dB;
+# queda no fim da frase -4,0 -> -1,3 dB. Desligar: "nivelar": false no blocos-<tema>.json ou --sem-nivelar.
+NIVELAR=True
+FILTRO_NIVEL='dynaudnorm=f=150:g=7:p=0.9:m=10,acompressor=threshold=-22dB:ratio=3:attack=8:release=200:makeup=2,agate=threshold=0.02:ratio=3:range=0.1:attack=3:release=150'
+def silabas(t):return max(1,len(re.findall(r"[aeiouáéíóúâêôãõàü]+",t.lower())))
+def tempo_falando(p):
+    # segundos em que a voz está soando (sem os silêncios), lendo qualquer formato pelo ffmpeg
+    sr=16000;raw=subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(sr),'-f','f32le','-'],capture_output=True).stdout
+    a=np.frombuffer(raw,np.float32);w=int(sr*.02)
+    e=np.sqrt(np.convolve(a**2,np.ones(w)/w,'same'));return max(.3,(e>max(e.max()*.06,1e-3)).sum()/sr)
+def fatores_velocidade(itens):
+    """itens: [(nome, arquivo, texto)] -> {nome: fator}; fator<1 = desacelera (bloco rápido demais)."""
+    v={n:silabas(t)/tempo_falando(a) for n,a,t in itens}
+    if len(v)<3:return {n:1.0 for n in v}
+    alvo=float(np.median(list(v.values())));out={}
+    for n,x in v.items():
+        f=alvo/x;out[n]=1.0 if abs(f-1)<.04 else float(np.clip(f,.8,1.25))
+    mud=sorted(((abs(f-1),n,f) for n,f in out.items()),reverse=True)[:5]
+    print(f'velocidade da voz: mediana {alvo:.1f} sílabas/s; {sum(1 for f in out.values() if f!=1)} de {len(out)} blocos ajustados'
+          +(' (maiores: '+', '.join(f'{n} x{f:.2f}' for _,n,f in mud)+')' if mud else ''))
+    return out
+def to_wav(src,dst,grave=True,tempo=None):
+    tempo=RITMO if tempo is None else tempo
     lento=''
-    if not grave and abs(RITMO-1)>1e-3:lento=(f',rubberband=tempo={RITMO}:transients=smooth:formant=preserved' if _tem_rubberband() else f',atempo={RITMO}')
-    af='asetrate=16000*0.92,aresample=48000,atempo=1.087,highpass=f=70,lowpass=f=7600,acompressor=threshold=-20dB:ratio=3' if grave else 'aresample=48000'+lento
+    if not grave and abs(tempo-1)>1e-3:lento=(f',rubberband=tempo={tempo:.4f}:transients=smooth:formant=preserved' if _tem_rubberband() else f',atempo={tempo:.4f}')
+    nivel=(','+FILTRO_NIVEL) if (not grave and NIVELAR) else ''
+    fim=',loudnorm=I=-18:TP=-2:LRA=5' if (not grave and NIVELAR) else ''
+    af='asetrate=16000*0.92,aresample=48000,atempo=1.087,highpass=f=70,lowpass=f=7600,acompressor=threshold=-20dB:ratio=3' if grave else 'aresample=48000'+nivel+lento+fim
     subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-af',af,'-ac','1','-ar',str(SR),dst],check=True)
 def silencio(s): return np.zeros(int(s*SR),np.float32)
 def ler(p):
@@ -40,14 +68,21 @@ def musica(T,seed=1):
     k=int(SR*0.004);c=np.cumsum(np.concatenate([[0],out]));out=((c[k:]-c[:-k])/k).astype(np.float32);out=np.pad(out,(k//2,n-len(out)-k//2))
     t=np.arange(n,dtype=np.float32)/SR
     return out*(1+.15*np.sin(2*np.pi*t/9))
-def main(arq,ritmo=None):
-    global RITMO
+def main(arq,ritmo=None,nivelar=None):
+    global RITMO,NIVELAR
     D=json.load(open(arq,encoding='utf-8'));blocos=D['blocos']
     RITMO=float(ritmo if ritmo is not None else D.get('ritmo',1.0))
+    NIVELAR=bool(D.get('nivelar',True) if nivelar is None else nivelar)
     if RITMO!=1.0:print(f'voz pronta desacelerada: ritmo {RITMO}')
     os.makedirs('narracao',exist_ok=True);os.makedirs('_tts',exist_ok=True)
     open('narracao.txt','w',encoding='utf-8').write('\n'.join(f'b{i+1:03d}: {b["texto"]}' for i,b in enumerate(blocos)))
     planos=[];faixa=[];t=0.0;srt=[]
+    def _pronto(nome):
+        l=[os.path.join('narracao',nome+x) for x in ('.mp3','.wav','.m4a') if os.path.exists(os.path.join('narracao',nome+x))];return l[0] if l else None
+    FAT={}
+    if NIVELAR:
+        it=[(f'b{i+1:03d}',_pronto(f'b{i+1:03d}'),b['texto']) for i,b in enumerate(blocos)];it=[x for x in it if x[1]]
+        if it:FAT=fatores_velocidade(it)
     def add_audio(a):
         nonlocal t; faixa.append(a); t+=len(a)/SR
     # abertura (blocos antes do primeiro capítulo), depois cartela do canal
@@ -61,8 +96,9 @@ def main(arq,ritmo=None):
             add_audio(silencio(TITULO))
         pronto=[os.path.join('narracao',nome+x) for x in ('.mp3','.wav','.m4a') if os.path.exists(os.path.join('narracao',nome+x))]
         import hashlib;h=hashlib.md5(b['texto'].encode()).hexdigest()[:12]
-        wav=os.path.join('_tts',(nome+(f'_r{RITMO:g}' if RITMO!=1.0 else '') if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
-        if pronto: to_wav(pronto[0],wav,grave=False)
+        tempo=RITMO*FAT.get(nome,1.0)
+        wav=os.path.join('_tts',(nome+(f'_t{tempo:.3f}' if tempo!=1.0 else '')+('_n' if NIVELAR else '') if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
+        if pronto and (not os.path.exists(wav) or os.path.getmtime(wav)<os.path.getmtime(pronto[0])): to_wav(pronto[0],wav,grave=False,tempo=tempo)
         elif not os.path.exists(wav):
             raw=os.path.join('_tts','t'+h+'_raw.wav');piper(b['texto'],raw);to_wav(raw,wav)
         a=ler(wav); d=len(a)/SR
@@ -96,4 +132,4 @@ def main(arq,ritmo=None):
 if __name__=='__main__':
     args=[x for x in sys.argv[1:] if not x.startswith('--')];r=None
     if '--ritmo' in sys.argv:r=sys.argv[sys.argv.index('--ritmo')+1];args=[x for x in args if x!=r]
-    main(args[0] if args else 'blocos-revolta.json',r)
+    main(args[0] if args else 'blocos-revolta.json',r,False if '--sem-nivelar' in sys.argv else None)
