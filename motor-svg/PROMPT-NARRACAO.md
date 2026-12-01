@@ -12,8 +12,13 @@ Use depois das perguntas iniciais do `PROMPT-MESTRE.md` (tema, duração, voz, t
 ## Etapa 2 — narração
 Escreva a narração de um documentário ilustrado sobre **<TEMA>**, em português do Brasil.
 - **Tamanho** (medido na referência: 133 palavras por minuto de vídeo, voz em ~90 % do tempo; 3.500–4.450 palavras em 26–33 min).
-  Com a voz **Adam Narrador** (fala ~170 palavras/min, medido num teste de 26 s) conte **~155 palavras por minuto de vídeo**:
-  10 min ≈ 1.550 · 25 min ≈ 3.900 · 30 min ≈ 4.600. Gere o capítulo I com a voz, meça a duração e ajuste o resto.
+  **Velocidade da fala** (medido por detecção de voz nos 4 vídeos): o narrador da referência fala **149–162 palavras/min**
+  contando só o tempo em que fala; as pausas entre frases têm mediana 0,4 s. A voz **Adam Narrador** do Voicebox saiu a
+  **184 palavras/min** (rápida demais; as pausas já eram do tamanho certo). Por isso o `montar.py` desacelera a voz pronta sem
+  mudar o tom: ponha `"ritmo": 0.85` no `blocos-<tema>.json` (ou `--ritmo 0.85`). 0,85 ≈ 156 palavras/min; 0,90 ≈ 166.
+  Com outra voz, meça no capítulo I (palavras ÷ minutos de fala) e escolha o ritmo que deixe em ~155.
+  Conte **~133 palavras por minuto de vídeo** (como a referência): 10 min ≈ 1.330 · 25 min ≈ 3.300 · 30 min ≈ 4.000.
+  Gere o capítulo I com a voz, meça a duração e ajuste o resto.
 - **Estrutura** (molde medido nos 4 vídeos de referência — detalhes e números em `estrutura-narrativa-medida.json`):
   1. **Abertura fria (0:00–0:25, 4–6 frases curtas)**: jogue o espectador no meio da história. Comece por lugar + data secos, por
      um elo com o cotidiano (um nome de rua, um objeto que todo mundo conhece), por um paradoxo ou por uma imagem sensorial.

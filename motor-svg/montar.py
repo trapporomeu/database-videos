@@ -8,8 +8,17 @@ AQUI=os.path.dirname(os.path.abspath(__file__)); os.chdir(AQUI)
 SR=48000; CARD=4.6; GAP=0.5; TITULO=5.5
 def dur(p):
     o=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout.strip();return float(o)
+# RITMO: desacelera a voz pronta sem mudar o tom (1 = como veio; 0.85 = 15 % mais lenta). Medido: o narrador da referência fala
+# 149–162 palavras/min (só contando o tempo em que fala); a voz Adam do Voicebox saiu a 184 → ritmo 0.85 deixa em ~156.
+# Defina "ritmo" no blocos-<tema>.json ou passe --ritmo 0.85. Usa o filtro rubberband (melhor) ou atempo se o ffmpeg não tiver.
+RITMO=1.0
+def _tem_rubberband():
+    try:return 'rubberband' in subprocess.run(['ffmpeg','-hide_banner','-filters'],capture_output=True,text=True).stdout
+    except Exception:return False
 def to_wav(src,dst,grave=True):
-    af='asetrate=16000*0.92,aresample=48000,atempo=1.087,highpass=f=70,lowpass=f=7600,acompressor=threshold=-20dB:ratio=3' if grave else 'aresample=48000'
+    lento=''
+    if not grave and abs(RITMO-1)>1e-3:lento=(f',rubberband=tempo={RITMO}:transients=smooth:formant=preserved' if _tem_rubberband() else f',atempo={RITMO}')
+    af='asetrate=16000*0.92,aresample=48000,atempo=1.087,highpass=f=70,lowpass=f=7600,acompressor=threshold=-20dB:ratio=3' if grave else 'aresample=48000'+lento
     subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-af',af,'-ac','1','-ar',str(SR),dst],check=True)
 def silencio(s): return np.zeros(int(s*SR),np.float32)
 def ler(p):
@@ -31,8 +40,11 @@ def musica(T,seed=1):
     k=int(SR*0.004);c=np.cumsum(np.concatenate([[0],out]));out=((c[k:]-c[:-k])/k).astype(np.float32);out=np.pad(out,(k//2,n-len(out)-k//2))
     t=np.arange(n,dtype=np.float32)/SR
     return out*(1+.15*np.sin(2*np.pi*t/9))
-def main(arq):
+def main(arq,ritmo=None):
+    global RITMO
     D=json.load(open(arq,encoding='utf-8'));blocos=D['blocos']
+    RITMO=float(ritmo if ritmo is not None else D.get('ritmo',1.0))
+    if RITMO!=1.0:print(f'voz pronta desacelerada: ritmo {RITMO}')
     os.makedirs('narracao',exist_ok=True);os.makedirs('_tts',exist_ok=True)
     open('narracao.txt','w',encoding='utf-8').write('\n'.join(f'b{i+1:03d}: {b["texto"]}' for i,b in enumerate(blocos)))
     planos=[];faixa=[];t=0.0;srt=[]
@@ -49,7 +61,7 @@ def main(arq):
             add_audio(silencio(TITULO))
         pronto=[os.path.join('narracao',nome+x) for x in ('.mp3','.wav','.m4a') if os.path.exists(os.path.join('narracao',nome+x))]
         import hashlib;h=hashlib.md5(b['texto'].encode()).hexdigest()[:12]
-        wav=os.path.join('_tts',(nome if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
+        wav=os.path.join('_tts',(nome+(f'_r{RITMO:g}' if RITMO!=1.0 else '') if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
         if pronto: to_wav(pronto[0],wav,grave=False)
         elif not os.path.exists(wav):
             raw=os.path.join('_tts','t'+h+'_raw.wav');piper(b['texto'],raw);to_wav(raw,wav)
@@ -81,4 +93,7 @@ def main(arq):
     json.dump(rot,open('roteiro.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
     open('roteiro.js','w',encoding='utf-8').write('window.ROTEIRO='+json.dumps(rot,ensure_ascii=False)+';\n')
     print(f'{len(blocos)} blocos -> {len(planos)} planos, {T/60:.1f} min. Arquivos: roteiro.json, narracao.wav, legendas.srt, narracao.txt')
-if __name__=='__main__': main(sys.argv[1] if len(sys.argv)>1 else 'blocos-revolta.json')
+if __name__=='__main__':
+    args=[x for x in sys.argv[1:] if not x.startswith('--')];r=None
+    if '--ritmo' in sys.argv:r=sys.argv[sys.argv.index('--ritmo')+1];args=[x for x in args if x!=r]
+    main(args[0] if args else 'blocos-revolta.json',r)
