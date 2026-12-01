@@ -12,11 +12,16 @@ trecho dos vídeos vai para o repositório. O objetivo é fidelidade de estilo (
 3. **Micromovimentos quadro a quadro** em 30 fps: textos (pergunta, chamada, papel, carimbo, etiqueta, placa, cartão,
    vinheta), mãos, perfis de câmera, pessoas (marcha, rosto/piscada, multidão), objetos (pneu, mão escrevendo), fogo, chuva,
    rota no mapa, partículas de brilho, fumaça, batalha naval, transições. → `micromovimentos.md`.
-4. **Resumos por tema**: `resumo-camera.md`, `resumo-textos-e-elementos.md`, `resumo-cenas-pessoas-objetos.md`,
+4. **Efeitos visuais** (2ª rodada): luz (flash, clarão, dia/noite, entardecer, luz apagando, relâmpago, sirene, vela),
+   água (navio afundando, respingo, espuma, boiando, debaixo d'água, gota), fogo e fumaça em bolas, chuva, brilho de
+   radiação, anéis de som, relógio/balão/máquina de escrever — com curvas medidas quadro a quadro. → `efeitos-visuais.md`.
+5. **Resumos por tema**: `resumo-camera.md`, `resumo-textos-e-elementos.md`, `resumo-cenas-pessoas-objetos.md`,
    `resumo-estrutura-visual.md`, e a lista de trabalho `o-que-muda-no-nosso-motor.md`.
-5. **Ferramentas** usadas (para refazer ou analisar outro vídeo): `ferramentas/` — `quadros.py` (mede todos os quadros),
+6. **Ferramentas** usadas (para refazer ou analisar outro vídeo): `ferramentas/` — `quadros.py` (mede todos os quadros),
    `planos.py` (agrega por plano), `estat.py` + `relatorio.py` (tabelas), `micro.py` (folha quadro a quadro de um trecho),
-   `acha.py`/`bbox.py` (acha quando um texto entra), `ciclo.py` (frequência de um movimento), `visao_geral.py`.
+   `acha.py`/`bbox.py` (acha quando um texto entra), `ciclo.py` (frequência de um movimento), `visao_geral.py`; para os efeitos: `linhas.py` (8 quadros por evento),
+   `grade.py` (folha de um trecho em qualquer fps/recorte), `serie.py` (curva de luz/cor por quadro), `fluxo.py` (velocidade
+   do que se mexe), `vids.py` (caminhos dos vídeos).
 
 ## Principais descobertas
 - **Câmera**: quase sempre em movimento; nos vídeos mais trabalhados ela **acelera e freia** dentro do plano (sino: 43 % em
@@ -28,3 +33,6 @@ trecho dos vídeos vai para o repositório. O objetivo é fidelidade de estilo (
 - **Cenas**: muita gente fazendo coisas em série, mãos em close, mesa vista de cima, cortes de subsolo/objetos, números
   virando objetos, morte mostrada por ausência; elementos vivos (fogo que ferve, fumaça desfocada, chuva, partículas,
   borboleta, piscadas).
+- **Efeitos**: tudo chapado (círculos, riscos, halos radiais); a vida vem do tempo — trocar a cada quadro (fogo, chuva,
+  espuma) ou curvas medidas (flash 0,3 s, ciclo dia/noite 0,87 s, navio afunda em 6 s). Luz com halo é o efeito mais
+  usado; hora muda dentro do plano; destruição e morte sempre por sugestão.

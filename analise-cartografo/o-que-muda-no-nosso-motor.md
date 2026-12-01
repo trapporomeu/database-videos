@@ -20,3 +20,22 @@ Comparação entre o que foi medido no Cartógrafo e o que o motor SVG (v9.1) fa
 13. **Cortina de objeto** (folhagem passando) como transição rara; o resto corte seco + mergulho no preto nos capítulos
     (escurece ~0,45 s, clareia ~0,3 s).
 14. Contorno dos textos: já trocado para cantos redondos (v9); conferir espessura com `micromovimentos.md` §1.
+
+## Efeitos (de `efeitos-visuais.md`)
+15. **Flash/clarão** como peça: retângulo branco 0,85 → 0 linear em 0,3 s (foto) ou 3 quadros parado + 0,43 s (clarão);
+    foto P&B que entra junto com o flash.
+16. **Hora mudando dentro do plano**: `ceu:{de:'dia',para:'noite',dur}` com passagem pelo laranja (entardecer 2,4 s com
+    patamar laranja), ciclo dia/noite repetido (0,87 s por ciclo, seno), postes/janelas acendendo; luz do cômodo apagando
+    em 1 s.
+17. **Halo radial** padrão para todo ponto de luz (vela, poste, tocha, brilho azul, ouro), com pulso opcional (sirene: a
+    cada 1,5 s, sobe 1 quadro, cai 6; vela: oscilação mínima).
+18. **Fumaça em bolas**: emissor de círculos cinza semitransparentes subindo ~110 px/s, crescendo 3–4x e clareando, várias
+    colunas defasadas, algumas bolas na frente; vapor branco = bolas maiores e lentas.
+19. **Chuva piscada**: ~140 riscos finos (2×30 px, 10–15°, opacidade 0,6) sorteados de novo a cada quadro, por cima de
+    tudo, + poças.
+20. **Água**: afundar (inclina ~10° e desce 1 casco em 6 s), respingo (cone branco 0,5 s + 3 anéis elípticos 1 s), espuma
+    redesenhada a cada quadro, objetos boiando, mergulho com raios de luz diagonais.
+21. **Anéis concêntricos** (som, sinal, brilho): um novo a cada 0,3–0,4 s, crescendo e sumindo, ~3 visíveis.
+22. **Escurecer com nuvens + relâmpago difuso** (o fundo da nuvem acende em 3 quadros, piscada dupla).
+23. **Acumular** (pontos aparecendo aos poucos num objeto, marcas X uma a uma) e **inflar** (balão 3,5 s com freio).
+24. **Relógio acelerando** como peça de "tempo passou".
