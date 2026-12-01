@@ -113,3 +113,22 @@ No Claude Code com o MCP instalado, a ferramenta `voicebox_speak` serve para tes
 
 **Outra voz (ElevenLabs etc.):** gere cada linha de `narracao.txt` com a mesma voz e salve como `narracao/b001.mp3`, `b002.mp3`…
 A voz provisória fica guardada em `_tts/` pelo texto de cada bloco: mudar a ordem dos blocos não troca as falas.
+
+## Entonação (voz "sem emoção")
+A voz "Adam Narrador" é um clone no Qwen3-TTS. Nesse modo o modelo **copia o jeito de falar da amostra de referência**: amostra
+lida de forma neutra = narração inteira neutra. Instrução de entrega ("fale com emoção") quase não funciona em voz clonada.
+O que fazer, em ordem de efeito:
+1. **Regravar a amostra** (20–30 s, sem música, microfone perto, sala sem eco) **contando uma história**, não lendo:
+   variar o tom, segurar a pausa antes da revelação, enfatizar números e nomes, subir no fim da pergunta. Texto sugerido:
+   > "Rio de Janeiro, novembro de 1904. A cidade amanhece em silêncio… e, ao meio-dia, já está em guerra. Bondes virados.
+   > Lampiões quebrados. Barricadas no meio da rua. Mas por quê? O que levou milhares de pessoas a enfrentar o Exército…
+   > por causa de uma vacina? Para entender, a gente precisa voltar alguns anos. E conhecer um homem que o Rio inteiro
+   > aprendeu a odiar."
+   No Voicebox: abra o perfil, adicione a amostra nova (com o texto exato que foi falado) e remova a antiga.
+2. **Várias versões por bloco**: `python voz_voicebox.py --takes 3` gera 3 versões (sementes diferentes) e fica com a de maior
+   variação de tom; as outras ficam em `narracao/takes/` para trocar de ouvido. Custa 3x o tempo do Voicebox.
+3. **Escrever para ser falado** (roteiro): frases curtas; "?" de verdade nas perguntas; "…" antes de revelação; travessão para
+   aposto ("Oswaldo Cruz — o homem mais odiado do Rio —"); número por extenso; um bloco = uma ideia.
+4. `--instrucao "..."` existe no `voz_voicebox.py`, mas só vale se o motor aceitar; o Voicebox recusa com aviso se não aceitar.
+A correção de velocidade e volume do `montar.py` não achata a entonação: medido, a variação de volume dentro do bloco fica igual
+(8,8 dB antes, 9,1 dB depois) e o tom não é mexido (atempo mantém a altura).
