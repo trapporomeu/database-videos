@@ -9,8 +9,8 @@ SR=48000; CARD=4.6; GAP=0.5; TITULO=5.5
 def dur(p):
     o=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout.strip();return float(o)
 # RITMO: desacelera a voz pronta sem mudar o tom (1 = como veio; 0.85 = 15 % mais lenta). Medido: o narrador da referência fala
-# 149–162 palavras/min (só contando o tempo em que fala); a voz Adam do Voicebox saiu a 184 → ritmo 0.85 deixa em ~156.
-# Defina "ritmo" no blocos-<tema>.json ou passe --ritmo 0.85. Usa o filtro rubberband (melhor) ou atempo se o ffmpeg não tiver.
+# 149–162 palavras/min (só contando o tempo em que fala); a voz Adam do Voicebox saiu a 184. Padrão do canal: ritmo 0.95
+# (~175 palavras/min, escolhido por ouvido em 01/12/2026; 0.85 ficou lento demais). Defina "ritmo" no blocos-<tema>.json ou --ritmo 0.95. Estica com atempo (padrão) ou rubberband (ver ESTICAR).
 RITMO=1.0
 def _tem_rubberband():
     try:return 'rubberband' in subprocess.run(['ffmpeg','-hide_banner','-filters'],capture_output=True,text=True).stdout

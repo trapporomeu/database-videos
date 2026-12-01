@@ -15,8 +15,8 @@ Escreva a narração de um documentário ilustrado sobre **<TEMA>**, em portugu�
   **Velocidade da fala** (medido por detecção de voz nos 4 vídeos): o narrador da referência fala **149–162 palavras/min**
   contando só o tempo em que fala; as pausas entre frases têm mediana 0,4 s. A voz **Adam Narrador** do Voicebox saiu a
   **184 palavras/min** (rápida demais; as pausas já eram do tamanho certo). Por isso o `montar.py` desacelera a voz pronta sem
-  mudar o tom: ponha `"ritmo": 0.85` no `blocos-<tema>.json` (ou `--ritmo 0.85`). 0,85 ≈ 156 palavras/min; 0,90 ≈ 166.
-  Com outra voz, meça no capítulo I (palavras ÷ minutos de fala) e escolha o ritmo que deixe em ~155.
+  mudar o tom: ponha `"ritmo": 0.95` no `blocos-<tema>.json` (ou `--ritmo 0.95`). **Padrão do canal: 0,95** (≈ 175 palavras/min, escolhido por ouvido em 01/12/2026; 0,85 ficou lento demais). 0,85 ≈ 156; 0,90 ≈ 166.
+  Com outra voz, meça no capítulo I (palavras ÷ minutos de fala) e escolha o ritmo que deixe em ~175. Com 0,95, conte ~139 palavras por minuto de vídeo (Revolta v2: 3.405 palavras = 24,5 min).
   **Voz desigual entre blocos** (Voicebox gera cada bloco de um jeito): medido na Revolta v2, a velocidade variava de 4,5 a
   9,9 sílabas/s entre blocos. O `montar.py` **nivela sozinho** (padrão ligado), do jeito limpo: iguala a velocidade de cada
   bloco à mediana do vídeo **no máximo ±12 %**, numa passada só junto com o ritmo, e deixa cada bloco em -18 LUFS. Nada de

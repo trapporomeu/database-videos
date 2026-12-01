@@ -75,7 +75,7 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
 processador · trilha padrão (pad provisório, faixa minha ou nenhuma) · efeitos sonoros (sim/não — lista em `EFEITOS-SONOROS.md`) · arte da thumbnail (por IA no
 ElevenLabs, gasta créditos — o Romeu já escolheu esta — ou com as peças do motor).
 
-**Perguntas de cada vídeo:** tema e recorte · duração (≈ 133 palavras por minuto de vídeo, com a voz desacelerada para ~155 palavras/min de fala — `"ritmo"` no blocos, ver PROMPT-NARRACAO) ·
+**Perguntas de cada vídeo:** tema e recorte · duração (≈ 139 palavras por minuto de vídeo com a voz no ritmo padrão 0,95, ~175 palavras/min de fala — `"ritmo"` no blocos, ver PROMPT-NARRACAO) ·
 se tenho fotos/referências para as peças sob medida · se há algo especial só neste vídeo.
 
 Não pergunte sobre legenda: **nunca há legenda na tela** (só as chamadas de palavra-chave de vez em quando e as perguntas da abertura);
