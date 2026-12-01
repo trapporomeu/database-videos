@@ -28,7 +28,7 @@ Vídeo "GUERRA DO PARAGUAI: a história completa" (33:33, 30 fps). Numeração d
 | 21 | 2:04 | porto de Assunção com igreja e cais | — |
 | 22 | 2:14 | rio com dois navios | — |
 | 23 | 2:29 | cais com soldados e gente | papel "400 contos de réis / DINHEIRO DO IMPÉRIO CONFISCADO" |
-| 24–36 | 2:42–3:11 | **a mesma cela vista de frente 13 vezes**: homem sentado no banco, a janelinha alterna claro/escuro (dia/noite); nos últimos planos o banco fica só com o chapéu | papel "1867 / MORRE PRESO, SEM CHEGAR A MATO GROSSO" (27–28) |
+| 24–36 | 2:42–3:14 | **um único plano contínuo de 32 s** (a 1ª detecção a 6 q/s o partiu em 13): a cela vista de frente, câmera derivando devagar; a **janelinha cicla dia → entardecer → noite a cada ~4 s** (a parede e uma mancha de sol no chão acompanham); o preso fica sentado ~18 s, depois **some** e o chapéu fica no banco ~12 s | papel "1867 / MORRE PRESO, SEM CHEGAR A MATO GROSSO" (6–12 s do plano) |
 | 37 | 3:14 | palácio à noite com lua | — |
 | 38 | 3:18 | sala com mapa do Paraguai na parede | cartão "II / O FILHO DO PRESIDENTE" |
 | 39 | 3:23 | a sala clara: homem de uniforme diante do mapa | — |
@@ -58,7 +58,7 @@ Vídeo "GUERRA DO PARAGUAI: a história completa" (33:33, 30 fps). Numeração d
 | 63 | 9:05 | sala vazia com homem de pé | — |
 
 Observações deste trecho:
-- **Montagem de passagem do tempo** (24–36): o MESMO enquadramento da cela 13 vezes com cortes; só a luz da janela muda (dia/noite) e no fim o banco fica vazio com o chapéu — morte mostrada sem mostrar.
+- **Passagem do tempo dentro de um plano só** (24–36, confirmado na medição quadro a quadro): 32 s contínuos em que só a luz da janela cicla dia/noite (~4 s por ciclo); o preso some e fica o chapéu no banco — morte mostrada sem mostrar, sem nenhum corte.
 - **Abertura começa por objeto do presente** (placas de rua com nomes da guerra) e só depois vai à guerra.
 - **Quadro-negro com desenho a giz** para uma teoria (marionetista).
 - **Exércitos comparados** em dois planos seguidos: fileiras azuis (18.520) × fileiras vermelhas muito maiores (38 mil).

@@ -152,3 +152,37 @@ Cada item: vídeo, tempo, o que foi medido quadro a quadro e o resultado. "q" = 
 - ~150 pessoas pequenas de pé, de frente, cada uma com roupa/chapéu/cor de pele diferente, vistas de cima em diagonal.
 - O movimento do plano é a câmera: **recuo grande em sino** (13 s, zoom 0,62×, pan de 1.369 px) que revela o tamanho da
   multidão. As pessoas quase não se mexem; o que impressiona é a quantidade e o recuo.
+
+### 6.4 Brilho / partículas (CE 0:04, pó azul na palma da mão)
+- ~80 pontinhos ciano-claros de tamanhos variados (2–8 px) num disco sobre a palma, com **halo radial suave** que tinge a mão
+  e o peito de azul; o resto da cena fica azul-escuro.
+- Cada ponto **cintila sozinho** (tamanho/brilho mudam pouco de um quadro para o outro, sem ritmo comum); alguns grãos soltos
+  flutuam fora do disco. A mão quase não se mexe — o movimento é todo nas partículas (mudança 0,3–1,0 por quadro).
+
+### 6.5 Fumaça (SP 3:18, fogueira do acampamento)
+- Bolas **de borda desfocada** (é o único elemento sem contorno nítido), creme-acinzentadas, semitransparentes (~50 %).
+- Sobem devagar (~100 px/s em 1080p), **crescem e somem** enquanto sobem; uma nova bola a cada ~1 s; leve deriva lateral.
+- Mudança por quadro baixa (0,5–0,8) — a fumaça é calma; o que dá vida é a continuidade.
+
+### 3.3 Câmera acompanhando veículo (CE 4:16, caminhão de mudança saindo da clínica)
+- Começa parada com o caminhão estacionado e gente carregando; o caminhão **arranca** e a câmera o acompanha
+  **acelerando junto** (mudança por quadro sobe de 0,2 para ~15 em ~2 s); a rua é um panorama longo (fachadas, árvores,
+  portas de aço) passando para a esquerda; as faixas da rua correm.
+- A câmera fica um pouco **atrás** do caminhão (ele avança dentro do quadro) e, no fim, **recua** (o caminhão fica menor)
+  — o plano termina abrindo a cidade. ~4 s.
+
+### 6.6 Batalha naval (GP 13:24, Riachuelo — plano único de 24 s em "várias etapas")
+- Começa aberto na esquadra (navios pequenos na linha d'água, margem de mata com palmeiras, nuvens, sol) → a câmera
+  **aproxima e para** na fragata com o **varal de bandeirinhas de sinal** no mastro → o papel "SINAL DA FRAGATA AMAZONAS / O
+  BRASIL ESPERA QUE CADA UM CUMPRA O SEU DEVER" entra, fica ~4 s e sai com fade de ~10 quadros (0,33 s, desacelerando)
+  → a câmera **segue** para o lado e mostra os navios inimigos.
+- **Fumaça de canhão**: nuvens cinza **largas e achatadas**, semitransparentes, **rente à água** entre os navios, que se
+  espalham devagar; as chaminés soltam bolas de fumaça escura que sobem. Roda de pás nos vapores; bandeiras nos mastros.
+- Uma batalha inteira é contada com poucos planos longos e câmera passeando — sem explosões gráficas.
+
+## 8. O que esta revisão quadro a quadro corrigiu da análise anterior
+- A 1ª detecção (6 quadros/s) partia planos contínuos em vários: a cela da Guerra do Paraguai (32 s contínuos) virou 13
+  "planos"; mergulhos no preto viravam "cortes". A lista definitiva é `dados/planos-*.json` (970 planos).
+- A câmera **não** é sempre de velocidade constante: em Serra Pelada e na Guerra do Paraguai a maioria dos movimentos
+  **acelera e freia** (sino); Fordlândia e Césio são mais constantes. A média dos 4 escondia isso.
+- Transições: quase só corte seco de 1 quadro + mergulho no preto nos capítulos; fusão cruzada praticamente não existe.

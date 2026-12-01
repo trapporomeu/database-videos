@@ -1,0 +1,601 @@
+[
+ {
+  "video": "SP",
+  "minutos": 26.6,
+  "planos": 217,
+  "cortes_secos": 189,
+  "mergulhos_no_preto": 23,
+  "fusoes": 4,
+  "dur_planos_s": {
+   "p10": 1.57,
+   "p25": 3.3,
+   "mediana": 5.63,
+   "p75": 9.6,
+   "p90": 14.718000000000002,
+   "media": 7.345576036866358
+  },
+  "planos_por_min": 8.2,
+  "cam_parada_pct": 15.3,
+  "aproxima_pct": 58.4,
+  "afasta_pct": 22.6,
+  "zoom_pct_s": {
+   "p25": 0.36124999999999996,
+   "mediana": 0.87,
+   "p75": 1.8765,
+   "p90": 4.8573999999999975
+  },
+  "zoom_total_aprox": {
+   "mediana": 1.0556,
+   "p90": 1.3963,
+   "max": 3.2033
+  },
+  "zoom_total_afast": {
+   "mediana": 0.8052,
+   "min": 0.0318
+  },
+  "mergulho_mais30_pct": 18.9,
+  "pan_px_s": {
+   "p25": 2.205,
+   "mediana": 6.01,
+   "p75": 26.72,
+   "p90": 79.84699999999998
+  },
+  "travelling_mais500px_pct": 15.8,
+  "pan_total_max": 5293.205746993026,
+  "perfil_zoom_ini_fim_sobre_meio": [
+   0.37,
+   0.32
+  ],
+  "n_perfil_zoom": 121,
+  "perfil_pan_ini_fim_sobre_meio": [
+   0.26,
+   0.13
+  ],
+  "n_perfil_pan": 79,
+  "desacelera_no_fim_pct": 71.0,
+  "acelera_no_inicio_pct": 64.0,
+  "atraso_inicio_s": {
+   "mediana": 0.0,
+   "p90": 0.5800000000000002
+  },
+  "rot_max_graus_p95": 0.6168999999999977,
+  "area_mexe_por_quadro": {
+   "p25": 0.03,
+   "mediana": 0.09,
+   "p75": 0.27999999999999997,
+   "p90": 0.5629999999999998
+  },
+  "quadros_parados_no_plano_pct_mediana": 80.9,
+  "freq_mov_hz": {
+   "p25": 0.46,
+   "mediana": 0.54,
+   "p75": 1.375,
+   "n": 59
+  },
+  "onde_mexe_grade_4x4": [
+   [
+    0.15,
+    0.22,
+    0.25,
+    0.16
+   ],
+   [
+    0.2,
+    0.26,
+    0.3,
+    0.24
+   ],
+   [
+    0.28,
+    0.42,
+    0.42,
+    0.32
+   ],
+   [
+    0.18,
+    0.18,
+    0.14,
+    0.15
+   ]
+  ],
+  "paralaxe": {
+   "n": 73,
+   "mediana": 0.001,
+   "p90_abs": 0.3074
+  },
+  "luz": {
+   "p10": 63.04,
+   "mediana": 131.5,
+   "escuros_pct": 9.2
+  },
+  "preto_durs": [
+   0.8,
+   0.8,
+   0.73,
+   0.8,
+   0.73,
+   0.87,
+   6.5,
+   0.8,
+   0.93,
+   7.5,
+   0.93,
+   0.8,
+   0.93,
+   0.8,
+   0.93,
+   0.8,
+   0.73,
+   0.8,
+   0.7,
+   0.8,
+   0.7,
+   0.8,
+   0.43
+  ],
+  "fusoes_durs": [
+   0.77,
+   0.57,
+   0.47,
+   0.63
+  ],
+  "tipo_movimento_camera_pct": {
+   "sino": 42.6,
+   "varias_etapas": 17.9,
+   "irregular": 10.5,
+   "parada": 10.0,
+   "freia": 8.4,
+   "acelera": 6.3,
+   "constante": 4.2
+  }
+ },
+ {
+  "video": "FO",
+  "minutos": 28.7,
+  "planos": 343,
+  "cortes_secos": 319,
+  "mergulhos_no_preto": 19,
+  "fusoes": 4,
+  "dur_planos_s": {
+   "p10": 1.8200000000000003,
+   "p25": 2.865,
+   "mediana": 4.1,
+   "p75": 5.9,
+   "p90": 8.456000000000001,
+   "media": 5.014781341107872
+  },
+  "planos_por_min": 12.0,
+  "cam_parada_pct": 14.2,
+  "aproxima_pct": 61.4,
+  "afasta_pct": 19.8,
+  "zoom_pct_s": {
+   "p25": 0.367,
+   "mediana": 1.158,
+   "p75": 3.55,
+   "p90": 9.183000000000002
+  },
+  "zoom_total_aprox": {
+   "mediana": 1.0711,
+   "p90": 1.6433499999999999,
+   "max": 49.9987
+  },
+  "zoom_total_afast": {
+   "mediana": 0.8408,
+   "min": 0.2153
+  },
+  "mergulho_mais30_pct": 18.8,
+  "pan_px_s": {
+   "p25": 3.225,
+   "mediana": 9.92,
+   "p75": 33.72,
+   "p90": 96.68800000000002
+  },
+  "travelling_mais500px_pct": 10.9,
+  "pan_total_max": 1670.7569931022285,
+  "perfil_zoom_ini_fim_sobre_meio": [
+   0.89,
+   0.98
+  ],
+  "n_perfil_zoom": 213,
+  "perfil_pan_ini_fim_sobre_meio": [
+   0.85,
+   1.04
+  ],
+  "n_perfil_pan": 173,
+  "desacelera_no_fim_pct": 25.6,
+  "acelera_no_inicio_pct": 31.3,
+  "atraso_inicio_s": {
+   "mediana": 0.0,
+   "p90": 0.03333333333333333
+  },
+  "rot_max_graus_p95": 0.6172999999999996,
+  "area_mexe_por_quadro": {
+   "p25": 0.02,
+   "mediana": 0.09,
+   "p75": 0.27499999999999997,
+   "p90": 0.8780000000000001
+  },
+  "quadros_parados_no_plano_pct_mediana": 83.5,
+  "freq_mov_hz": {
+   "p25": 0.48,
+   "mediana": 0.55,
+   "p75": 0.73,
+   "n": 93
+  },
+  "onde_mexe_grade_4x4": [
+   [
+    0.22,
+    0.23,
+    0.21,
+    0.14
+   ],
+   [
+    0.28,
+    0.37,
+    0.38,
+    0.31
+   ],
+   [
+    0.31,
+    0.54,
+    0.58,
+    0.33
+   ],
+   [
+    0.15,
+    0.17,
+    0.24,
+    0.15
+   ]
+  ],
+  "paralaxe": {
+   "n": 109,
+   "mediana": 0.001,
+   "p90_abs": 0.3874000000000002
+  },
+  "luz": {
+   "p10": 71.54,
+   "mediana": 135.7,
+   "escuros_pct": 6.7
+  },
+  "preto_durs": [
+   0.57,
+   0.8,
+   0.87,
+   0.8,
+   0.7,
+   0.8,
+   0.7,
+   0.8,
+   0.7,
+   0.8,
+   0.9,
+   0.8,
+   0.97,
+   0.8,
+   0.7,
+   3.07,
+   0.73,
+   0.8,
+   0.43
+  ],
+  "fusoes_durs": [
+   0.97,
+   0.9,
+   0.87,
+   0.2
+  ],
+  "tipo_movimento_camera_pct": {
+   "constante": 30.0,
+   "irregular": 17.5,
+   "sino": 14.2,
+   "parada": 10.9,
+   "varias_etapas": 10.6,
+   "freia": 9.6,
+   "acelera": 7.3
+  }
+ },
+ {
+  "video": "CE",
+  "minutos": 27.9,
+  "planos": 244,
+  "cortes_secos": 217,
+  "mergulhos_no_preto": 23,
+  "fusoes": 5,
+  "dur_planos_s": {
+   "p10": 1.679,
+   "p25": 3.2525,
+   "mediana": 4.6850000000000005,
+   "p75": 7.43,
+   "p90": 11.570000000000002,
+   "media": 6.863688524590163
+  },
+  "planos_por_min": 8.7,
+  "cam_parada_pct": 15.7,
+  "aproxima_pct": 58.1,
+  "afasta_pct": 22.1,
+  "zoom_pct_s": {
+   "p25": 0.318,
+   "mediana": 0.826,
+   "p75": 2.46,
+   "p90": 6.743000000000001
+  },
+  "zoom_total_aprox": {
+   "mediana": 1.06325,
+   "p90": 1.6960000000000002,
+   "max": 23.2928
+  },
+  "zoom_total_afast": {
+   "mediana": 0.827,
+   "min": 0.0479
+  },
+  "mergulho_mais30_pct": 18.0,
+  "pan_px_s": {
+   "p25": 2.62,
+   "mediana": 6.9,
+   "p75": 25.49,
+   "p90": 83.55000000000005
+  },
+  "travelling_mais500px_pct": 12.9,
+  "pan_total_max": 5069.385174752457,
+  "perfil_zoom_ini_fim_sobre_meio": [
+   0.89,
+   0.865
+  ],
+  "n_perfil_zoom": 138,
+  "perfil_pan_ini_fim_sobre_meio": [
+   0.95,
+   0.89
+  ],
+  "n_perfil_pan": 101,
+  "desacelera_no_fim_pct": 36.8,
+  "acelera_no_inicio_pct": 33.1,
+  "atraso_inicio_s": {
+   "mediana": 0.0,
+   "p90": 0.023333333333333903
+  },
+  "rot_max_graus_p95": 1.1005999999999994,
+  "area_mexe_por_quadro": {
+   "p25": 0.02,
+   "mediana": 0.08,
+   "p75": 0.22,
+   "p90": 0.6000000000000003
+  },
+  "quadros_parados_no_plano_pct_mediana": 84.3,
+  "freq_mov_hz": {
+   "p25": 0.44,
+   "mediana": 0.52,
+   "p75": 0.82,
+   "n": 57
+  },
+  "onde_mexe_grade_4x4": [
+   [
+    0.26,
+    0.27,
+    0.32,
+    0.27
+   ],
+   [
+    0.26,
+    0.33,
+    0.4,
+    0.34
+   ],
+   [
+    0.24,
+    0.36,
+    0.41,
+    0.34
+   ],
+   [
+    0.12,
+    0.19,
+    0.23,
+    0.15
+   ]
+  ],
+  "paralaxe": {
+   "n": 81,
+   "mediana": 0.001,
+   "p90_abs": 0.294
+  },
+  "luz": {
+   "p10": 59.29,
+   "mediana": 137.39999999999998,
+   "escuros_pct": 10.7
+  },
+  "preto_durs": [
+   0.8,
+   6.9,
+   0.9,
+   3.37,
+   0.73,
+   0.8,
+   0.9,
+   0.8,
+   8.23,
+   0.8,
+   0.73,
+   6.27,
+   0.7,
+   0.8,
+   7.97,
+   6.5,
+   3.67,
+   0.8,
+   0.7,
+   0.8,
+   0.7,
+   1.73,
+   0.43
+  ],
+  "fusoes_durs": [
+   3.93,
+   0.53,
+   0.23,
+   0.37,
+   0.83
+  ],
+  "tipo_movimento_camera_pct": {
+   "constante": 23.5,
+   "parada": 16.1,
+   "sino": 15.7,
+   "irregular": 15.2,
+   "freia": 13.4,
+   "varias_etapas": 12.0,
+   "acelera": 4.1
+  }
+ },
+ {
+  "video": "GP",
+  "minutos": 33.5,
+  "planos": 166,
+  "cortes_secos": 134,
+  "mergulhos_no_preto": 31,
+  "fusoes": 0,
+  "dur_planos_s": {
+   "p10": 3.53,
+   "p25": 4.6850000000000005,
+   "mediana": 8.815000000000001,
+   "p75": 16.19,
+   "p90": 26.9,
+   "media": 12.123674698795181
+  },
+  "planos_por_min": 4.9,
+  "cam_parada_pct": 24.1,
+  "aproxima_pct": 51.9,
+  "afasta_pct": 16.0,
+  "zoom_pct_s": {
+   "p25": 0.1495,
+   "mediana": 0.5255000000000001,
+   "p75": 1.123,
+   "p90": 2.4950000000000006
+  },
+  "zoom_total_aprox": {
+   "mediana": 1.06285,
+   "p90": 1.3965600000000002,
+   "max": 2.5792
+  },
+  "zoom_total_afast": {
+   "mediana": 0.8754500000000001,
+   "min": 0.0125
+  },
+  "mergulho_mais30_pct": 11.1,
+  "pan_px_s": {
+   "p25": 1.1724999999999999,
+   "mediana": 4.055,
+   "p75": 11.2675,
+   "p90": 46.20400000000003
+  },
+  "travelling_mais500px_pct": 11.7,
+  "pan_total_max": 3964.5140496661124,
+  "perfil_zoom_ini_fim_sobre_meio": [
+   0.22,
+   0.66
+  ],
+  "n_perfil_zoom": 83,
+  "perfil_pan_ini_fim_sobre_meio": [
+   0.16,
+   0.21
+  ],
+  "n_perfil_pan": 53,
+  "desacelera_no_fim_pct": 53.7,
+  "acelera_no_inicio_pct": 68.4,
+  "atraso_inicio_s": {
+   "mediana": 0.0,
+   "p90": 0.4
+  },
+  "rot_max_graus_p95": 0.5580999999999998,
+  "area_mexe_por_quadro": {
+   "p25": 0.01,
+   "mediana": 0.05,
+   "p75": 0.13,
+   "p90": 0.279
+  },
+  "quadros_parados_no_plano_pct_mediana": 92.1,
+  "freq_mov_hz": {
+   "p25": 0.45499999999999996,
+   "mediana": 0.55,
+   "p75": 0.625,
+   "n": 31
+  },
+  "onde_mexe_grade_4x4": [
+   [
+    0.06,
+    0.15,
+    0.16,
+    0.08
+   ],
+   [
+    0.11,
+    0.18,
+    0.18,
+    0.12
+   ],
+   [
+    0.1,
+    0.21,
+    0.19,
+    0.12
+   ],
+   [
+    0.03,
+    0.04,
+    0.04,
+    0.02
+   ]
+  ],
+  "paralaxe": {
+   "n": 53,
+   "mediana": 0.006,
+   "p90_abs": 0.40100000000000013
+  },
+  "luz": {
+   "p10": 56.75,
+   "mediana": 133.75,
+   "escuros_pct": 13.3
+  },
+  "preto_durs": [
+   0.6,
+   0.8,
+   0.9,
+   0.8,
+   0.93,
+   0.8,
+   0.93,
+   0.8,
+   0.7,
+   0.8,
+   0.7,
+   0.8,
+   0.73,
+   0.8,
+   0.73,
+   5.07,
+   0.73,
+   0.8,
+   0.73,
+   0.87,
+   0.73,
+   0.8,
+   0.73,
+   0.8,
+   0.93,
+   0.8,
+   0.7,
+   0.8,
+   0.73,
+   0.8
+  ],
+  "fusoes_durs": [],
+  "tipo_movimento_camera_pct": {
+   "sino": 29.6,
+   "parada": 22.8,
+   "irregular": 13.0,
+   "varias_etapas": 11.1,
+   "constante": 9.3,
+   "acelera": 7.4,
+   "freia": 6.8
+  }
+ }
+]
