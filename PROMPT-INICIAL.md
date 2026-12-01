@@ -72,7 +72,8 @@ Você não tem memória das conversas anteriores, então siga o repositório, n�
 - **Primeira vez** (memória vazia): faça todas as perguntas abaixo. **Nas próximas**, só as do vídeo e as gerais que ainda faltarem.
 
 **Perguntas gerais (uma vez só):** qual voz usar (as 3 opções do passo 1.4.d) · instalar a aceleração NVIDIA (CUDA) ou ficar no
-processador · trilha padrão (pad provisório, faixa minha ou nenhuma) · efeitos sonoros (sim/não — lista em `EFEITOS-SONOROS.md`).
+processador · trilha padrão (pad provisório, faixa minha ou nenhuma) · efeitos sonoros (sim/não — lista em `EFEITOS-SONOROS.md`) · arte da thumbnail (por IA no
+ElevenLabs, gasta créditos — o Romeu já escolheu esta — ou com as peças do motor).
 
 **Perguntas de cada vídeo:** tema e recorte · duração (≈ 155 palavras por minuto com a voz Adam; meça a voz escolhida no 1º capítulo) ·
 se tenho fotos/referências para as peças sob medida · se há algo especial só neste vídeo.
@@ -102,7 +103,8 @@ o `.srt` sai sempre como arquivo separado.
 
 ## 4. Pipeline (detalhes no PROMPT-MESTRE)
 pesquisa + narração em blocos → `pecas-<tema>.js` → `gerar_<tema>.py` → `python montar.py blocos-<tema>.json` →
-`thumb-<tema>.json` → `python thumbnail.py thumb-<tema>.json` (3 thumbnails + mosaico) →
+`thumb-<tema>.json` (arte por IA no ElevenLabs + título, ou peças do motor; ver PROMPT-THUMBNAIL) →
+`python thumbnail.py thumb-<tema>.json` (3 thumbnails + mosaico) →
 servidor local (`python -m http.server 8765` em `motor-svg`) → `verifica_direcao.py` e `analise/mistura.py` →
 confira 10–15 quadros → `python render.py --workers 4 --jpg --audio narracao.wav --saida <tema>.mp4`.
 Voz definitiva no meu PC (só se a resposta sobre a voz não for "não gere"): copie `narracao.txt` para `motor-svg`, dê duplo clique

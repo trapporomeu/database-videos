@@ -16,6 +16,10 @@ html,body{background:#111;width:1280px;height:720px;overflow:hidden}
 .ov,#plate,#chamada,#pergunta,#papel{display:none}
 #copiaA{clip-path:polygon(0 0,var(--cx0,51.5%) 0,var(--cx1,47%) 100%,0 100%)}
 #divisa{position:absolute;inset:0;pointer-events:none}
+/* modo imagem: arte de fundo pronta (ex.: gerada por IA, sem texto) -> só o título vai por cima */
+#arte{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;display:none}
+#sombra{position:absolute;left:0;right:0;top:0;height:46%;pointer-events:none;display:none;
+  background:linear-gradient(180deg,rgba(20,14,8,var(--sb,.45)) 0%,rgba(20,14,8,0) 100%)}
 /* texto: medido nas 4 thumbnails da referência (1280x720) */
 #titulo{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;text-align:center;
   font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-variation-settings:'opsz' 96,'wdth' 100;text-transform:uppercase;line-height:1;pointer-events:none}
@@ -51,6 +55,7 @@ html,body{background:#111;width:1280px;height:720px;overflow:hidden}
       <div class="ov" id="fade"></div>
     </div>
   </div>
+  <div id="arte"></div><div id="sombra"></div>
   <svg id="divisa" viewBox="0 0 1280 720"></svg>
   <div id="titulo"></div>
 </div>
@@ -85,9 +90,18 @@ const carregar=src=>new Promise((ok,erro)=>{const s=document.createElement('scri
     $('vivo').style.display='none';
     const [a,b]=v.divisa||[0.515,0.47];document.documentElement.style.setProperty('--cx0',a*100+'%');document.documentElement.style.setProperty('--cx1',b*100+'%');
     $('divisa').innerHTML=`<line x1="${a*1280}" y1="-5" x2="${b*1280}" y2="725" stroke="#FDF8EC" stroke-width="5"/>`;
+  }else if(v.imagem){
+    // imagem pronta (caminho relativo a motor-svg/): cobre 1280x720; foco = posição do recorte; sombra = escurece o topo p/ o título
+    $('vivo').style.display='none';const A=$('arte');A.style.display='block';
+    A.style.backgroundImage=`url("${v.imagem}")`;A.style.backgroundPosition=v.foco||'50% 50%';
+    if(v.grade_imagem)A.style.filter=v.grade_imagem;
+    if(v.sombra!==0){$('sombra').style.display='block';document.documentElement.style.setProperty('--sb',v.sombra??.45)}
+    await new Promise(ok=>{const im=new Image();im.onload=im.onerror=ok;im.src=v.imagem});
   }else{await desenha(v.plano,v.t)}
   // título: 1 linha (branca, média) ou 2 linhas (1ª branca menor, 2ª grande; destaque dourado)
   const linhas=[v.linha1,v.linha2].filter(Boolean),T=$('titulo');
+  // posx (0..1) = centro horizontal do título; útil em arte pronta para não cobrir rosto/gesto. Padrão: centro.
+  if(v.posx!=null){T.style.right='auto';T.style.left=(v.posx*1280)+'px';T.style.transform='translateX(-50%)'}
   const tam=linhas.length===2?[88,155]:[107];
   const topo=linhas.length===2?[14,0]:[16];
   linhas.forEach((tx,i)=>{const d=document.createElement('div');d.className='ln'+((v.destaque??2)===i+1?' ouro':'');d.textContent=tx;

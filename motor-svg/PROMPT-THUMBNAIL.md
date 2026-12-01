@@ -1,7 +1,11 @@
 # Prompt: thumbnail e título (gerados junto com o vídeo)
 
 Referência medida: `thumbnails-referencia.json` (as 4 thumbnails do canal de referência, com links, medidas do texto e padrões).
-Gerador: `thumbnail.py` + `thumbnail.html` (usam as mesmas peças do vídeo). Exemplo pronto: `thumb-revolta.json`.
+Gerador: `thumbnail.py` + `thumbnail.html`. Dois jeitos de fazer a arte:
+- **Arte por IA (padrão escolhido pelo Romeu)**: a ilustração é gerada no ElevenLabs (conector do Claude, gasta créditos dele) e o
+  gerador só põe o título por cima, com a nossa fonte e medidas. Exemplo pronto: `thumb-revolta-ia.json`. Veja a seção abaixo.
+- **Peças do motor**: a cena é montada com as mesmas peças do vídeo. Exemplo pronto: `thumb-revolta.json`. Use se o ElevenLabs
+  não estiver conectado, se faltar crédito, ou se o Romeu pedir.
 
 ## Quando
 Logo depois de montar os planos (Passo 3 do PROMPT-MESTRE), antes de gravar o MP4. A thumbnail usa as peças do
@@ -25,7 +29,39 @@ Logo depois de montar os planos (Passo 3 do PROMPT-MESTRE), antes de gravar o MP
    que o vídeo. Sem setas, círculos, logotipo ou moldura. Deixe o canto inferior direito sem nada importante (o YouTube põe a
    duração ali), salvo um rótulo curto.
 
-## Arquivo `thumb-<tema>.json`
+## Arte por IA (ElevenLabs)
+1. Uma geração de imagem custa ~190 créditos (`gpt-image-2.5-sunburst`, 16:9, 1K = 1280×720). Veja o saldo com
+   `account_get_usage` e faça **uma** geração por cena; nunca repita a chamada para "tentar de novo" (cobra outra vez).
+   Se quiser mais de uma cena, mude o prompt e gere outra, uma de cada vez, mostrando ao Romeu.
+2. Prompt (em inglês, funciona melhor), seguindo as regras de composição acima:
+   ```
+   Wide 16:9 YouTube thumbnail background (no text, no letters, no logos anywhere). Flat 2D vector illustration in the
+   style of a calm history-explainer cartoon: simple shapes, soft shading, warm palette, friendly rounded characters with
+   expressive faces.
+   Scene: <lugar, ano, hora do dia; a ação que resume o vídeo; quem está em cada lado, roupas da época, expressões>.
+   Composition: characters large in the lower half and on both sides, faces clearly visible; the top third of the image
+   is open sky left empty for a title.
+   ```
+   Confira datas, uniformes, roupas e lugares com a pesquisa do vídeo antes de gerar. Nada de pessoa real reconhecível
+   (políticos da época entram como personagens genéricos, sem tentar parecer a foto).
+3. Baixe a imagem (`creative_get_generations` → `full_res_url`) para `motor-svg/thumbs-ia/<tema>-ia-1.png`. Se a rede
+   bloquear esse endereço, use a prévia (1024×576) ampliada para 1280×720 como rascunho e peça ao Romeu que baixe a imagem
+   final pelo link do flow para a mesma pasta; depois gere de novo.
+4. `thumb-<tema>-ia.json`:
+   ```json
+   {"imagem": "thumbs-ia/<tema>-ia-1.png", "sombra": 0.4, "posx": 0.625,
+    "variantes": [{"linha1": "REVOLTA DA", "linha2": "VACINA", "destaque": 2},
+                  {"linha1": "OBRIGADOS A", "linha2": "VACINAR", "destaque": 2},
+                  {"linha1": "O RIO EM", "linha2": "GUERRA", "destaque": 2}]}
+   ```
+   `imagem` = arte de fundo (cobre 1280×720); `foco` = posição do recorte se a imagem não for 16:9 (ex.: `"50% 30%"`);
+   `sombra` = escurece o terço de cima para o título ler melhor (0 desliga, padrão 0.45); `posx` = centro horizontal do
+   título (0 a 1, padrão centro): mova o título para o céu livre quando ele cobrir rosto, punho erguido ou o gesto principal;
+   `grade_imagem` (opcional) = filtro CSS só na arte. As 3 variantes usam a mesma arte com textos diferentes; se houver mais
+   de uma arte, ponha `imagem` dentro de cada variante.
+5. `python thumbnail.py thumb-<tema>-ia.json` e confira o mosaico como abaixo.
+
+## Arquivo `thumb-<tema>.json` (peças do motor)
 ```json
 {
   "roteiro": "roteiro.json",

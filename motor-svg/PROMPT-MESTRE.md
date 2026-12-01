@@ -18,7 +18,7 @@ local se não houver memória) e pergunte só o que faltar. Guarde cada resposta
 com a nota "vale só para este vídeo — pergunte de novo no próximo". Na primeira vez, faça todas; depois, só as do vídeo.
 Gerais (uma vez): **voz** (voz padrão do Voicebox · "vou criar ainda, não gere a voz" · digitar o nome de um perfil — voz clonada só da
 voz do Romeu ou de quem autorizou com amostra nova, nunca voz tirada de outro canal) · **aceleração NVIDIA (CUDA)** sim/não ·
-**trilha** padrão (pad provisório, faixa própria ou nenhuma) · **efeitos sonoros** sim/não (`EFEITOS-SONOROS.md`).
+**trilha** padrão (pad provisório, faixa própria ou nenhuma) · **efeitos sonoros** sim/não (`EFEITOS-SONOROS.md`) · **arte da thumbnail**: por IA no ElevenLabs (gasta créditos; o Romeu já escolheu esta) ou com as peças do motor.
 De cada vídeo: **tema** e recorte · **duração** (≈ 155 palavras/min com a voz Adam; meça a voz escolhida no 1º capítulo) ·
 **peças sob medida**/fotos de referência · algo especial só deste vídeo.
 Legenda não se pergunta: nunca há legenda na tela (só chamadas e perguntas da abertura); o `.srt` sai sempre separado.

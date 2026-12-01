@@ -1,0 +1,22 @@
+{
+  "imagem": "thumbs-ia/revolta-ia-1.jpg",
+  "sombra": 0.4,
+  "variantes": [
+    {
+      "linha1": "REVOLTA DA",
+      "linha2": "VACINA",
+      "destaque": 2
+    },
+    {
+      "linha1": "OBRIGADOS A",
+      "linha2": "VACINAR",
+      "destaque": 2
+    },
+    {
+      "linha1": "O RIO EM",
+      "linha2": "GUERRA",
+      "destaque": 2
+    }
+  ],
+  "posx": 0.625
+}
