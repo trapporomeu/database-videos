@@ -16,13 +16,16 @@ def _tem_rubberband():
     try:return 'rubberband' in subprocess.run(['ffmpeg','-hide_banner','-filters'],capture_output=True,text=True).stdout
     except Exception:return False
 # NIVELAR (padrão ligado): o Voicebox não fala sempre igual — medido na Revolta v2 (126 blocos): velocidade de 4,5 a 9,9
-# sílabas/s entre blocos (2,2x) e, dentro do bloco, o volume varia ~7 dB e o fim da frase cai ~4 dB. O volume MÉDIO de cada
-# bloco já era igual (±0,5 dB). Correção: (1) cada bloco é acelerado/freado até a velocidade mediana do vídeo (limite ±20/25 %,
-# ignora diferença < 4 %), depois aplica o RITMO; (2) nivelador de fala (dynaudnorm + compressor leve + gate nas pausas) e
-# loudnorm -18 LUFS por bloco. Resultado medido: faixa p10–p90 de velocidade 25 % -> 8 %; volume dentro do bloco 7,2 -> 5,1 dB;
-# queda no fim da frase -4,0 -> -1,3 dB. Desligar: "nivelar": false no blocos-<tema>.json ou --sem-nivelar.
+# sílabas/s entre blocos (2,2x). Correção LIMPA (v2, 01/12/2026): (1) cada bloco é acelerado/freado até a velocidade
+# mediana do vídeo, no máximo ±12 % (ignora diferença < 4 %), numa passada só junto com o RITMO; (2) loudnorm -18 LUFS por
+# bloco. A 1ª versão usava dynaudnorm + compressor + gate e limite de ±25 %: a voz ficou "estranha, não limpa" (portão
+# cortando o fim das palavras, nivelador bombeando, esticada demais) — NÃO voltar a usar. Bloco que precisa de mais que
+# ±12 %: gerar de novo no Voicebox. ESTICAR: "rubberband" (padrão) ou "atempo" ("esticar" no blocos-<tema>.json).
+# Desligar a correção: "nivelar": false ou --sem-nivelar.
 NIVELAR=True
-FILTRO_NIVEL='dynaudnorm=f=150:g=7:p=0.9:m=10,acompressor=threshold=-22dB:ratio=3:attack=8:release=200:makeup=2,agate=threshold=0.02:ratio=3:range=0.1:attack=3:release=150'
+ESTICAR='rubberband'
+LIMITE_VEL=0.12
+FILTRO_NIVEL='loudnorm=I=-18:TP=-2:LRA=7'
 def silabas(t):return max(1,len(re.findall(r"[aeiouáéíóúâêôãõàü]+",t.lower())))
 def tempo_falando(p):
     # segundos em que a voz está soando (sem os silêncios), lendo qualquer formato pelo ffmpeg
@@ -35,18 +38,21 @@ def fatores_velocidade(itens):
     if len(v)<3:return {n:1.0 for n in v}
     alvo=float(np.median(list(v.values())));out={}
     for n,x in v.items():
-        f=alvo/x;out[n]=1.0 if abs(f-1)<.04 else float(np.clip(f,.8,1.25))
+        f=alvo/x;out[n]=1.0 if abs(f-1)<.04 else float(np.clip(f,1-LIMITE_VEL,1+LIMITE_VEL))
     mud=sorted(((abs(f-1),n,f) for n,f in out.items()),reverse=True)[:5]
+    lim=[n for n,x in v.items() if abs(alvo/x-1)>LIMITE_VEL]
+    if lim:print('blocos fora do limite (gere de novo no Voicebox):',', '.join(lim))
     print(f'velocidade da voz: mediana {alvo:.1f} sílabas/s; {sum(1 for f in out.values() if f!=1)} de {len(out)} blocos ajustados'
           +(' (maiores: '+', '.join(f'{n} x{f:.2f}' for _,n,f in mud)+')' if mud else ''))
     return out
 def to_wav(src,dst,grave=True,tempo=None):
     tempo=RITMO if tempo is None else tempo
     lento=''
-    if not grave and abs(tempo-1)>1e-3:lento=(f',rubberband=tempo={tempo:.4f}:transients=smooth:formant=preserved' if _tem_rubberband() else f',atempo={tempo:.4f}')
-    nivel=(','+FILTRO_NIVEL) if (not grave and NIVELAR) else ''
-    fim=',loudnorm=I=-18:TP=-2:LRA=5' if (not grave and NIVELAR) else ''
-    af='asetrate=16000*0.92,aresample=48000,atempo=1.087,highpass=f=70,lowpass=f=7600,acompressor=threshold=-20dB:ratio=3' if grave else 'aresample=48000'+nivel+lento+fim
+    if not grave and abs(tempo-1)>1e-3:
+        usa_rb=ESTICAR=='rubberband' and _tem_rubberband()
+        lento=(f',rubberband=tempo={tempo:.4f}:transients=smooth:formant=preserved:pitchq=quality' if usa_rb else f',atempo={tempo:.4f}')
+    fim=(','+FILTRO_NIVEL) if (not grave and NIVELAR) else ''
+    af='asetrate=16000*0.92,aresample=48000,atempo=1.087,highpass=f=70,lowpass=f=7600,acompressor=threshold=-20dB:ratio=3' if grave else 'aresample=48000'+lento+fim
     subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-af',af,'-ac','1','-ar',str(SR),dst],check=True)
 def silencio(s): return np.zeros(int(s*SR),np.float32)
 def ler(p):
@@ -73,6 +79,7 @@ def main(arq,ritmo=None,nivelar=None):
     D=json.load(open(arq,encoding='utf-8'));blocos=D['blocos']
     RITMO=float(ritmo if ritmo is not None else D.get('ritmo',1.0))
     NIVELAR=bool(D.get('nivelar',True) if nivelar is None else nivelar)
+    global ESTICAR;ESTICAR=D.get('esticar',ESTICAR)
     if RITMO!=1.0:print(f'voz pronta desacelerada: ritmo {RITMO}')
     os.makedirs('narracao',exist_ok=True);os.makedirs('_tts',exist_ok=True)
     open('narracao.txt','w',encoding='utf-8').write('\n'.join(f'b{i+1:03d}: {b["texto"]}' for i,b in enumerate(blocos)))
@@ -97,7 +104,7 @@ def main(arq,ritmo=None,nivelar=None):
         pronto=[os.path.join('narracao',nome+x) for x in ('.mp3','.wav','.m4a') if os.path.exists(os.path.join('narracao',nome+x))]
         import hashlib;h=hashlib.md5(b['texto'].encode()).hexdigest()[:12]
         tempo=RITMO*FAT.get(nome,1.0)
-        wav=os.path.join('_tts',(nome+(f'_t{tempo:.3f}' if tempo!=1.0 else '')+('_n' if NIVELAR else '') if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
+        wav=os.path.join('_tts',(nome+(f'_t{tempo:.3f}' if tempo!=1.0 else '')+('_n2' if NIVELAR else '')+('_at' if ESTICAR=='atempo' else '') if pronto else 't'+h)+'.wav')  # cache da voz provisória pelo texto (mudar a ordem dos blocos não troca as falas)
         if pronto and (not os.path.exists(wav) or os.path.getmtime(wav)<os.path.getmtime(pronto[0])): to_wav(pronto[0],wav,grave=False,tempo=tempo)
         elif not os.path.exists(wav):
             raw=os.path.join('_tts','t'+h+'_raw.wav');piper(b['texto'],raw);to_wav(raw,wav)
